@@ -1,0 +1,550 @@
+      <style>
+    @font-face { font-family: "CouldMono"; font-weight: 400; src: url("assets/fonts/IBMPlexMono-400.woff2") format("woff2"); }
+    @font-face { font-family: "CouldMono"; font-weight: 700; src: url("assets/fonts/IBMPlexMono-700.woff2") format("woff2"); }
+    @font-face { font-family: "CouldSerif"; font-weight: 700; src: url("assets/fonts/PlayfairDisplay-700.woff2") format("woff2"); }
+    #w3 { position: absolute; inset: 0; overflow: hidden; background: #0b1426; z-index: 1; }
+    #w3-stage { position: absolute; inset: 0; }
+    #w3-gl { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #w3-chars { position: absolute; inset: 0; }
+    #w3-fg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; pointer-events: none; }
+    #w3-bubs { position: absolute; inset: 0; }
+    #w3-ov { position: absolute; inset: 0; z-index: 9000; pointer-events: none; }
+    .w3b { position: absolute; left: 0; top: 0; width: 0; height: 0; transform-origin: 0 0; display: none; }
+    .w3b g[id$="-legL"], .w3b g[id$="-legR"], .w3b g[id$="-armL"], .w3b g[id$="-armR"] { transform-box: fill-box; transform-origin: 50% 0; }
+    .w3b g[id$="-spin"] { transform-box: fill-box; transform-origin: 50% 50%; }
+    .w3b .legA, .w3b .legB { transform-box: fill-box; transform-origin: 50% 0; }
+    .w3b .steam { transform-box: fill-box; transform-origin: 50% 0; }
+    .w3b .num { transform-box: fill-box; transform-origin: 50% 50%; }
+    .w3-vig { position: absolute; inset: 0; pointer-events: none;
+              background: radial-gradient(ellipse 85% 62% at 50% 52%, transparent 58%, rgba(4, 7, 18, 0.5) 100%); }
+    .bub { position: absolute; left: 0; top: 0; display: none; padding: 10px 20px; border-radius: 22px; background: #f4efe6; border: 5px solid #1a1a2e;
+           font: 900 46px/1 "Inter"; color: #1a1a2e; white-space: nowrap; box-shadow: 6px 6px 0 #1a1a2e; transform-origin: 50% 100%; }
+    .pow { position: absolute; left: 0; top: 0; display: none; z-index: 7000; transform-origin: 50% 50%; }
+    .speedlines { position: absolute; inset: -40%; pointer-events: none; opacity: 0; z-index: 3;
+      background: repeating-conic-gradient(from 0deg at 50% 50%, rgba(255,255,255,0) 0deg 4deg, rgba(255,255,255,0.55) 4deg 5deg);
+      -webkit-mask: radial-gradient(circle at 50% 50%, transparent 30%, black 62%); mask: radial-gradient(circle at 50% 50%, transparent 30%, black 62%); }
+    .bub.dark { background: #1a1a2e; color: #ffd23f; border-color: #ffd23f; }
+    .bub.red { background: #e0412f; color: #fff; }
+    .logo { position: absolute; left: 56px; top: 184px; font: 900 40px/1 "Inter"; letter-spacing: 0.06em; color: #f4efe6;
+            -webkit-text-stroke: 2px #1a1a2e; paint-order: stroke fill; text-shadow: 3px 3px 0 #1a1a2e; }
+    .logo b { color: #ffd23f; }
+    .live { position: absolute; left: 56px; top: 238px; padding: 8px 14px; border-radius: 10px; background: rgba(10, 9, 8, 0.75);
+            border: 3px solid #1a1a2e; font: 700 28px/1 "CouldMono"; letter-spacing: 0.1em; color: #f4efe6; }
+    .live i { display: inline-block; width: 16px; height: 16px; margin-right: 10px; border-radius: 50%; background: #e0412f; }
+    .ov { position: absolute; opacity: 0; transform-origin: 50% 50%; }
+    .slam { left: 30px; right: 30px; text-align: center; font: 900 128px/0.95 "Inter"; color: #ffd23f;
+            -webkit-text-stroke: 9px #1a1a2e; paint-order: stroke fill; }
+    .slam b { color: #f4efe6; }
+    .chip { padding: 16px 26px 20px; background: #f4efe6; border: 6px solid #1a1a2e; border-radius: 22px; box-shadow: 10px 10px 0 #1a1a2e; white-space: nowrap; }
+    .chip .ck { font: 700 28px/1 "CouldMono"; letter-spacing: 0.08em; color: #6b6358; }
+    .chip .cv { margin-top: 8px; font: 900 64px/1 "Inter"; letter-spacing: -0.02em; color: #1a1a2e; }
+    .chip.gold { background: #ffd23f; } .chip.gold .ck { color: #5a4300; }
+    .chip.red { background: #e0412f; } .chip.red .ck, .chip.red .cv { color: #fff; }
+    .chip.dark { background: #1a1a2e; border-color: #ffd23f; } .chip.dark .ck { color: #ffd23f; } .chip.dark .cv { color: #f4efe6; }
+    .hud { position: absolute; left: 520px; top: 184px; display: flex; align-items: center; gap: 12px; padding: 10px 18px; background: #1a1a2e;
+           border: 4px solid #f4efe6; border-radius: 14px; font: 700 30px/1 "CouldMono"; color: #f4efe6; opacity: 0; }
+    .hud .sc { font: 900 46px/1 "Inter"; color: #ffd23f; }
+    .hud .mn { margin-left: 6px; padding: 6px 10px; border-radius: 8px; background: #e0412f; color: #fff; font: 700 28px/1 "CouldMono"; }
+    .stam { position: absolute; left: 520px; top: 262px; display: flex; align-items: center; gap: 12px; font: 700 22px/1 "CouldMono"; color: #f4efe6;
+            padding: 8px 14px; background: rgba(26, 26, 46, 0.88); border-radius: 12px; opacity: 0; }
+    .stam .bar { position: relative; width: 230px; height: 18px; border: 3px solid #f4efe6; border-radius: 9px; overflow: hidden; }
+    .stam .bar i { position: absolute; left: 0; top: 0; bottom: 0; background: #1f9d55; }
+    .ft { left: 80px; right: 80px; top: 330px; padding: 26px 30px 30px; background: #12162a; border: 6px solid #ffd23f;
+          border-radius: 18px; color: #f4efe6; text-align: center; }
+    .ft .fth { font: 900 64px/1 "Inter"; color: #ffd23f; }
+    .ft .fts { margin-top: 10px; font: 700 34px/1.2 "CouldMono"; }
+    .ft .fts b { color: #ffd23f; font-family: "Inter"; font-size: 46px; }
+    .ft table { width: 100%; margin-top: 16px; border-collapse: collapse; font: 700 27px/1.3 "CouldMono"; }
+    .ft td { padding: 7px 4px; border-top: 2px solid #2a3355; text-align: left; }
+    .ft td.k { text-align: right; width: 90px; color: #ffd23f; }
+    .ft td.h { text-align: left; width: 90px; color: #f4efe6; }
+    .conf { position: absolute; inset: 0; pointer-events: none; }
+    .conf i { position: absolute; display: block; width: 16px; height: 24px; opacity: 0; }
+    .bub.follow { font-size: 58px; padding: 16px 30px; border-radius: 44px; }
+    .bub.small { font-size: 30px; padding: 8px 16px; }
+    .bub.fcb { background: #dc052d; color: #fff; }
+    .statpanel { display: flex; gap: 40px; padding: 30px 40px; background: rgba(26,26,46,0.92); border: 6px solid #ffd23f; border-radius: 26px; box-shadow: 10px 10px 0 #1a1a2e; box-sizing: border-box; }
+    .sp-col { flex: 1; display: flex; flex-direction: column; align-items: center; }
+    .sp-h { font: 900 44px/1 "Inter"; color: #f4efe6; } .sp-sub { margin-top: 8px; font: 700 22px/1 "CouldMono"; color: #ffd23f; letter-spacing: 0.06em; }
+    .sp-bar { position: relative; margin-top: 18px; width: 130px; height: 230px; background: rgba(255,255,255,0.08); border: 4px solid #f4efe6; border-radius: 14px; overflow: hidden; }
+    .sp-fill { position: absolute; left: 0; right: 0; bottom: 0; height: 0; } .sp-fill.m { background: #6b7280; } .sp-fill.w { background: #dc052d; }
+    .sp-n { margin-top: 10px; font: 900 72px/1 "Inter"; color: #f4efe6; } .sp-k { margin-top: 6px; font: 700 22px/1 "CouldMono"; color: #c9c3b6; }
+      </style>
+      <div id="w3" data-layout-ignore>
+        <div id="w3-stage">
+          <canvas id="w3-gl" width="1080" height="1920"></canvas>
+          <div id="w3-chars">
+            <div class="w3b" id="w3-NEU"><svg width="520" height="700" viewBox="-260 -560 520 700" style="position:absolute;left:-260px;top:-560px;overflow:visible"><ellipse cx="0" cy="4" rx="64" ry="13" fill="#000" opacity="0.38"/><!-- Athletic footballer, "broadcast" style (Season 2 style test): longer legs, broad shoulders, smaller head, small eyes, sharp brows,
+     a real jawline - less cute than the classic rig. Origin = between the feet, ~360 tall.
+     Placeholders: #2e8b57 (shirt), #2e8b57 (stripes, set 0 0..1), #2e8b57, #2e8b57, #fff, 1, #f0c8a6, <path d="M-30,-14 Q-33,-46 0,-48 Q33,-46 30,-14 Q22,-30 0,-31 Q-22,-30 -30,-14 Z" fill="#d8b26a" stroke="#14141f" stroke-width="4"/> (inserted hair/beard markup).
+     Rig (same ids as the classic parts): w3-NEUx, w3-NEUx-body, w3-NEUx-legL/-legR, w3-NEUx-armL/-armR (origin top), w3-NEUx-head, w3-NEUx-pupL/-pupR,
+     w3-NEUx-m-smile / w3-NEUx-m-o, w3-NEUx-lids. -->
+<g id="w3-NEUx">
+  <g id="w3-NEUx-body">
+    <g id="w3-NEUx-legL"><rect x="-27" y="-152" width="21" height="150" rx="9" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><rect x="-29" y="-66" width="25" height="52" rx="5" fill="#2e8b57" stroke="#14141f" stroke-width="4" /><path d="M-36,-2 Q-36,-16 -18,-16 Q-4,-16 -2,-6 L-2,0 L-36,0 Z" fill="#111" /></g>
+    <g id="w3-NEUx-legR"><rect x="6" y="-152" width="21" height="150" rx="9" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><rect x="4" y="-66" width="25" height="52" rx="5" fill="#2e8b57" stroke="#14141f" stroke-width="4" /><path d="M36,-2 Q36,-16 18,-16 Q4,-16 2,-6 L2,0 L36,0 Z" fill="#111" /><path d="M-2,-112 L34,-112 L36,-14 Q44,-12 44,0 L-6,0 L-4,-14 Z" fill="#2b2f36" stroke="#14141f" stroke-width="4" stroke-linejoin="round"/><path d="M0,-92 L34,-92 M0,-70 L34,-70 M0,-48 L34,-48" stroke="#5b6270" stroke-width="5"/></g>
+    <path d="M-38,-166 L38,-166 L40,-124 L4,-124 L0,-134 L-4,-124 L-40,-124 Z" fill="#2e8b57" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <clipPath id="w3-NEUx-clip"><path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" /></clipPath>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="#2e8b57" />
+    <g clip-path="url(#w3-NEUx-clip)" fill="#2e8b57" opacity="0"><rect x="-56" y="-300" width="18" height="150" /><rect x="-20" y="-300" width="18" height="150" /><rect x="16" y="-300" width="18" height="150" /></g>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="none" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <path d="M-34,-250 Q-10,-238 -6,-200 M34,-250 Q10,-238 6,-200" fill="none" stroke="#14141f" stroke-width="2.5" opacity="0.35" />
+    <path d="M-16,-282 L0,-266 L16,-282" fill="none" stroke="#14141f" stroke-width="5" stroke-linecap="round" />
+    <text id="w3-NEUx-num" class="num" data-layout-ignore x="0" y="-206" text-anchor="middle" font-family="Inter" font-weight="900" font-size="42" fill="#fff" stroke="#14141f" stroke-width="2">1</text>
+    <g transform="translate(-54,-272)"><g id="w3-NEUx-armL"><rect x="-9" y="0" width="19" height="104" rx="9" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><rect x="-11" y="-2" width="23" height="34" rx="8" fill="#2e8b57" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /></g></g>
+    <g transform="translate(54,-272)"><g id="w3-NEUx-armR"><rect x="-10" y="0" width="19" height="104" rx="9" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><rect x="-12" y="-2" width="23" height="34" rx="8" fill="#2e8b57" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><path d="M14,-4 L10,268" stroke="#9aa3ad" stroke-width="8" stroke-linecap="round"/><path d="M14,-4 L10,268" stroke="#14141f" stroke-width="2" opacity="0.4"/><rect x="0" y="-12" width="30" height="12" rx="6" fill="#3a3f48" stroke="#14141f" stroke-width="3"/><rect x="2" y="104" width="22" height="9" rx="4" fill="#3a3f48" stroke="#14141f" stroke-width="2.5"/><rect x="4" y="262" width="12" height="12" rx="4" fill="#2b2f36"/></g></g>
+    <rect x="-10" y="-298" width="20" height="20" fill="#f0c8a6" stroke="#14141f" stroke-width="4" />
+    <g transform="translate(0,-322)"><g id="w3-NEUx-head">
+      <circle cx="-29" cy="0" r="7" fill="#f0c8a6" stroke="#14141f" stroke-width="4" />
+      <circle cx="29" cy="0" r="7" fill="#f0c8a6" stroke="#14141f" stroke-width="4" />
+      <path d="M-29,-20 Q-31,18 -14,32 Q0,40 14,32 Q31,18 29,-20 Q0,-40 -29,-20 Z" fill="#f0c8a6" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+      <path d="M-14,30 Q0,36 14,30" fill="none" stroke="#14141f" stroke-width="2" opacity="0.4" />
+      <ellipse cx="-11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <ellipse cx="11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <circle id="w3-NEUx-pupL" cx="-10" cy="-1.5" r="3.4" fill="#14141f" />
+      <circle id="w3-NEUx-pupR" cx="12" cy="-1.5" r="3.4" fill="#14141f" />
+      <g id="w3-NEUx-lids" opacity="0"><ellipse cx="-11" cy="-2" rx="8" ry="6.5" fill="#f0c8a6" /><ellipse cx="11" cy="-2" rx="8" ry="6.5" fill="#f0c8a6" /></g>
+      <path d="M-21,-13 L-4,-9" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M4,-9 L21,-13" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M0,0 L-3,10 L2,11" fill="none" stroke="#14141f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-30,-14 Q-33,-46 0,-48 Q33,-46 30,-14 Q22,-30 0,-31 Q-22,-30 -30,-14 Z" fill="#d8b26a" stroke="#14141f" stroke-width="4"/>
+      <path id="w3-NEUx-m-smile" d="M-9,20 Q0,25 9,20" fill="none" stroke="#14141f" stroke-width="3.5" stroke-linecap="round" />
+      <ellipse id="w3-NEUx-m-o" cx="0" cy="22" rx="5" ry="6" fill="#4a1414" stroke="#14141f" stroke-width="3" opacity="0" />
+    </g></g>
+  </g>
+</g>
+</svg></div>
+            <div class="w3b" id="w3-KAN"><svg width="520" height="700" viewBox="-260 -560 520 700" style="position:absolute;left:-260px;top:-560px;overflow:visible"><ellipse cx="0" cy="4" rx="64" ry="13" fill="#000" opacity="0.38"/><!-- Athletic footballer, "broadcast" style (Season 2 style test): longer legs, broad shoulders, smaller head, small eyes, sharp brows,
+     a real jawline - less cute than the classic rig. Origin = between the feet, ~360 tall.
+     Placeholders: #dc052d (shirt), #dc052d (stripes, set 0 0..1), #dc052d, #dc052d, #fff, 9, #f0c8a6, <path d="M-30,-14 Q-33,-46 0,-48 Q33,-46 30,-14 Q22,-30 0,-31 Q-22,-30 -30,-14 Z" fill="#b08a5a" stroke="#14141f" stroke-width="4"/> (inserted hair/beard markup).
+     Rig (same ids as the classic parts): w3-KANx, w3-KANx-body, w3-KANx-legL/-legR, w3-KANx-armL/-armR (origin top), w3-KANx-head, w3-KANx-pupL/-pupR,
+     w3-KANx-m-smile / w3-KANx-m-o, w3-KANx-lids. -->
+<g id="w3-KANx">
+  <g id="w3-KANx-body">
+    <g id="w3-KANx-legL"><rect x="-27" y="-152" width="21" height="150" rx="9" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><rect x="-29" y="-66" width="25" height="52" rx="5" fill="#dc052d" stroke="#14141f" stroke-width="4" /><path d="M-36,-2 Q-36,-16 -18,-16 Q-4,-16 -2,-6 L-2,0 L-36,0 Z" fill="#111" /><g transform="translate(-33,0)"><path d="M-2,-112 L34,-112 L36,-14 Q44,-12 44,0 L-6,0 L-4,-14 Z" fill="#2b2f36" stroke="#14141f" stroke-width="4" stroke-linejoin="round"/><path d="M0,-92 L34,-92 M0,-70 L34,-70 M0,-48 L34,-48" stroke="#5b6270" stroke-width="5"/></g></g>
+    <g id="w3-KANx-legR"><rect x="6" y="-152" width="21" height="150" rx="9" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><rect x="4" y="-66" width="25" height="52" rx="5" fill="#dc052d" stroke="#14141f" stroke-width="4" /><path d="M36,-2 Q36,-16 18,-16 Q4,-16 2,-6 L2,0 L36,0 Z" fill="#111" /></g>
+    <path d="M-38,-166 L38,-166 L40,-124 L4,-124 L0,-134 L-4,-124 L-40,-124 Z" fill="#dc052d" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <clipPath id="w3-KANx-clip"><path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" /></clipPath>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="#dc052d" />
+    <g clip-path="url(#w3-KANx-clip)" fill="#dc052d" opacity="0"><rect x="-56" y="-300" width="18" height="150" /><rect x="-20" y="-300" width="18" height="150" /><rect x="16" y="-300" width="18" height="150" /></g>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="none" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <path d="M-34,-250 Q-10,-238 -6,-200 M34,-250 Q10,-238 6,-200" fill="none" stroke="#14141f" stroke-width="2.5" opacity="0.35" />
+    <path d="M-16,-282 L0,-266 L16,-282" fill="none" stroke="#14141f" stroke-width="5" stroke-linecap="round" />
+    <text id="w3-KANx-num" class="num" data-layout-ignore x="0" y="-206" text-anchor="middle" font-family="Inter" font-weight="900" font-size="42" fill="#fff" stroke="#14141f" stroke-width="2">9</text>
+    <g transform="translate(-54,-272)"><g id="w3-KANx-armL"><rect x="-9" y="0" width="19" height="104" rx="9" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><rect x="-11" y="-2" width="23" height="34" rx="8" fill="#dc052d" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /></g></g>
+    <g transform="translate(54,-272)"><g id="w3-KANx-armR"><rect x="-10" y="0" width="19" height="104" rx="9" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><rect x="-12" y="-2" width="23" height="34" rx="8" fill="#dc052d" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><path d="M14,-4 L10,268" stroke="#9aa3ad" stroke-width="8" stroke-linecap="round"/><path d="M14,-4 L10,268" stroke="#14141f" stroke-width="2" opacity="0.4"/><rect x="0" y="-12" width="30" height="12" rx="6" fill="#3a3f48" stroke="#14141f" stroke-width="3"/><rect x="2" y="104" width="22" height="9" rx="4" fill="#3a3f48" stroke="#14141f" stroke-width="2.5"/><rect x="4" y="262" width="12" height="12" rx="4" fill="#2b2f36"/></g></g>
+    <rect x="-10" y="-298" width="20" height="20" fill="#f0c8a6" stroke="#14141f" stroke-width="4" />
+    <g transform="translate(0,-322)"><g id="w3-KANx-head">
+      <circle cx="-29" cy="0" r="7" fill="#f0c8a6" stroke="#14141f" stroke-width="4" />
+      <circle cx="29" cy="0" r="7" fill="#f0c8a6" stroke="#14141f" stroke-width="4" />
+      <path d="M-29,-20 Q-31,18 -14,32 Q0,40 14,32 Q31,18 29,-20 Q0,-40 -29,-20 Z" fill="#f0c8a6" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+      <path d="M-14,30 Q0,36 14,30" fill="none" stroke="#14141f" stroke-width="2" opacity="0.4" />
+      <ellipse cx="-11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <ellipse cx="11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <circle id="w3-KANx-pupL" cx="-10" cy="-1.5" r="3.4" fill="#14141f" />
+      <circle id="w3-KANx-pupR" cx="12" cy="-1.5" r="3.4" fill="#14141f" />
+      <g id="w3-KANx-lids" opacity="0"><ellipse cx="-11" cy="-2" rx="8" ry="6.5" fill="#f0c8a6" /><ellipse cx="11" cy="-2" rx="8" ry="6.5" fill="#f0c8a6" /></g>
+      <path d="M-21,-13 L-4,-9" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M4,-9 L21,-13" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M0,0 L-3,10 L2,11" fill="none" stroke="#14141f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-30,-14 Q-33,-46 0,-48 Q33,-46 30,-14 Q22,-30 0,-31 Q-22,-30 -30,-14 Z" fill="#b08a5a" stroke="#14141f" stroke-width="4"/>
+      <path id="w3-KANx-m-smile" d="M-9,20 Q0,25 9,20" fill="none" stroke="#14141f" stroke-width="3.5" stroke-linecap="round" />
+      <ellipse id="w3-KANx-m-o" cx="0" cy="22" rx="5" ry="6" fill="#4a1414" stroke="#14141f" stroke-width="3" opacity="0" />
+    </g></g>
+  </g>
+</g>
+</svg></div>
+            <div class="w3b" id="w3-OLI"><svg width="520" height="700" viewBox="-260 -560 520 700" style="position:absolute;left:-260px;top:-560px;overflow:visible"><ellipse cx="0" cy="4" rx="64" ry="13" fill="#000" opacity="0.38"/><!-- Athletic footballer, "broadcast" style (Season 2 style test): longer legs, broad shoulders, smaller head, small eyes, sharp brows,
+     a real jawline - less cute than the classic rig. Origin = between the feet, ~360 tall.
+     Placeholders: #dc052d (shirt), #dc052d (stripes, set 0 0..1), #dc052d, #dc052d, #fff, 17, #6b4226, <path d="M-29,-16 Q-30,-42 0,-44 Q30,-42 29,-16 Q20,-28 0,-29 Q-20,-28 -29,-16 Z" fill="#14141f" opacity="0.85"/> (inserted hair/beard markup).
+     Rig (same ids as the classic parts): w3-OLIx, w3-OLIx-body, w3-OLIx-legL/-legR, w3-OLIx-armL/-armR (origin top), w3-OLIx-head, w3-OLIx-pupL/-pupR,
+     w3-OLIx-m-smile / w3-OLIx-m-o, w3-OLIx-lids. -->
+<g id="w3-OLIx">
+  <g id="w3-OLIx-body">
+    <g id="w3-OLIx-legL"><rect x="-27" y="-152" width="21" height="150" rx="9" fill="#6b4226" stroke="#14141f" stroke-width="5" /><rect x="-29" y="-66" width="25" height="52" rx="5" fill="#dc052d" stroke="#14141f" stroke-width="4" /><path d="M-36,-2 Q-36,-16 -18,-16 Q-4,-16 -2,-6 L-2,0 L-36,0 Z" fill="#111" /></g>
+    <g id="w3-OLIx-legR"><rect x="6" y="-152" width="21" height="150" rx="9" fill="#6b4226" stroke="#14141f" stroke-width="5" /><rect x="4" y="-66" width="25" height="52" rx="5" fill="#dc052d" stroke="#14141f" stroke-width="4" /><path d="M36,-2 Q36,-16 18,-16 Q4,-16 2,-6 L2,0 L36,0 Z" fill="#111" /><rect x="1" y="-104" width="31" height="100" rx="10" fill="#f4f1ea" stroke="#14141f" stroke-width="4"/><path d="M4,-90 L29,-80 M4,-70 L29,-60 M4,-50 L29,-40 M4,-30 L29,-20" stroke="#cfc6b4" stroke-width="3"/></g>
+    <path d="M-38,-166 L38,-166 L40,-124 L4,-124 L0,-134 L-4,-124 L-40,-124 Z" fill="#dc052d" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <clipPath id="w3-OLIx-clip"><path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" /></clipPath>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="#dc052d" />
+    <g clip-path="url(#w3-OLIx-clip)" fill="#dc052d" opacity="0"><rect x="-56" y="-300" width="18" height="150" /><rect x="-20" y="-300" width="18" height="150" /><rect x="16" y="-300" width="18" height="150" /></g>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="none" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <path d="M-34,-250 Q-10,-238 -6,-200 M34,-250 Q10,-238 6,-200" fill="none" stroke="#14141f" stroke-width="2.5" opacity="0.35" />
+    <path d="M-16,-282 L0,-266 L16,-282" fill="none" stroke="#14141f" stroke-width="5" stroke-linecap="round" />
+    <text id="w3-OLIx-num" class="num" data-layout-ignore x="0" y="-206" text-anchor="middle" font-family="Inter" font-weight="900" font-size="42" fill="#fff" stroke="#14141f" stroke-width="2">17</text>
+    <g transform="translate(-54,-272)"><g id="w3-OLIx-armL"><rect x="-9" y="0" width="19" height="104" rx="9" fill="#6b4226" stroke="#14141f" stroke-width="5" /><rect x="-11" y="-2" width="23" height="34" rx="8" fill="#dc052d" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#6b4226" stroke="#14141f" stroke-width="5" /></g></g>
+    <g transform="translate(54,-272)"><g id="w3-OLIx-armR"><rect x="-10" y="0" width="19" height="104" rx="9" fill="#6b4226" stroke="#14141f" stroke-width="5" /><rect x="-12" y="-2" width="23" height="34" rx="8" fill="#dc052d" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#6b4226" stroke="#14141f" stroke-width="5" /><path d="M14,-4 L10,268" stroke="#9aa3ad" stroke-width="8" stroke-linecap="round"/><path d="M14,-4 L10,268" stroke="#14141f" stroke-width="2" opacity="0.4"/><rect x="0" y="-12" width="30" height="12" rx="6" fill="#3a3f48" stroke="#14141f" stroke-width="3"/><rect x="2" y="104" width="22" height="9" rx="4" fill="#3a3f48" stroke="#14141f" stroke-width="2.5"/><rect x="4" y="262" width="12" height="12" rx="4" fill="#2b2f36"/></g></g>
+    <rect x="-10" y="-298" width="20" height="20" fill="#6b4226" stroke="#14141f" stroke-width="4" />
+    <g transform="translate(0,-322)"><g id="w3-OLIx-head">
+      <circle cx="-29" cy="0" r="7" fill="#6b4226" stroke="#14141f" stroke-width="4" />
+      <circle cx="29" cy="0" r="7" fill="#6b4226" stroke="#14141f" stroke-width="4" />
+      <path d="M-29,-20 Q-31,18 -14,32 Q0,40 14,32 Q31,18 29,-20 Q0,-40 -29,-20 Z" fill="#6b4226" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+      <path d="M-14,30 Q0,36 14,30" fill="none" stroke="#14141f" stroke-width="2" opacity="0.4" />
+      <ellipse cx="-11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <ellipse cx="11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <circle id="w3-OLIx-pupL" cx="-10" cy="-1.5" r="3.4" fill="#14141f" />
+      <circle id="w3-OLIx-pupR" cx="12" cy="-1.5" r="3.4" fill="#14141f" />
+      <g id="w3-OLIx-lids" opacity="0"><ellipse cx="-11" cy="-2" rx="8" ry="6.5" fill="#6b4226" /><ellipse cx="11" cy="-2" rx="8" ry="6.5" fill="#6b4226" /></g>
+      <path d="M-21,-13 L-4,-9" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M4,-9 L21,-13" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M0,0 L-3,10 L2,11" fill="none" stroke="#14141f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-29,-16 Q-30,-42 0,-44 Q30,-42 29,-16 Q20,-28 0,-29 Q-20,-28 -29,-16 Z" fill="#14141f" opacity="0.85"/>
+      <path id="w3-OLIx-m-smile" d="M-9,20 Q0,25 9,20" fill="none" stroke="#14141f" stroke-width="3.5" stroke-linecap="round" />
+      <ellipse id="w3-OLIx-m-o" cx="0" cy="22" rx="5" ry="6" fill="#4a1414" stroke="#14141f" stroke-width="3" opacity="0" />
+    </g></g>
+  </g>
+</g>
+</svg></div>
+            <div class="w3b" id="w3-MUS"><svg width="520" height="700" viewBox="-260 -560 520 700" style="position:absolute;left:-260px;top:-560px;overflow:visible"><ellipse cx="0" cy="4" rx="64" ry="13" fill="#000" opacity="0.38"/><!-- Athletic footballer, "broadcast" style (Season 2 style test): longer legs, broad shoulders, smaller head, small eyes, sharp brows,
+     a real jawline - less cute than the classic rig. Origin = between the feet, ~360 tall.
+     Placeholders: #dc052d (shirt), #dc052d (stripes, set 0 0..1), #dc052d, #dc052d, #fff, 10, #a0673f, <path d="M-32,-10 Q-40,-40 -16,-50 Q0,-60 16,-50 Q40,-40 32,-10 Q24,-26 0,-28 Q-24,-26 -32,-10 Z" fill="#1c140f" stroke="#14141f" stroke-width="4"/><circle cx="-22" cy="-40" r="7" fill="#1c140f" stroke="#14141f" stroke-width="2"/><circle cx="-6" cy="-50" r="7" fill="#1c140f" stroke="#14141f" stroke-width="2"/><circle cx="12" cy="-48" r="7" fill="#1c140f" stroke="#14141f" stroke-width="2"/><circle cx="26" cy="-36" r="7" fill="#1c140f" stroke="#14141f" stroke-width="2"/> (inserted hair/beard markup).
+     Rig (same ids as the classic parts): w3-MUSx, w3-MUSx-body, w3-MUSx-legL/-legR, w3-MUSx-armL/-armR (origin top), w3-MUSx-head, w3-MUSx-pupL/-pupR,
+     w3-MUSx-m-smile / w3-MUSx-m-o, w3-MUSx-lids. -->
+<g id="w3-MUSx">
+  <g id="w3-MUSx-body">
+    <g id="w3-MUSx-legL"><rect x="-27" y="-152" width="21" height="150" rx="9" fill="#a0673f" stroke="#14141f" stroke-width="5" /><rect x="-29" y="-66" width="25" height="52" rx="5" fill="#dc052d" stroke="#14141f" stroke-width="4" /><path d="M-36,-2 Q-36,-16 -18,-16 Q-4,-16 -2,-6 L-2,0 L-36,0 Z" fill="#111" /><g transform="translate(-33,0)"><rect x="3" y="-150" width="27" height="40" rx="6" fill="#f4f1ea" stroke="#14141f" stroke-width="3.5"/><path d="M5,-140 L28,-136 M5,-128 L28,-124 M5,-118 L28,-114" stroke="#cfc6b4" stroke-width="2.5"/></g></g>
+    <g id="w3-MUSx-legR"><rect x="6" y="-152" width="21" height="150" rx="9" fill="#a0673f" stroke="#14141f" stroke-width="5" /><rect x="4" y="-66" width="25" height="52" rx="5" fill="#dc052d" stroke="#14141f" stroke-width="4" /><path d="M36,-2 Q36,-16 18,-16 Q4,-16 2,-6 L2,0 L36,0 Z" fill="#111" /></g>
+    <path d="M-38,-166 L38,-166 L40,-124 L4,-124 L0,-134 L-4,-124 L-40,-124 Z" fill="#dc052d" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <clipPath id="w3-MUSx-clip"><path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" /></clipPath>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="#dc052d" />
+    <g clip-path="url(#w3-MUSx-clip)" fill="#dc052d" opacity="0"><rect x="-56" y="-300" width="18" height="150" /><rect x="-20" y="-300" width="18" height="150" /><rect x="16" y="-300" width="18" height="150" /></g>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="none" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <path d="M-34,-250 Q-10,-238 -6,-200 M34,-250 Q10,-238 6,-200" fill="none" stroke="#14141f" stroke-width="2.5" opacity="0.35" />
+    <path d="M-16,-282 L0,-266 L16,-282" fill="none" stroke="#14141f" stroke-width="5" stroke-linecap="round" />
+    <text id="w3-MUSx-num" class="num" data-layout-ignore x="0" y="-206" text-anchor="middle" font-family="Inter" font-weight="900" font-size="42" fill="#fff" stroke="#14141f" stroke-width="2">10</text>
+    <g transform="translate(-54,-272)"><g id="w3-MUSx-armL"><rect x="-9" y="0" width="19" height="104" rx="9" fill="#a0673f" stroke="#14141f" stroke-width="5" /><rect x="-11" y="-2" width="23" height="34" rx="8" fill="#dc052d" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#a0673f" stroke="#14141f" stroke-width="5" /></g></g>
+    <g transform="translate(54,-272)"><g id="w3-MUSx-armR"><rect x="-10" y="0" width="19" height="104" rx="9" fill="#a0673f" stroke="#14141f" stroke-width="5" /><rect x="-12" y="-2" width="23" height="34" rx="8" fill="#dc052d" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#a0673f" stroke="#14141f" stroke-width="5" /><path d="M14,-4 L10,268" stroke="#9aa3ad" stroke-width="8" stroke-linecap="round"/><path d="M14,-4 L10,268" stroke="#14141f" stroke-width="2" opacity="0.4"/><rect x="0" y="-12" width="30" height="12" rx="6" fill="#3a3f48" stroke="#14141f" stroke-width="3"/><rect x="2" y="104" width="22" height="9" rx="4" fill="#3a3f48" stroke="#14141f" stroke-width="2.5"/><rect x="4" y="262" width="12" height="12" rx="4" fill="#2b2f36"/></g></g>
+    <rect x="-10" y="-298" width="20" height="20" fill="#a0673f" stroke="#14141f" stroke-width="4" />
+    <g transform="translate(0,-322)"><g id="w3-MUSx-head">
+      <circle cx="-29" cy="0" r="7" fill="#a0673f" stroke="#14141f" stroke-width="4" />
+      <circle cx="29" cy="0" r="7" fill="#a0673f" stroke="#14141f" stroke-width="4" />
+      <path d="M-29,-20 Q-31,18 -14,32 Q0,40 14,32 Q31,18 29,-20 Q0,-40 -29,-20 Z" fill="#a0673f" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+      <path d="M-14,30 Q0,36 14,30" fill="none" stroke="#14141f" stroke-width="2" opacity="0.4" />
+      <ellipse cx="-11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <ellipse cx="11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <circle id="w3-MUSx-pupL" cx="-10" cy="-1.5" r="3.4" fill="#14141f" />
+      <circle id="w3-MUSx-pupR" cx="12" cy="-1.5" r="3.4" fill="#14141f" />
+      <g id="w3-MUSx-lids" opacity="0"><ellipse cx="-11" cy="-2" rx="8" ry="6.5" fill="#a0673f" /><ellipse cx="11" cy="-2" rx="8" ry="6.5" fill="#a0673f" /></g>
+      <path d="M-21,-13 L-4,-9" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M4,-9 L21,-13" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M0,0 L-3,10 L2,11" fill="none" stroke="#14141f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-32,-10 Q-40,-40 -16,-50 Q0,-60 16,-50 Q40,-40 32,-10 Q24,-26 0,-28 Q-24,-26 -32,-10 Z" fill="#1c140f" stroke="#14141f" stroke-width="4"/><circle cx="-22" cy="-40" r="7" fill="#1c140f" stroke="#14141f" stroke-width="2"/><circle cx="-6" cy="-50" r="7" fill="#1c140f" stroke="#14141f" stroke-width="2"/><circle cx="12" cy="-48" r="7" fill="#1c140f" stroke="#14141f" stroke-width="2"/><circle cx="26" cy="-36" r="7" fill="#1c140f" stroke="#14141f" stroke-width="2"/>
+      <path id="w3-MUSx-m-smile" d="M-9,20 Q0,25 9,20" fill="none" stroke="#14141f" stroke-width="3.5" stroke-linecap="round" />
+      <ellipse id="w3-MUSx-m-o" cx="0" cy="22" rx="5" ry="6" fill="#4a1414" stroke="#14141f" stroke-width="3" opacity="0" />
+    </g></g>
+  </g>
+</g>
+</svg></div>
+            <div class="w3b" id="w3-DAV"><svg width="520" height="700" viewBox="-260 -560 520 700" style="position:absolute;left:-260px;top:-560px;overflow:visible"><ellipse cx="0" cy="4" rx="64" ry="13" fill="#000" opacity="0.38"/><!-- Athletic footballer, "broadcast" style (Season 2 style test): longer legs, broad shoulders, smaller head, small eyes, sharp brows,
+     a real jawline - less cute than the classic rig. Origin = between the feet, ~360 tall.
+     Placeholders: #dc052d (shirt), #dc052d (stripes, set 0 0..1), #dc052d, #dc052d, #fff, 19, #6b4226, <path d="M-29,-16 Q-30,-42 0,-44 Q30,-42 29,-16 Q20,-28 0,-29 Q-20,-28 -29,-16 Z" fill="#14141f" opacity="0.85"/> (inserted hair/beard markup).
+     Rig (same ids as the classic parts): w3-DAVx, w3-DAVx-body, w3-DAVx-legL/-legR, w3-DAVx-armL/-armR (origin top), w3-DAVx-head, w3-DAVx-pupL/-pupR,
+     w3-DAVx-m-smile / w3-DAVx-m-o, w3-DAVx-lids. -->
+<g id="w3-DAVx">
+  <g id="w3-DAVx-body">
+    <g id="w3-DAVx-legL"><rect x="-27" y="-152" width="21" height="150" rx="9" fill="#6b4226" stroke="#14141f" stroke-width="5" /><rect x="-29" y="-66" width="25" height="52" rx="5" fill="#dc052d" stroke="#14141f" stroke-width="4" /><path d="M-36,-2 Q-36,-16 -18,-16 Q-4,-16 -2,-6 L-2,0 L-36,0 Z" fill="#111" /></g>
+    <g id="w3-DAVx-legR"><rect x="6" y="-152" width="21" height="150" rx="9" fill="#6b4226" stroke="#14141f" stroke-width="5" /><rect x="4" y="-66" width="25" height="52" rx="5" fill="#dc052d" stroke="#14141f" stroke-width="4" /><path d="M36,-2 Q36,-16 18,-16 Q4,-16 2,-6 L2,0 L36,0 Z" fill="#111" /><rect x="3" y="-150" width="27" height="40" rx="6" fill="#f4f1ea" stroke="#14141f" stroke-width="3.5"/><path d="M5,-140 L28,-136 M5,-128 L28,-124 M5,-118 L28,-114" stroke="#cfc6b4" stroke-width="2.5"/></g>
+    <path d="M-38,-166 L38,-166 L40,-124 L4,-124 L0,-134 L-4,-124 L-40,-124 Z" fill="#dc052d" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <clipPath id="w3-DAVx-clip"><path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" /></clipPath>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="#dc052d" />
+    <g clip-path="url(#w3-DAVx-clip)" fill="#dc052d" opacity="0"><rect x="-56" y="-300" width="18" height="150" /><rect x="-20" y="-300" width="18" height="150" /><rect x="16" y="-300" width="18" height="150" /></g>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="none" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <path d="M-34,-250 Q-10,-238 -6,-200 M34,-250 Q10,-238 6,-200" fill="none" stroke="#14141f" stroke-width="2.5" opacity="0.35" />
+    <path d="M-16,-282 L0,-266 L16,-282" fill="none" stroke="#14141f" stroke-width="5" stroke-linecap="round" />
+    <text id="w3-DAVx-num" class="num" data-layout-ignore x="0" y="-206" text-anchor="middle" font-family="Inter" font-weight="900" font-size="42" fill="#fff" stroke="#14141f" stroke-width="2">19</text>
+    <g transform="translate(-54,-272)"><g id="w3-DAVx-armL"><rect x="-9" y="0" width="19" height="104" rx="9" fill="#6b4226" stroke="#14141f" stroke-width="5" /><rect x="-11" y="-2" width="23" height="34" rx="8" fill="#dc052d" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#6b4226" stroke="#14141f" stroke-width="5" /></g></g>
+    <g transform="translate(54,-272)"><g id="w3-DAVx-armR"><rect x="-10" y="0" width="19" height="104" rx="9" fill="#6b4226" stroke="#14141f" stroke-width="5" /><rect x="-12" y="-2" width="23" height="34" rx="8" fill="#dc052d" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#6b4226" stroke="#14141f" stroke-width="5" /></g></g>
+    <rect x="-10" y="-298" width="20" height="20" fill="#6b4226" stroke="#14141f" stroke-width="4" />
+    <g transform="translate(0,-322)"><g id="w3-DAVx-head">
+      <circle cx="-29" cy="0" r="7" fill="#6b4226" stroke="#14141f" stroke-width="4" />
+      <circle cx="29" cy="0" r="7" fill="#6b4226" stroke="#14141f" stroke-width="4" />
+      <path d="M-29,-20 Q-31,18 -14,32 Q0,40 14,32 Q31,18 29,-20 Q0,-40 -29,-20 Z" fill="#6b4226" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+      <path d="M-14,30 Q0,36 14,30" fill="none" stroke="#14141f" stroke-width="2" opacity="0.4" />
+      <ellipse cx="-11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <ellipse cx="11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <circle id="w3-DAVx-pupL" cx="-10" cy="-1.5" r="3.4" fill="#14141f" />
+      <circle id="w3-DAVx-pupR" cx="12" cy="-1.5" r="3.4" fill="#14141f" />
+      <g id="w3-DAVx-lids" opacity="0"><ellipse cx="-11" cy="-2" rx="8" ry="6.5" fill="#6b4226" /><ellipse cx="11" cy="-2" rx="8" ry="6.5" fill="#6b4226" /></g>
+      <path d="M-21,-13 L-4,-9" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M4,-9 L21,-13" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M0,0 L-3,10 L2,11" fill="none" stroke="#14141f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-29,-16 Q-30,-42 0,-44 Q30,-42 29,-16 Q20,-28 0,-29 Q-20,-28 -29,-16 Z" fill="#14141f" opacity="0.85"/>
+      <path id="w3-DAVx-m-smile" d="M-9,20 Q0,25 9,20" fill="none" stroke="#14141f" stroke-width="3.5" stroke-linecap="round" />
+      <ellipse id="w3-DAVx-m-o" cx="0" cy="22" rx="5" ry="6" fill="#4a1414" stroke="#14141f" stroke-width="3" opacity="0" />
+    </g></g>
+  </g>
+</g>
+</svg></div>
+            <div class="w3b" id="w3-LAI"><svg width="520" height="700" viewBox="-260 -560 520 700" style="position:absolute;left:-260px;top:-560px;overflow:visible"><ellipse cx="0" cy="4" rx="64" ry="13" fill="#000" opacity="0.38"/><!-- Athletic footballer, "broadcast" style (Season 2 style test): longer legs, broad shoulders, smaller head, small eyes, sharp brows,
+     a real jawline - less cute than the classic rig. Origin = between the feet, ~360 tall.
+     Placeholders: #dc052d (shirt), #dc052d (stripes, set 0 0..1), #dc052d, #dc052d, #fff, 27, #efc49e, <path d="M-30,-14 Q-33,-46 0,-48 Q33,-46 30,-14 Q22,-30 0,-31 Q-22,-30 -30,-14 Z" fill="#3a2a1a" stroke="#14141f" stroke-width="4"/><path d="M-24,8 Q-22,34 0,40 Q22,34 24,8 Q14,24 0,26 Q-14,24 -24,8 Z" fill="#3a2a1a" opacity="0.75"/> (inserted hair/beard markup).
+     Rig (same ids as the classic parts): w3-LAIx, w3-LAIx-body, w3-LAIx-legL/-legR, w3-LAIx-armL/-armR (origin top), w3-LAIx-head, w3-LAIx-pupL/-pupR,
+     w3-LAIx-m-smile / w3-LAIx-m-o, w3-LAIx-lids. -->
+<g id="w3-LAIx">
+  <g id="w3-LAIx-body">
+    <g id="w3-LAIx-legL"><rect x="-27" y="-152" width="21" height="150" rx="9" fill="#efc49e" stroke="#14141f" stroke-width="5" /><rect x="-29" y="-66" width="25" height="52" rx="5" fill="#dc052d" stroke="#14141f" stroke-width="4" /><path d="M-36,-2 Q-36,-16 -18,-16 Q-4,-16 -2,-6 L-2,0 L-36,0 Z" fill="#111" /></g>
+    <g id="w3-LAIx-legR"><rect x="6" y="-152" width="21" height="150" rx="9" fill="#efc49e" stroke="#14141f" stroke-width="5" /><rect x="4" y="-66" width="25" height="52" rx="5" fill="#dc052d" stroke="#14141f" stroke-width="4" /><path d="M36,-2 Q36,-16 18,-16 Q4,-16 2,-6 L2,0 L36,0 Z" fill="#111" /><path d="M-2,-112 L34,-112 L36,-14 Q44,-12 44,0 L-6,0 L-4,-14 Z" fill="#2b2f36" stroke="#14141f" stroke-width="4" stroke-linejoin="round"/><path d="M0,-92 L34,-92 M0,-70 L34,-70 M0,-48 L34,-48" stroke="#5b6270" stroke-width="5"/></g>
+    <path d="M-38,-166 L38,-166 L40,-124 L4,-124 L0,-134 L-4,-124 L-40,-124 Z" fill="#dc052d" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <clipPath id="w3-LAIx-clip"><path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" /></clipPath>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="#dc052d" />
+    <g clip-path="url(#w3-LAIx-clip)" fill="#dc052d" opacity="0"><rect x="-56" y="-300" width="18" height="150" /><rect x="-20" y="-300" width="18" height="150" /><rect x="16" y="-300" width="18" height="150" /></g>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="none" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <path d="M-34,-250 Q-10,-238 -6,-200 M34,-250 Q10,-238 6,-200" fill="none" stroke="#14141f" stroke-width="2.5" opacity="0.35" />
+    <path d="M-16,-282 L0,-266 L16,-282" fill="none" stroke="#14141f" stroke-width="5" stroke-linecap="round" />
+    <text id="w3-LAIx-num" class="num" data-layout-ignore x="0" y="-206" text-anchor="middle" font-family="Inter" font-weight="900" font-size="42" fill="#fff" stroke="#14141f" stroke-width="2">27</text>
+    <g transform="translate(-54,-272)"><g id="w3-LAIx-armL"><rect x="-9" y="0" width="19" height="104" rx="9" fill="#efc49e" stroke="#14141f" stroke-width="5" /><rect x="-11" y="-2" width="23" height="34" rx="8" fill="#dc052d" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#efc49e" stroke="#14141f" stroke-width="5" /></g></g>
+    <g transform="translate(54,-272)"><g id="w3-LAIx-armR"><rect x="-10" y="0" width="19" height="104" rx="9" fill="#efc49e" stroke="#14141f" stroke-width="5" /><rect x="-12" y="-2" width="23" height="34" rx="8" fill="#dc052d" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#efc49e" stroke="#14141f" stroke-width="5" /><path d="M14,-4 L10,268" stroke="#9aa3ad" stroke-width="8" stroke-linecap="round"/><path d="M14,-4 L10,268" stroke="#14141f" stroke-width="2" opacity="0.4"/><rect x="0" y="-12" width="30" height="12" rx="6" fill="#3a3f48" stroke="#14141f" stroke-width="3"/><rect x="2" y="104" width="22" height="9" rx="4" fill="#3a3f48" stroke="#14141f" stroke-width="2.5"/><rect x="4" y="262" width="12" height="12" rx="4" fill="#2b2f36"/></g></g>
+    <rect x="-10" y="-298" width="20" height="20" fill="#efc49e" stroke="#14141f" stroke-width="4" />
+    <g transform="translate(0,-322)"><g id="w3-LAIx-head">
+      <circle cx="-29" cy="0" r="7" fill="#efc49e" stroke="#14141f" stroke-width="4" />
+      <circle cx="29" cy="0" r="7" fill="#efc49e" stroke="#14141f" stroke-width="4" />
+      <path d="M-29,-20 Q-31,18 -14,32 Q0,40 14,32 Q31,18 29,-20 Q0,-40 -29,-20 Z" fill="#efc49e" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+      <path d="M-14,30 Q0,36 14,30" fill="none" stroke="#14141f" stroke-width="2" opacity="0.4" />
+      <ellipse cx="-11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <ellipse cx="11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <circle id="w3-LAIx-pupL" cx="-10" cy="-1.5" r="3.4" fill="#14141f" />
+      <circle id="w3-LAIx-pupR" cx="12" cy="-1.5" r="3.4" fill="#14141f" />
+      <g id="w3-LAIx-lids" opacity="0"><ellipse cx="-11" cy="-2" rx="8" ry="6.5" fill="#efc49e" /><ellipse cx="11" cy="-2" rx="8" ry="6.5" fill="#efc49e" /></g>
+      <path d="M-21,-13 L-4,-9" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M4,-9 L21,-13" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M0,0 L-3,10 L2,11" fill="none" stroke="#14141f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-30,-14 Q-33,-46 0,-48 Q33,-46 30,-14 Q22,-30 0,-31 Q-22,-30 -30,-14 Z" fill="#3a2a1a" stroke="#14141f" stroke-width="4"/><path d="M-24,8 Q-22,34 0,40 Q22,34 24,8 Q14,24 0,26 Q-14,24 -24,8 Z" fill="#3a2a1a" opacity="0.75"/>
+      <path id="w3-LAIx-m-smile" d="M-9,20 Q0,25 9,20" fill="none" stroke="#14141f" stroke-width="3.5" stroke-linecap="round" />
+      <ellipse id="w3-LAIx-m-o" cx="0" cy="22" rx="5" ry="6" fill="#4a1414" stroke="#14141f" stroke-width="3" opacity="0" />
+    </g></g>
+  </g>
+</g>
+</svg></div>
+            <div class="w3b" id="w3-HAR"><svg width="520" height="700" viewBox="-260 -560 520 700" style="position:absolute;left:-260px;top:-560px;overflow:visible"><ellipse cx="0" cy="4" rx="64" ry="13" fill="#000" opacity="0.38"/><!-- Athletic footballer, "broadcast" style (Season 2 style test): longer legs, broad shoulders, smaller head, small eyes, sharp brows,
+     a real jawline - less cute than the classic rig. Origin = between the feet, ~360 tall.
+     Placeholders: #dc052d (shirt), #dc052d (stripes, set 0 0..1), #dc052d, #dc052d, #fff, , #f0c8a6, <path d="M30,-30 Q58,-20 52,20 Q48,46 36,58 Q40,24 26,-6 Z" fill="#e2c27a" stroke="#14141f" stroke-width="4" stroke-linejoin="round"/><path d="M-31,-8 Q-35,-48 0,-50 Q35,-48 31,-8 Q26,-30 4,-34 Q-14,-22 -31,-8 Z" fill="#e2c27a" stroke="#14141f" stroke-width="4"/><circle cx="30" cy="-30" r="6" fill="#dc052d" stroke="#14141f" stroke-width="2"/> (inserted hair/beard markup).
+     Rig (same ids as the classic parts): w3-HARx, w3-HARx-body, w3-HARx-legL/-legR, w3-HARx-armL/-armR (origin top), w3-HARx-head, w3-HARx-pupL/-pupR,
+     w3-HARx-m-smile / w3-HARx-m-o, w3-HARx-lids. -->
+<g id="w3-HARx">
+  <g id="w3-HARx-body">
+    <g id="w3-HARx-legL"><rect x="-27" y="-152" width="21" height="150" rx="9" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><rect x="-29" y="-66" width="25" height="52" rx="5" fill="#dc052d" stroke="#14141f" stroke-width="4" /><path d="M-36,-2 Q-36,-16 -18,-16 Q-4,-16 -2,-6 L-2,0 L-36,0 Z" fill="#111" /></g>
+    <g id="w3-HARx-legR"><rect x="6" y="-152" width="21" height="150" rx="9" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><rect x="4" y="-66" width="25" height="52" rx="5" fill="#dc052d" stroke="#14141f" stroke-width="4" /><path d="M36,-2 Q36,-16 18,-16 Q4,-16 2,-6 L2,0 L36,0 Z" fill="#111" /></g>
+    <path d="M-38,-166 L38,-166 L40,-124 L4,-124 L0,-134 L-4,-124 L-40,-124 Z" fill="#dc052d" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <clipPath id="w3-HARx-clip"><path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" /></clipPath>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="#dc052d" />
+    <g clip-path="url(#w3-HARx-clip)" fill="#dc052d" opacity="0"><rect x="-56" y="-300" width="18" height="150" /><rect x="-20" y="-300" width="18" height="150" /><rect x="16" y="-300" width="18" height="150" /></g>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="none" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <path d="M-34,-250 Q-10,-238 -6,-200 M34,-250 Q10,-238 6,-200" fill="none" stroke="#14141f" stroke-width="2.5" opacity="0.35" />
+    <path d="M-16,-282 L0,-266 L16,-282" fill="none" stroke="#14141f" stroke-width="5" stroke-linecap="round" />
+    <text id="w3-HARx-num" class="num" data-layout-ignore x="0" y="-206" text-anchor="middle" font-family="Inter" font-weight="900" font-size="42" fill="#fff" stroke="#14141f" stroke-width="2"></text>
+    <g transform="translate(-54,-272)"><g id="w3-HARx-armL"><rect x="-9" y="0" width="19" height="104" rx="9" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><rect x="-11" y="-2" width="23" height="34" rx="8" fill="#dc052d" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /></g></g>
+    <g transform="translate(54,-272)"><g id="w3-HARx-armR"><rect x="-10" y="0" width="19" height="104" rx="9" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><rect x="-12" y="-2" width="23" height="34" rx="8" fill="#dc052d" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /></g></g>
+    <rect x="-10" y="-298" width="20" height="20" fill="#f0c8a6" stroke="#14141f" stroke-width="4" />
+    <g transform="translate(0,-322)"><g id="w3-HARx-head">
+      <circle cx="-29" cy="0" r="7" fill="#f0c8a6" stroke="#14141f" stroke-width="4" />
+      <circle cx="29" cy="0" r="7" fill="#f0c8a6" stroke="#14141f" stroke-width="4" />
+      <path d="M-29,-20 Q-31,18 -14,32 Q0,40 14,32 Q31,18 29,-20 Q0,-40 -29,-20 Z" fill="#f0c8a6" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+      <path d="M-14,30 Q0,36 14,30" fill="none" stroke="#14141f" stroke-width="2" opacity="0.4" />
+      <ellipse cx="-11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <ellipse cx="11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <circle id="w3-HARx-pupL" cx="-10" cy="-1.5" r="3.4" fill="#14141f" />
+      <circle id="w3-HARx-pupR" cx="12" cy="-1.5" r="3.4" fill="#14141f" />
+      <g id="w3-HARx-lids" opacity="0"><ellipse cx="-11" cy="-2" rx="8" ry="6.5" fill="#f0c8a6" /><ellipse cx="11" cy="-2" rx="8" ry="6.5" fill="#f0c8a6" /></g>
+      <path d="M-21,-13 L-4,-9" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M4,-9 L21,-13" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M0,0 L-3,10 L2,11" fill="none" stroke="#14141f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M30,-30 Q58,-20 52,20 Q48,46 36,58 Q40,24 26,-6 Z" fill="#e2c27a" stroke="#14141f" stroke-width="4" stroke-linejoin="round"/><path d="M-31,-8 Q-35,-48 0,-50 Q35,-48 31,-8 Q26,-30 4,-34 Q-14,-22 -31,-8 Z" fill="#e2c27a" stroke="#14141f" stroke-width="4"/><circle cx="30" cy="-30" r="6" fill="#dc052d" stroke="#14141f" stroke-width="2"/>
+      <path id="w3-HARx-m-smile" d="M-9,20 Q0,25 9,20" fill="none" stroke="#14141f" stroke-width="3.5" stroke-linecap="round" />
+      <ellipse id="w3-HARx-m-o" cx="0" cy="22" rx="5" ry="6" fill="#4a1414" stroke="#14141f" stroke-width="3" opacity="0" />
+    </g></g>
+  </g>
+</g>
+</svg></div>
+            <div class="w3b" id="w3-BUE"><svg width="520" height="700" viewBox="-260 -560 520 700" style="position:absolute;left:-260px;top:-560px;overflow:visible"><ellipse cx="0" cy="4" rx="64" ry="13" fill="#000" opacity="0.38"/><!-- Athletic footballer, "broadcast" style (Season 2 style test): longer legs, broad shoulders, smaller head, small eyes, sharp brows,
+     a real jawline - less cute than the classic rig. Origin = between the feet, ~360 tall.
+     Placeholders: #dc052d (shirt), #dc052d (stripes, set 0 0..1), #dc052d, #dc052d, #fff, , #f0c8a6, <path d="M30,-30 Q58,-20 52,20 Q48,46 36,58 Q40,24 26,-6 Z" fill="#d9b46a" stroke="#14141f" stroke-width="4" stroke-linejoin="round"/><path d="M-31,-8 Q-35,-48 0,-50 Q35,-48 31,-8 Q26,-30 4,-34 Q-14,-22 -31,-8 Z" fill="#d9b46a" stroke="#14141f" stroke-width="4"/><circle cx="30" cy="-30" r="6" fill="#dc052d" stroke="#14141f" stroke-width="2"/> (inserted hair/beard markup).
+     Rig (same ids as the classic parts): w3-BUEx, w3-BUEx-body, w3-BUEx-legL/-legR, w3-BUEx-armL/-armR (origin top), w3-BUEx-head, w3-BUEx-pupL/-pupR,
+     w3-BUEx-m-smile / w3-BUEx-m-o, w3-BUEx-lids. -->
+<g id="w3-BUEx">
+  <g id="w3-BUEx-body">
+    <g id="w3-BUEx-legL"><rect x="-27" y="-152" width="21" height="150" rx="9" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><rect x="-29" y="-66" width="25" height="52" rx="5" fill="#dc052d" stroke="#14141f" stroke-width="4" /><path d="M-36,-2 Q-36,-16 -18,-16 Q-4,-16 -2,-6 L-2,0 L-36,0 Z" fill="#111" /></g>
+    <g id="w3-BUEx-legR"><rect x="6" y="-152" width="21" height="150" rx="9" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><rect x="4" y="-66" width="25" height="52" rx="5" fill="#dc052d" stroke="#14141f" stroke-width="4" /><path d="M36,-2 Q36,-16 18,-16 Q4,-16 2,-6 L2,0 L36,0 Z" fill="#111" /></g>
+    <path d="M-38,-166 L38,-166 L40,-124 L4,-124 L0,-134 L-4,-124 L-40,-124 Z" fill="#dc052d" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <clipPath id="w3-BUEx-clip"><path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" /></clipPath>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="#dc052d" />
+    <g clip-path="url(#w3-BUEx-clip)" fill="#dc052d" opacity="0"><rect x="-56" y="-300" width="18" height="150" /><rect x="-20" y="-300" width="18" height="150" /><rect x="16" y="-300" width="18" height="150" /></g>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="none" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <path d="M-34,-250 Q-10,-238 -6,-200 M34,-250 Q10,-238 6,-200" fill="none" stroke="#14141f" stroke-width="2.5" opacity="0.35" />
+    <path d="M-16,-282 L0,-266 L16,-282" fill="none" stroke="#14141f" stroke-width="5" stroke-linecap="round" />
+    <text id="w3-BUEx-num" class="num" data-layout-ignore x="0" y="-206" text-anchor="middle" font-family="Inter" font-weight="900" font-size="42" fill="#fff" stroke="#14141f" stroke-width="2"></text>
+    <g transform="translate(-54,-272)"><g id="w3-BUEx-armL"><rect x="-9" y="0" width="19" height="104" rx="9" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><rect x="-11" y="-2" width="23" height="34" rx="8" fill="#dc052d" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /></g></g>
+    <g transform="translate(54,-272)"><g id="w3-BUEx-armR"><rect x="-10" y="0" width="19" height="104" rx="9" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><rect x="-12" y="-2" width="23" height="34" rx="8" fill="#dc052d" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /></g></g>
+    <rect x="-10" y="-298" width="20" height="20" fill="#f0c8a6" stroke="#14141f" stroke-width="4" />
+    <g transform="translate(0,-322)"><g id="w3-BUEx-head">
+      <circle cx="-29" cy="0" r="7" fill="#f0c8a6" stroke="#14141f" stroke-width="4" />
+      <circle cx="29" cy="0" r="7" fill="#f0c8a6" stroke="#14141f" stroke-width="4" />
+      <path d="M-29,-20 Q-31,18 -14,32 Q0,40 14,32 Q31,18 29,-20 Q0,-40 -29,-20 Z" fill="#f0c8a6" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+      <path d="M-14,30 Q0,36 14,30" fill="none" stroke="#14141f" stroke-width="2" opacity="0.4" />
+      <ellipse cx="-11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <ellipse cx="11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <circle id="w3-BUEx-pupL" cx="-10" cy="-1.5" r="3.4" fill="#14141f" />
+      <circle id="w3-BUEx-pupR" cx="12" cy="-1.5" r="3.4" fill="#14141f" />
+      <g id="w3-BUEx-lids" opacity="0"><ellipse cx="-11" cy="-2" rx="8" ry="6.5" fill="#f0c8a6" /><ellipse cx="11" cy="-2" rx="8" ry="6.5" fill="#f0c8a6" /></g>
+      <path d="M-21,-13 L-4,-9" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M4,-9 L21,-13" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M0,0 L-3,10 L2,11" fill="none" stroke="#14141f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M30,-30 Q58,-20 52,20 Q48,46 36,58 Q40,24 26,-6 Z" fill="#d9b46a" stroke="#14141f" stroke-width="4" stroke-linejoin="round"/><path d="M-31,-8 Q-35,-48 0,-50 Q35,-48 31,-8 Q26,-30 4,-34 Q-14,-22 -31,-8 Z" fill="#d9b46a" stroke="#14141f" stroke-width="4"/><circle cx="30" cy="-30" r="6" fill="#dc052d" stroke="#14141f" stroke-width="2"/>
+      <path id="w3-BUEx-m-smile" d="M-9,20 Q0,25 9,20" fill="none" stroke="#14141f" stroke-width="3.5" stroke-linecap="round" />
+      <ellipse id="w3-BUEx-m-o" cx="0" cy="22" rx="5" ry="6" fill="#4a1414" stroke="#14141f" stroke-width="3" opacity="0" />
+    </g></g>
+  </g>
+</g>
+</svg></div>
+            <div class="w3b" id="w3-GWI"><svg width="520" height="700" viewBox="-260 -560 520 700" style="position:absolute;left:-260px;top:-560px;overflow:visible"><ellipse cx="0" cy="4" rx="64" ry="13" fill="#000" opacity="0.38"/><!-- Athletic footballer, "broadcast" style (Season 2 style test): longer legs, broad shoulders, smaller head, small eyes, sharp brows,
+     a real jawline - less cute than the classic rig. Origin = between the feet, ~360 tall.
+     Placeholders: #dc052d (shirt), #dc052d (stripes, set 0 0..1), #dc052d, #dc052d, #fff, , #efc49e, <path d="M30,-30 Q58,-20 52,20 Q48,46 36,58 Q40,24 26,-6 Z" fill="#b8894f" stroke="#14141f" stroke-width="4" stroke-linejoin="round"/><path d="M-31,-8 Q-35,-48 0,-50 Q35,-48 31,-8 Q26,-30 4,-34 Q-14,-22 -31,-8 Z" fill="#b8894f" stroke="#14141f" stroke-width="4"/><circle cx="30" cy="-30" r="6" fill="#dc052d" stroke="#14141f" stroke-width="2"/> (inserted hair/beard markup).
+     Rig (same ids as the classic parts): w3-GWIx, w3-GWIx-body, w3-GWIx-legL/-legR, w3-GWIx-armL/-armR (origin top), w3-GWIx-head, w3-GWIx-pupL/-pupR,
+     w3-GWIx-m-smile / w3-GWIx-m-o, w3-GWIx-lids. -->
+<g id="w3-GWIx">
+  <g id="w3-GWIx-body">
+    <g id="w3-GWIx-legL"><rect x="-27" y="-152" width="21" height="150" rx="9" fill="#efc49e" stroke="#14141f" stroke-width="5" /><rect x="-29" y="-66" width="25" height="52" rx="5" fill="#dc052d" stroke="#14141f" stroke-width="4" /><path d="M-36,-2 Q-36,-16 -18,-16 Q-4,-16 -2,-6 L-2,0 L-36,0 Z" fill="#111" /></g>
+    <g id="w3-GWIx-legR"><rect x="6" y="-152" width="21" height="150" rx="9" fill="#efc49e" stroke="#14141f" stroke-width="5" /><rect x="4" y="-66" width="25" height="52" rx="5" fill="#dc052d" stroke="#14141f" stroke-width="4" /><path d="M36,-2 Q36,-16 18,-16 Q4,-16 2,-6 L2,0 L36,0 Z" fill="#111" /></g>
+    <path d="M-38,-166 L38,-166 L40,-124 L4,-124 L0,-134 L-4,-124 L-40,-124 Z" fill="#dc052d" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <clipPath id="w3-GWIx-clip"><path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" /></clipPath>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="#dc052d" />
+    <g clip-path="url(#w3-GWIx-clip)" fill="#dc052d" opacity="0"><rect x="-56" y="-300" width="18" height="150" /><rect x="-20" y="-300" width="18" height="150" /><rect x="16" y="-300" width="18" height="150" /></g>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="none" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <path d="M-34,-250 Q-10,-238 -6,-200 M34,-250 Q10,-238 6,-200" fill="none" stroke="#14141f" stroke-width="2.5" opacity="0.35" />
+    <path d="M-16,-282 L0,-266 L16,-282" fill="none" stroke="#14141f" stroke-width="5" stroke-linecap="round" />
+    <text id="w3-GWIx-num" class="num" data-layout-ignore x="0" y="-206" text-anchor="middle" font-family="Inter" font-weight="900" font-size="42" fill="#fff" stroke="#14141f" stroke-width="2"></text>
+    <g transform="translate(-54,-272)"><g id="w3-GWIx-armL"><rect x="-9" y="0" width="19" height="104" rx="9" fill="#efc49e" stroke="#14141f" stroke-width="5" /><rect x="-11" y="-2" width="23" height="34" rx="8" fill="#dc052d" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#efc49e" stroke="#14141f" stroke-width="5" /></g></g>
+    <g transform="translate(54,-272)"><g id="w3-GWIx-armR"><rect x="-10" y="0" width="19" height="104" rx="9" fill="#efc49e" stroke="#14141f" stroke-width="5" /><rect x="-12" y="-2" width="23" height="34" rx="8" fill="#dc052d" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#efc49e" stroke="#14141f" stroke-width="5" /></g></g>
+    <rect x="-10" y="-298" width="20" height="20" fill="#efc49e" stroke="#14141f" stroke-width="4" />
+    <g transform="translate(0,-322)"><g id="w3-GWIx-head">
+      <circle cx="-29" cy="0" r="7" fill="#efc49e" stroke="#14141f" stroke-width="4" />
+      <circle cx="29" cy="0" r="7" fill="#efc49e" stroke="#14141f" stroke-width="4" />
+      <path d="M-29,-20 Q-31,18 -14,32 Q0,40 14,32 Q31,18 29,-20 Q0,-40 -29,-20 Z" fill="#efc49e" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+      <path d="M-14,30 Q0,36 14,30" fill="none" stroke="#14141f" stroke-width="2" opacity="0.4" />
+      <ellipse cx="-11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <ellipse cx="11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <circle id="w3-GWIx-pupL" cx="-10" cy="-1.5" r="3.4" fill="#14141f" />
+      <circle id="w3-GWIx-pupR" cx="12" cy="-1.5" r="3.4" fill="#14141f" />
+      <g id="w3-GWIx-lids" opacity="0"><ellipse cx="-11" cy="-2" rx="8" ry="6.5" fill="#efc49e" /><ellipse cx="11" cy="-2" rx="8" ry="6.5" fill="#efc49e" /></g>
+      <path d="M-21,-13 L-4,-9" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M4,-9 L21,-13" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M0,0 L-3,10 L2,11" fill="none" stroke="#14141f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M30,-30 Q58,-20 52,20 Q48,46 36,58 Q40,24 26,-6 Z" fill="#b8894f" stroke="#14141f" stroke-width="4" stroke-linejoin="round"/><path d="M-31,-8 Q-35,-48 0,-50 Q35,-48 31,-8 Q26,-30 4,-34 Q-14,-22 -31,-8 Z" fill="#b8894f" stroke="#14141f" stroke-width="4"/><circle cx="30" cy="-30" r="6" fill="#dc052d" stroke="#14141f" stroke-width="2"/>
+      <path id="w3-GWIx-m-smile" d="M-9,20 Q0,25 9,20" fill="none" stroke="#14141f" stroke-width="3.5" stroke-linecap="round" />
+      <ellipse id="w3-GWIx-m-o" cx="0" cy="22" rx="5" ry="6" fill="#4a1414" stroke="#14141f" stroke-width="3" opacity="0" />
+    </g></g>
+  </g>
+</g>
+</svg></div>
+            <div class="w3b" id="w3-VIG"><svg width="520" height="700" viewBox="-260 -560 520 700" style="position:absolute;left:-260px;top:-560px;overflow:visible"><ellipse cx="0" cy="4" rx="64" ry="13" fill="#000" opacity="0.38"/><!-- Athletic footballer, "broadcast" style (Season 2 style test): longer legs, broad shoulders, smaller head, small eyes, sharp brows,
+     a real jawline - less cute than the classic rig. Origin = between the feet, ~360 tall.
+     Placeholders: #dc052d (shirt), #dc052d (stripes, set 0 0..1), #dc052d, #dc052d, #fff, , #f0c8a6, <circle cx="0" cy="-56" r="15" fill="#c9a46a" stroke="#14141f" stroke-width="4"/><path d="M-31,-10 Q-34,-48 0,-50 Q34,-48 31,-10 Q24,-32 0,-34 Q-24,-32 -31,-10 Z" fill="#c9a46a" stroke="#14141f" stroke-width="4"/> (inserted hair/beard markup).
+     Rig (same ids as the classic parts): w3-VIGx, w3-VIGx-body, w3-VIGx-legL/-legR, w3-VIGx-armL/-armR (origin top), w3-VIGx-head, w3-VIGx-pupL/-pupR,
+     w3-VIGx-m-smile / w3-VIGx-m-o, w3-VIGx-lids. -->
+<g id="w3-VIGx">
+  <g id="w3-VIGx-body">
+    <g id="w3-VIGx-legL"><rect x="-27" y="-152" width="21" height="150" rx="9" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><rect x="-29" y="-66" width="25" height="52" rx="5" fill="#dc052d" stroke="#14141f" stroke-width="4" /><path d="M-36,-2 Q-36,-16 -18,-16 Q-4,-16 -2,-6 L-2,0 L-36,0 Z" fill="#111" /></g>
+    <g id="w3-VIGx-legR"><rect x="6" y="-152" width="21" height="150" rx="9" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><rect x="4" y="-66" width="25" height="52" rx="5" fill="#dc052d" stroke="#14141f" stroke-width="4" /><path d="M36,-2 Q36,-16 18,-16 Q4,-16 2,-6 L2,0 L36,0 Z" fill="#111" /></g>
+    <path d="M-38,-166 L38,-166 L40,-124 L4,-124 L0,-134 L-4,-124 L-40,-124 Z" fill="#dc052d" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <clipPath id="w3-VIGx-clip"><path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" /></clipPath>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="#dc052d" />
+    <g clip-path="url(#w3-VIGx-clip)" fill="#dc052d" opacity="0"><rect x="-56" y="-300" width="18" height="150" /><rect x="-20" y="-300" width="18" height="150" /><rect x="16" y="-300" width="18" height="150" /></g>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="none" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <path d="M-34,-250 Q-10,-238 -6,-200 M34,-250 Q10,-238 6,-200" fill="none" stroke="#14141f" stroke-width="2.5" opacity="0.35" />
+    <path d="M-16,-282 L0,-266 L16,-282" fill="none" stroke="#14141f" stroke-width="5" stroke-linecap="round" />
+    <text id="w3-VIGx-num" class="num" data-layout-ignore x="0" y="-206" text-anchor="middle" font-family="Inter" font-weight="900" font-size="42" fill="#fff" stroke="#14141f" stroke-width="2"></text>
+    <g transform="translate(-54,-272)"><g id="w3-VIGx-armL"><rect x="-9" y="0" width="19" height="104" rx="9" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><rect x="-11" y="-2" width="23" height="34" rx="8" fill="#dc052d" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /></g></g>
+    <g transform="translate(54,-272)"><g id="w3-VIGx-armR"><rect x="-10" y="0" width="19" height="104" rx="9" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /><rect x="-12" y="-2" width="23" height="34" rx="8" fill="#dc052d" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#f0c8a6" stroke="#14141f" stroke-width="5" /></g></g>
+    <rect x="-10" y="-298" width="20" height="20" fill="#f0c8a6" stroke="#14141f" stroke-width="4" />
+    <g transform="translate(0,-322)"><g id="w3-VIGx-head">
+      <circle cx="-29" cy="0" r="7" fill="#f0c8a6" stroke="#14141f" stroke-width="4" />
+      <circle cx="29" cy="0" r="7" fill="#f0c8a6" stroke="#14141f" stroke-width="4" />
+      <path d="M-29,-20 Q-31,18 -14,32 Q0,40 14,32 Q31,18 29,-20 Q0,-40 -29,-20 Z" fill="#f0c8a6" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+      <path d="M-14,30 Q0,36 14,30" fill="none" stroke="#14141f" stroke-width="2" opacity="0.4" />
+      <ellipse cx="-11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <ellipse cx="11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <circle id="w3-VIGx-pupL" cx="-10" cy="-1.5" r="3.4" fill="#14141f" />
+      <circle id="w3-VIGx-pupR" cx="12" cy="-1.5" r="3.4" fill="#14141f" />
+      <g id="w3-VIGx-lids" opacity="0"><ellipse cx="-11" cy="-2" rx="8" ry="6.5" fill="#f0c8a6" /><ellipse cx="11" cy="-2" rx="8" ry="6.5" fill="#f0c8a6" /></g>
+      <path d="M-21,-13 L-4,-9" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M4,-9 L21,-13" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M0,0 L-3,10 L2,11" fill="none" stroke="#14141f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="0" cy="-56" r="15" fill="#c9a46a" stroke="#14141f" stroke-width="4"/><path d="M-31,-10 Q-34,-48 0,-50 Q34,-48 31,-10 Q24,-32 0,-34 Q-24,-32 -31,-10 Z" fill="#c9a46a" stroke="#14141f" stroke-width="4"/>
+      <path id="w3-VIGx-m-smile" d="M-9,20 Q0,25 9,20" fill="none" stroke="#14141f" stroke-width="3.5" stroke-linecap="round" />
+      <ellipse id="w3-VIGx-m-o" cx="0" cy="22" rx="5" ry="6" fill="#4a1414" stroke="#14141f" stroke-width="3" opacity="0" />
+    </g></g>
+  </g>
+</g>
+</svg></div>
+            <div class="w3b" id="w3-REF"><svg width="520" height="700" viewBox="-260 -560 520 700" style="position:absolute;left:-260px;top:-560px;overflow:visible"><ellipse cx="0" cy="4" rx="64" ry="13" fill="#000" opacity="0.38"/><!-- Athletic footballer, "broadcast" style (Season 2 style test): longer legs, broad shoulders, smaller head, small eyes, sharp brows,
+     a real jawline - less cute than the classic rig. Origin = between the feet, ~360 tall.
+     Placeholders: #111111 (shirt), #111111 (stripes, set 0 0..1), #111111, #111111, #ffd23f, , #e3b48c, <path d="M-30,-14 Q-33,-46 0,-48 Q33,-46 30,-14 Q22,-30 0,-31 Q-22,-30 -30,-14 Z" fill="#6b4a2a" stroke="#14141f" stroke-width="4"/> (inserted hair/beard markup).
+     Rig (same ids as the classic parts): w3-REFx, w3-REFx-body, w3-REFx-legL/-legR, w3-REFx-armL/-armR (origin top), w3-REFx-head, w3-REFx-pupL/-pupR,
+     w3-REFx-m-smile / w3-REFx-m-o, w3-REFx-lids. -->
+<g id="w3-REFx">
+  <g id="w3-REFx-body">
+    <g id="w3-REFx-legL"><rect x="-27" y="-152" width="21" height="150" rx="9" fill="#e3b48c" stroke="#14141f" stroke-width="5" /><rect x="-29" y="-66" width="25" height="52" rx="5" fill="#111111" stroke="#14141f" stroke-width="4" /><path d="M-36,-2 Q-36,-16 -18,-16 Q-4,-16 -2,-6 L-2,0 L-36,0 Z" fill="#111" /></g>
+    <g id="w3-REFx-legR"><rect x="6" y="-152" width="21" height="150" rx="9" fill="#e3b48c" stroke="#14141f" stroke-width="5" /><rect x="4" y="-66" width="25" height="52" rx="5" fill="#111111" stroke="#14141f" stroke-width="4" /><path d="M36,-2 Q36,-16 18,-16 Q4,-16 2,-6 L2,0 L36,0 Z" fill="#111" /></g>
+    <path d="M-38,-166 L38,-166 L40,-124 L4,-124 L0,-134 L-4,-124 L-40,-124 Z" fill="#111111" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <clipPath id="w3-REFx-clip"><path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" /></clipPath>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="#111111" />
+    <g clip-path="url(#w3-REFx-clip)" fill="#111111" opacity="0"><rect x="-56" y="-300" width="18" height="150" /><rect x="-20" y="-300" width="18" height="150" /><rect x="16" y="-300" width="18" height="150" /></g>
+    <path d="M-50,-276 Q-56,-214 -38,-162 L38,-162 Q56,-214 50,-276 Q0,-290 -50,-276 Z" fill="none" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+    <path d="M-34,-250 Q-10,-238 -6,-200 M34,-250 Q10,-238 6,-200" fill="none" stroke="#14141f" stroke-width="2.5" opacity="0.35" />
+    <path d="M-16,-282 L0,-266 L16,-282" fill="none" stroke="#14141f" stroke-width="5" stroke-linecap="round" />
+    <text id="w3-REFx-num" class="num" data-layout-ignore x="0" y="-206" text-anchor="middle" font-family="Inter" font-weight="900" font-size="42" fill="#ffd23f" stroke="#14141f" stroke-width="2"></text>
+    <g transform="translate(-54,-272)"><g id="w3-REFx-armL"><rect x="-9" y="0" width="19" height="104" rx="9" fill="#e3b48c" stroke="#14141f" stroke-width="5" /><rect x="-11" y="-2" width="23" height="34" rx="8" fill="#111111" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#e3b48c" stroke="#14141f" stroke-width="5" /></g></g>
+    <g transform="translate(54,-272)"><g id="w3-REFx-armR"><rect x="-10" y="0" width="19" height="104" rx="9" fill="#e3b48c" stroke="#14141f" stroke-width="5" /><rect x="-12" y="-2" width="23" height="34" rx="8" fill="#111111" stroke="#14141f" stroke-width="5" /><circle cx="0" cy="110" r="11" fill="#e3b48c" stroke="#14141f" stroke-width="5" /></g></g>
+    <rect x="-10" y="-298" width="20" height="20" fill="#e3b48c" stroke="#14141f" stroke-width="4" />
+    <g transform="translate(0,-322)"><g id="w3-REFx-head">
+      <circle cx="-29" cy="0" r="7" fill="#e3b48c" stroke="#14141f" stroke-width="4" />
+      <circle cx="29" cy="0" r="7" fill="#e3b48c" stroke="#14141f" stroke-width="4" />
+      <path d="M-29,-20 Q-31,18 -14,32 Q0,40 14,32 Q31,18 29,-20 Q0,-40 -29,-20 Z" fill="#e3b48c" stroke="#14141f" stroke-width="5" stroke-linejoin="round" />
+      <path d="M-14,30 Q0,36 14,30" fill="none" stroke="#14141f" stroke-width="2" opacity="0.4" />
+      <ellipse cx="-11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <ellipse cx="11" cy="-2" rx="7" ry="5.5" fill="#fff" stroke="#14141f" stroke-width="2.5" />
+      <circle id="w3-REFx-pupL" cx="-10" cy="-1.5" r="3.4" fill="#14141f" />
+      <circle id="w3-REFx-pupR" cx="12" cy="-1.5" r="3.4" fill="#14141f" />
+      <g id="w3-REFx-lids" opacity="0"><ellipse cx="-11" cy="-2" rx="8" ry="6.5" fill="#e3b48c" /><ellipse cx="11" cy="-2" rx="8" ry="6.5" fill="#e3b48c" /></g>
+      <path d="M-21,-13 L-4,-9" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M4,-9 L21,-13" stroke="#14141f" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M0,0 L-3,10 L2,11" fill="none" stroke="#14141f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-30,-14 Q-33,-46 0,-48 Q33,-46 30,-14 Q22,-30 0,-31 Q-22,-30 -30,-14 Z" fill="#6b4a2a" stroke="#14141f" stroke-width="4"/>
+      <path id="w3-REFx-m-smile" d="M-9,20 Q0,25 9,20" fill="none" stroke="#14141f" stroke-width="3.5" stroke-linecap="round" />
+      <ellipse id="w3-REFx-m-o" cx="0" cy="22" rx="5" ry="6" fill="#4a1414" stroke="#14141f" stroke-width="3" opacity="0" />
+    </g></g>
+  </g>
+</g>
+</svg></div>
+            <div class="w3b" id="w3-book"><svg width="260" height="200" viewBox="-130 -175 260 200" style="position:absolute;left:-130px;top:-175px;overflow:visible"><rect x="-110" y="-150" width="220" height="150" rx="10" fill="#1a3a6b" stroke="#14141f" stroke-width="7"/><rect x="-100" y="-142" width="200" height="134" rx="6" fill="#f4efe6" stroke="#14141f" stroke-width="3"/><path d="M0,-142 L0,-8" stroke="#14141f" stroke-width="4"/><text x="-50" y="-112" text-anchor="middle" font-family="Inter" font-weight="900" font-size="20" fill="#1a3a6b">DFB RULES</text><rect x="-90" y="-96" width="70" height="6" rx="3" fill="#9aa3ad"/><rect x="-90" y="-82" width="61" height="6" rx="3" fill="#9aa3ad"/><rect x="-90" y="-68" width="52" height="6" rx="3" fill="#9aa3ad"/><rect x="-90" y="-54" width="63" height="6" rx="3" fill="#9aa3ad"/><rect x="-90" y="-40" width="54" height="6" rx="3" fill="#9aa3ad"/><rect x="12" y="-130" width="76" height="6" rx="3" fill="#9aa3ad"/><rect x="12" y="-116" width="69" height="6" rx="3" fill="#9aa3ad"/><rect x="12" y="-102" width="62" height="6" rx="3" fill="#9aa3ad"/><rect x="12" y="-88" width="55" height="6" rx="3" fill="#9aa3ad"/><rect x="12" y="-74" width="70" height="6" rx="3" fill="#9aa3ad"/><rect x="12" y="-60" width="63" height="6" rx="3" fill="#9aa3ad"/><rect x="12" y="-46" width="56" height="6" rx="3" fill="#9aa3ad"/><rect x="12" y="-32" width="71" height="6" rx="3" fill="#9aa3ad"/><g transform="rotate(-14 40 -70)"><rect x="-30" y="-98" width="150" height="50" rx="8" fill="none" stroke="#e0412f" stroke-width="7"/><text x="45" y="-62" text-anchor="middle" font-family="Inter" font-weight="900" font-size="26" fill="#e0412f">NOT ALLOWED</text></g></svg></div>
+            <div class="w3b" id="w3-sign"><svg width="380" height="340" viewBox="-190 -320 380 340" style="position:absolute;left:-190px;top:-320px;overflow:visible"><rect x="-12" y="-260" width="24" height="260" fill="#7a5230" stroke="#14141f" stroke-width="5"/><rect x="-170" y="-300" width="340" height="110" rx="8" fill="#a8743f" stroke="#14141f" stroke-width="7"/><path d="M-160,-270 L160,-270 M-160,-240 L160,-240 M-160,-210 L160,-210" stroke="#8a5d30" stroke-width="3"/><text x="0" y="-228" text-anchor="middle" font-family="Inter" font-weight="900" font-size="58" fill="#fff6e0" stroke="#3a2410" stroke-width="3" paint-order="stroke">KREISLIGA</text></svg></div>
+            <div class="w3b" id="w3-cow"><svg width="480" height="320" viewBox="-240 -290 480 320" style="position:absolute;left:-240px;top:-290px;overflow:visible"><ellipse cx="0" cy="4" rx="150" ry="20" fill="#000" opacity="0.3"/><rect x="-110" y="-90" width="22" height="90" rx="6" fill="#f4f4f2" stroke="#14141f" stroke-width="5"/><rect x="-70" y="-90" width="22" height="90" rx="6" fill="#f4f4f2" stroke="#14141f" stroke-width="5"/><rect x="50" y="-90" width="22" height="90" rx="6" fill="#f4f4f2" stroke="#14141f" stroke-width="5"/><rect x="90" y="-90" width="22" height="90" rx="6" fill="#f4f4f2" stroke="#14141f" stroke-width="5"/><rect x="-130" y="-200" width="250" height="120" rx="55" fill="#f4f4f2" stroke="#14141f" stroke-width="7"/><path d="M-90,-190 Q-60,-150 -96,-120 Q-120,-150 -90,-190 Z M10,-200 Q50,-160 20,-110 Q-10,-150 10,-200 Z M70,-150 Q100,-140 90,-100 Q60,-110 70,-150 Z" fill="#14141f"/><ellipse cx="150" cy="-190" rx="55" ry="48" fill="#f4f4f2" stroke="#14141f" stroke-width="7"/><ellipse cx="182" cy="-170" rx="30" ry="22" fill="#f3b3b8" stroke="#14141f" stroke-width="5"/><circle cx="140" cy="-205" r="7" fill="#14141f"/><circle cx="174" cy="-205" r="7" fill="#14141f"/><path d="M110,-232 L95,-262 M190,-232 L205,-262" stroke="#d9c49a" stroke-width="9" stroke-linecap="round"/><circle cx="150" cy="-128" r="14" fill="#e6b422" stroke="#14141f" stroke-width="4"/><path d="M-130,-170 Q-170,-150 -160,-110" stroke="#14141f" stroke-width="6" fill="none"/></svg></div>
+            <div class="w3b" id="w3-stand"><svg width="400" height="260" viewBox="-200 -230 400 260" style="position:absolute;left:-200px;top:-230px;overflow:visible"><rect x="-150" y="-150" width="300" height="150" fill="#f4efe6" stroke="#14141f" stroke-width="7"/><path d="M-175,-150 L175,-150 L150,-210 L-150,-210 Z" fill="#dc052d" stroke="#14141f" stroke-width="7"/><path d="M-120,-150 L-100,-210 M-60,-150 L-40,-210 M0,-150 L0,-210 M60,-150 L40,-210 M120,-150 L100,-210" stroke="#fff" stroke-width="10"/><text x="0" y="-104" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#8a3a1a">BRATWURST</text><text x="0" y="-58" text-anchor="middle" font-family="Inter" font-weight="800" font-size="30" fill="#14141f">2,50 €</text></svg></div>
+            <div class="w3b" id="w3-ballshadow"><svg width="120" height="60" viewBox="-60 -30 120 60" style="position:absolute;left:-60px;top:-30px;overflow:visible"><ellipse cx="0" cy="0" rx="40" ry="10" fill="#000"/></svg></div><div class="w3b" id="w3-ball"><svg width="200" height="200" viewBox="-100 -160 200 200" style="position:absolute;left:-100px;top:-160px;overflow:visible"><g transform="translate(0,-38)"><g id="w3-b"><g id="w3-b-spin"><g transform="scale(1.0)"><!-- Football. Origin = centre, r = 22. -->
+<g id="w3-bf">
+  <circle r="22" fill="#fff" stroke="#1a1a2e" stroke-width="4" />
+  <path d="M0,-8 L8,-2 L5,8 L-5,8 L-8,-2 Z" fill="#1a1a2e" />
+  <path d="M0,-8 L0,-21 M8,-2 L20,-6 M5,8 L12,18 M-5,8 L-12,18 M-8,-2 L-20,-6" stroke="#1a1a2e" stroke-width="3" />
+</g>
+</g></g></g></g></svg></div>
+          </div>
+          <canvas id="w3-fg" width="1080" height="1920"></canvas>
+          <div id="w3-bubs"></div>
+          <div class="w3-vig"></div>
+        </div>
+        <div class="logo">COULD<b>?</b></div>
+        <div class="live"><i></i>LIVE RECONSTRUCTION</div>
+        <div id="w3-ov"></div>
+      </div>
+      <script>
+        window.__T = {"duration": 33.243, "start": {"s1": 0.0, "s1.end": 3.564, "s2": 3.564, "s2.end": 7.702, "s3": 7.702, "s3.end": 13.327, "s4": 13.327, "s4.end": 17.058, "s5": 17.058, "s5.end": 19.19, "s6": 19.19, "s6.end": 23.707, "s7": 23.707, "s7.end": 26.953, "s8": 26.953, "s8.end": 30.307, "s9": 30.307, "s9.end": 33.243}, "cue": {"s1.women": 2.215, "s2.wk": 3.714, "s2.grew": 4.49, "s2.lai": 5.69, "s3.men": 7.852, "s3.zero": 10.12, "s3.wom": 10.876, "s3.eleven": 11.8, "s4.why": 13.477, "s4.har": 14.41, "s4.bue": 14.877, "s4.gwi": 15.21, "s4.vig": 15.744, "s5.follow": 17.208, "s5.q": 17.951, "s6.rules": 19.34, "s6.pro": 20.213, "s7.but": 23.857, "s7.mixed": 25.435, "s8.only": 27.103, "s8.kreis": 27.799, "s9.cm": 30.457, "s9.yn": 32.479}};
+        window.__hf = window.__hf || {};
+        window.__hf.buildReady = window.__hf.buildReady || {};
+        window.__hf.buildReady.world = new Promise((r) => { window.__worldReady = r; });
+      </script>
+      <script type="module">
+        import { createWorld } from "./assets/world/engine.js";
+        import plot from "./assets/world/director.js";
+        const w = createWorld(plot(window.__T));
+        window.addEventListener("hf-seek", (e) => w.renderAt(e.detail.time));
+        w.renderAt(0);
+        window.__worldReady();
+      </script>

@@ -1,0 +1,164 @@
+{
+ "id": "S2E17",
+ "title": "Could Bayern fill their injured squad with their women's team?",
+ "season": 2,
+ "episode": 17,
+ "format": "short",
+ "loop": true,
+ "world": true,
+ "provider": "prerecorded",
+ "voice": "elevenlabs:Nathaniel - Live Football Commentator (9rR45HW0vcBmpCbkc4m9)",
+ "preview_voice": "am_adam",
+ "speed": 1.0,
+ "caption": "Could Bayern fill their injured squad with their women's team? 🩼➡️⚽ Would YOU let them play? YES or NO 👇 #fcbayern #bayern #fcbayernfrauen #bundesliga #football #could #shorts | Music: \"Fusion - Dark Epic Trailer\" by E. Erkut (CC BY 3.0)",
+ "music": {
+  "src": "assets/music/fusion.wav",
+  "volume": 0.11,
+  "duck": true,
+  "credit": "Music: \"Fusion - Dark Epic Trailer\" by E. Erkut (CC BY 3.0) jamendo.com/track/1308697"
+ },
+ "scenes": [
+  {
+   "id": "s1-hook",
+   "text": "Could Bayern fill their injured squad with {{women}}their women's team?",
+   "sfx": [
+    {
+     "name": "creak",
+     "cue": "women",
+     "offset": -0.3,
+     "volume": 0.2
+    },
+    {
+     "name": "impact-bass-1",
+     "cue": "women",
+     "offset": 0.3,
+     "volume": 0.22
+    }
+   ]
+  },
+  {
+   "id": "s2-laimer",
+   "text": "{{wk}}This weekend, {{grew}}the list grew again: {{lai}}Laimer needs ankle surgery.",
+   "sfx": [
+    {
+     "name": "stomp",
+     "cue": "lai",
+     "offset": 0.2,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s3-data",
+   "text": "{{men}}Bayern men, last two league games: {{zero}}zero wins. {{wom}}Bayern women: {{eleven}}eleven wins from eleven.",
+   "sfx": [
+    {
+     "name": "tick",
+     "cue": "zero",
+     "offset": 0,
+     "volume": 0.2
+    },
+    {
+     "name": "ding",
+     "cue": "eleven",
+     "offset": 0.1,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s4-callup",
+   "text": "{{why}}So why not call up {{har}}Harder, {{bue}}Bühl, {{gwi}}Gwinn and {{vig}}Viggósdóttir?",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "cue": "har",
+     "offset": 0,
+     "volume": 0.18
+    },
+    {
+     "name": "swoosh",
+     "cue": "bue",
+     "offset": 0,
+     "volume": 0.18
+    },
+    {
+     "name": "swoosh",
+     "cue": "gwi",
+     "offset": 0,
+     "volume": 0.18
+    },
+    {
+     "name": "swoosh",
+     "cue": "vig",
+     "offset": 0,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s5-follow",
+   "text": "{{follow}}Like and follow. {{q}}Should they play?",
+   "sfx": []
+  },
+  {
+   "id": "s6-rules",
+   "text": "{{rules}}The rules say no: {{pro}}in German pro football, women can't play in a men's team.",
+   "sfx": [
+    {
+     "name": "page",
+     "cue": "rules",
+     "offset": 0,
+     "volume": 0.2
+    },
+    {
+     "name": "stomp",
+     "cue": "pro",
+     "offset": 0.2,
+     "volume": 0.2
+    },
+    {
+     "name": "whistle",
+     "cue": "pro",
+     "offset": 1.2,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s7-twist",
+   "text": "{{but}}But in Bavaria's amateur leagues, {{mixed}}mixed teams are allowed.",
+   "sfx": [
+    {
+     "name": "ding",
+     "cue": "mixed",
+     "offset": 0.1,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s8-kreis",
+   "text": "{{only}}So the only way: {{kreis}}Bayern would have to play in the Kreisliga.",
+   "sfx": [
+    {
+     "name": "bell",
+     "cue": "kreis",
+     "offset": 0.6,
+     "volume": 0.18
+    },
+    {
+     "name": "tweet",
+     "cue": "kreis",
+     "offset": 1.2,
+     "volume": 0.15
+    }
+   ]
+  },
+  {
+   "id": "s9-end",
+   "text": "{{cm}}Comment: would you let them play? {{yn}}Yes, or no?",
+   "sfx": []
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "s1-hook.part0.wav": {
+  "key": "a401dc587fb1c16762f217885239516dc720b667",
+  "words": [
+   {
+    "text": "could",
+    "start": 0,
+    "end": 0.287
+   },
+   {
+    "text": "buy",
+    "start": 0.287,
+    "end": 0.459
+   },
+   {
+    "text": "and",
+    "start": 0.459,
+    "end": 0.631
+   },
+   {
+    "text": "fill",
+    "start": 0.631,
+    "end": 0.86
+   },
+   {
+    "text": "their",
+    "start": 0.86,
+    "end": 1.147
+   },
+   {
+    "text": "injured",
+    "start": 1.147,
+    "end": 1.549
+   },
+   {
+    "text": "squad",
+    "start": 1.549,
+    "end": 1.835
+   },
+   {
+    "text": "with",
+    "start": 1.835,
+    "end": 2.065
+   },
+   {
+    "text": "their",
+    "start": 2.065,
+    "end": 2.352
+   },
+   {
+    "text": "women's",
+    "start": 2.352,
+    "end": 2.753
+   },
+   {
+    "text": "team?",
+    "start": 2.753,
+    "end": 3.04
+   }
+  ]
+ },
+ "s2-laimer.part0.wav": {
+  "key": "938181055e30164d2f792f791381435666d751e4",
+  "words": [
+   {
+    "text": "This",
+    "start": 0,
+    "end": 0.282
+   },
+   {
+    "text": "weekend",
+    "start": 0.282,
+    "end": 0.776
+   },
+   {
+    "text": "the",
+    "start": 0.776,
+    "end": 0.988
+   },
+   {
+    "text": "list",
+    "start": 0.988,
+    "end": 1.271
+   },
+   {
+    "text": "grew",
+    "start": 1.271,
+    "end": 1.553
+   },
+   {
+    "text": "again,",
+    "start": 1.553,
+    "end": 1.976
+   },
+   {
+    "text": "Lamer",
+    "start": 1.976,
+    "end": 2.329
+   },
+   {
+    "text": "needs",
+    "start": 2.329,
+    "end": 2.682
+   },
+   {
+    "text": "ankle",
+    "start": 2.682,
+    "end": 3.035
+   },
+   {
+    "text": "surgery.",
+    "start": 3.035,
+    "end": 3.6
+   }
+  ]
+ },
+ "s3-data.part0.wav": {
+  "key": "58a5bbb1e404f80f2c821aa53a7268a62cf2ce29",
+  "words": [
+   {
+    "text": "Bayern",
+    "start": 0,
+    "end": 0.504
+   },
+   {
+    "text": "Men",
+    "start": 0.504,
+    "end": 0.756
+   },
+   {
+    "text": "last",
+    "start": 0.756,
+    "end": 1.092
+   },
+   {
+    "text": "two",
+    "start": 1.092,
+    "end": 1.344
+   },
+   {
+    "text": "league",
+    "start": 1.344,
+    "end": 1.848
+   },
+   {
+    "text": "games",
+    "start": 1.848,
+    "end": 2.268
+   },
+   {
+    "text": "zero",
+    "start": 2.268,
+    "end": 2.604
+   },
+   {
+    "text": "wins.",
+    "start": 2.604,
+    "end": 3.024
+   },
+   {
+    "text": "Bayern",
+    "start": 3.024,
+    "end": 3.528
+   },
+   {
+    "text": "women",
+    "start": 3.528,
+    "end": 3.948
+   },
+   {
+    "text": "11",
+    "start": 3.948,
+    "end": 4.116
+   },
+   {
+    "text": "wins",
+    "start": 4.116,
+    "end": 4.452
+   },
+   {
+    "text": "from",
+    "start": 4.452,
+    "end": 4.788
+   },
+   {
+    "text": "11.",
+    "start": 4.788,
+    "end": 5.04
+   }
+  ]
+ },
+ "s4-callup.part0.wav": {
+  "key": "e26e2d1cec31a7c7916b012d3ca772ad3632adac",
+  "words": [
+   {
+    "text": "So",
+    "start": 0,
+    "end": 0.133
+   },
+   {
+    "text": "why",
+    "start": 0.133,
+    "end": 0.333
+   },
+   {
+    "text": "not",
+    "start": 0.333,
+    "end": 0.533
+   },
+   {
+    "text": "call",
+    "start": 0.533,
+    "end": 0.8
+   },
+   {
+    "text": "up",
+    "start": 0.8,
+    "end": 0.933
+   },
+   {
+    "text": "Harder,",
+    "start": 0.933,
+    "end": 1.4
+   },
+   {
+    "text": "Boole,",
+    "start": 1.4,
+    "end": 1.8
+   },
+   {
+    "text": "Gwyn",
+    "start": 1.8,
+    "end": 2.067
+   },
+   {
+    "text": "and",
+    "start": 2.067,
+    "end": 2.267
+   },
+   {
+    "text": "Viggo's",
+    "start": 2.267,
+    "end": 2.733
+   },
+   {
+    "text": "Dothir?",
+    "start": 2.733,
+    "end": 3.2
+   }
+  ]
+ },
+ "s5-follow.part0.wav": {
+  "key": "ae384285eb10bd80178411b49500c52825d49da2",
+  "words": [
+   {
+    "text": "like",
+    "start": 0,
+    "end": 0.229
+   },
+   {
+    "text": "and",
+    "start": 0.229,
+    "end": 0.4
+   },
+   {
+    "text": "follow",
+    "start": 0.4,
+    "end": 0.743
+   },
+   {
+    "text": "should",
+    "start": 0.743,
+    "end": 1.086
+   },
+   {
+    "text": "they",
+    "start": 1.086,
+    "end": 1.314
+   },
+   {
+    "text": "play?",
+    "start": 1.314,
+    "end": 1.6
+   }
+  ]
+ },
+ "s6-rules.part0.wav": {
+  "key": "0c1a907b058bf8222c2bd767d19e63db498b6747",
+  "words": [
+   {
+    "text": "The",
+    "start": 0,
+    "end": 0.201
+   },
+   {
+    "text": "rules",
+    "start": 0.201,
+    "end": 0.537
+   },
+   {
+    "text": "say",
+    "start": 0.537,
+    "end": 0.738
+   },
+   {
+    "text": "no",
+    "start": 0.738,
+    "end": 0.873
+   },
+   {
+    "text": "in",
+    "start": 0.873,
+    "end": 1.007
+   },
+   {
+    "text": "German",
+    "start": 1.007,
+    "end": 1.409
+   },
+   {
+    "text": "pro",
+    "start": 1.409,
+    "end": 1.611
+   },
+   {
+    "text": "football",
+    "start": 1.611,
+    "end": 2.148
+   },
+   {
+    "text": "women",
+    "start": 2.148,
+    "end": 2.483
+   },
+   {
+    "text": "can't",
+    "start": 2.483,
+    "end": 2.819
+   },
+   {
+    "text": "play",
+    "start": 2.819,
+    "end": 3.087
+   },
+   {
+    "text": "in",
+    "start": 3.087,
+    "end": 3.222
+   },
+   {
+    "text": "a",
+    "start": 3.222,
+    "end": 3.289
+   },
+   {
+    "text": "men's",
+    "start": 3.289,
+    "end": 3.624
+   },
+   {
+    "text": "team.",
+    "start": 3.624,
+    "end": 3.96
+   }
+  ]
+ },
+ "s7-twist.part0.wav": {
+  "key": "53208380287a5de8b6f11093458a2abc0a7dd849",
+  "words": [
+   {
+    "text": "But",
+    "start": 0,
+    "end": 0.163
+   },
+   {
+    "text": "in",
+    "start": 0.163,
+    "end": 0.272
+   },
+   {
+    "text": "Bavaria's",
+    "start": 0.272,
+    "end": 0.762
+   },
+   {
+    "text": "amateur",
+    "start": 0.762,
+    "end": 1.142
+   },
+   {
+    "text": "leagues,",
+    "start": 1.142,
+    "end": 1.578
+   },
+   {
+    "text": "mixed",
+    "start": 1.578,
+    "end": 1.85
+   },
+   {
+    "text": "teams",
+    "start": 1.85,
+    "end": 2.122
+   },
+   {
+    "text": "are",
+    "start": 2.122,
+    "end": 2.285
+   },
+   {
+    "text": "allowed.",
+    "start": 2.285,
+    "end": 2.72
+   }
+  ]
+ },
+ "s8-kreis.part0.wav": {
+  "key": "5ff729aa0ef4ce16d186199201af166ec7e16385",
+  "words": [
+   {
+    "text": "So",
+    "start": 0,
+    "end": 0.116
+   },
+   {
+    "text": "the",
+    "start": 0.116,
+    "end": 0.29
+   },
+   {
+    "text": "only",
+    "start": 0.29,
+    "end": 0.522
+   },
+   {
+    "text": "way",
+    "start": 0.522,
+    "end": 0.696
+   },
+   {
+    "text": "Bayern",
+    "start": 0.696,
+    "end": 1.043
+   },
+   {
+    "text": "would",
+    "start": 1.043,
+    "end": 1.333
+   },
+   {
+    "text": "have",
+    "start": 1.333,
+    "end": 1.565
+   },
+   {
+    "text": "to",
+    "start": 1.565,
+    "end": 1.681
+   },
+   {
+    "text": "play",
+    "start": 1.681,
+    "end": 1.913
+   },
+   {
+    "text": "in",
+    "start": 1.913,
+    "end": 2.029
+   },
+   {
+    "text": "the",
+    "start": 2.029,
+    "end": 2.202
+   },
+   {
+    "text": "Kreislinga.",
+    "start": 2.202,
+    "end": 2.84
+   }
+  ]
+ },
+ "s9-end.part0.wav": {
+  "key": "c2e50eddc096be8ade7ee4d228e77695c57cc2b0",
+  "words": [
+   {
+    "text": "Comment,",
+    "start": 0,
+    "end": 0.578
+   },
+   {
+    "text": "would",
+    "start": 0.578,
+    "end": 0.939
+   },
+   {
+    "text": "you",
+    "start": 0.939,
+    "end": 1.156
+   },
+   {
+    "text": "let",
+    "start": 1.156,
+    "end": 1.372
+   },
+   {
+    "text": "them",
+    "start": 1.372,
+    "end": 1.661
+   },
+   {
+    "text": "play,",
+    "start": 1.661,
+    "end": 2.022
+   },
+   {
+    "text": "yes",
+    "start": 2.022,
+    "end": 2.239
+   },
+   {
+    "text": "or",
+    "start": 2.239,
+    "end": 2.383
+   },
+   {
+    "text": "no?",
+    "start": 2.383,
+    "end": 2.6
+   }
+  ]
+ }
+}
