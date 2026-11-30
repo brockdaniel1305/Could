@@ -316,13 +316,14 @@ def main():
         last = n == len(cfg["scenes"]) - 1
         # loop episodes (cfg "loop": true) end right after the last word, so the end runs straight into the hook
         end_tail = LOOP_TAIL if cfg.get("loop") else sc.get("tail", OUTRO_TAIL)
-        dur = round(LEAD + speech + (end_tail if last else sc.get("tail", TAIL)), 3)
-        local_words = [{"text": u["shown"], "start": round(LEAD + s, 3), "end": round(LEAD + e, 3)}
+        lead = sc.get("lead", LEAD)   # per-scene voice lead-in (hook scenes: 0.0 so the first word lands on frame 0)
+        dur = round(lead + speech + (end_tail if last else sc.get("tail", TAIL)), 3)
+        local_words = [{"text": u["shown"], "start": round(lead + s, 3), "end": round(lead + e, 3)}
                        for u, (s, e) in zip(units, spans)]
-        cues = {k: round(LEAD + spans[i][0], 3) if i < len(spans) else round(LEAD + speech, 3)
+        cues = {k: round(lead + spans[i][0], 3) if i < len(spans) else round(lead + speech, 3)
                 for k, i in cue_idx.items()}
         scenes.append({"id": sc["id"], "start": round(t, 3), "duration": dur, "voice": f"assets/voice/{wav.name}",
-                       "voiceStart": LEAD, "speech": round(speech, 3), "cues": cues, "words": local_words,
+                       "voiceStart": lead, "speech": round(speech, 3), "cues": cues, "words": local_words,
                        "sfx": sc.get("sfx", [])})
         all_words += [{**w, "start": round(w["start"] + t, 3), "end": round(w["end"] + t, 3)} for w in local_words]
         t += dur
@@ -355,7 +356,7 @@ def main():
     audio_tags, z, fx_n = [], 0, 0
     for s in scenes:
         z += 1
-        audio_tags.append(f'      <audio id="vo-{s["id"]}" class="clip" src="{s["voice"]}" data-start="{s["start"] + LEAD:.3f}" '
+        audio_tags.append(f'      <audio id="vo-{s["id"]}" class="clip" src="{s["voice"]}" data-start="{s["start"] + s["voiceStart"]:.3f}" '
                           f'data-duration="{s["speech"]:.3f}" data-track-index="20" data-volume="1"></audio>')
         for k, fx in enumerate(s["sfx"]):
             if fx["name"] not in SFX:

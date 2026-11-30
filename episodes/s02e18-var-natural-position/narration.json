@@ -1,0 +1,141 @@
+{
+ "id": "S2E18",
+ "title": "How obvious does a handball have to be for VAR?",
+ "season": 2,
+ "episode": 18,
+ "format": "short",
+ "loop": true,
+ "world": true,
+ "provider": "prerecorded",
+ "voice": "elevenlabs:Nathaniel - Live Football Commentator (9rR45HW0vcBmpCbkc4m9)",
+ "preview_voice": "am_adam",
+ "speed": 1.0,
+ "caption": "Gyökeres catches the ball. VAR: natural position. 🙌📺 Penalty or not? Comment YES or NO 👇 #arsenal #mancity #var #gyokeres #donnarumma #premierleague #football #could #shorts | Music: \"Fusion - Dark Epic Trailer\" by E. Erkut (CC BY 3.0)",
+ "music": {
+  "src": "assets/music/fusion.wav",
+  "volume": 0.11,
+  "duck": true,
+  "credit": "Music: \"Fusion - Dark Epic Trailer\" by E. Erkut (CC BY 3.0) jamendo.com/track/1308697"
+ },
+ "scenes": [
+  {
+   "id": "s1-hook",
+   "text": "Gyökeres catches the ball. {{var}}VAR: {{nat}}natural position.",
+   "sfx": [
+    {
+     "name": "ding",
+     "cue": "nat",
+     "offset": 0.0,
+     "volume": 0.22
+    }
+   ],
+   "lead": 0.02
+  },
+  {
+   "id": "s2-real",
+   "text": "{{what}}What really happened: {{stop}}in stoppage time, {{arm}}a header hits his arm. {{tuck}}VAR says: tucked in. {{nopen}}No penalty.",
+   "sfx": [
+    {
+     "name": "whistle",
+     "cue": "nopen",
+     "offset": 0.2,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s3-how",
+   "text": "{{how}}So how far can he go?",
+   "sfx": [
+    {
+     "name": "sting",
+     "cue": "how",
+     "offset": 0.4,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s4-juggle",
+   "text": "{{l2}}Level two: {{jug}}he juggles it with his hands. {{nat}}Natural position.",
+   "sfx": [
+    {
+     "name": "ding",
+     "cue": "nat",
+     "offset": 0.0,
+     "volume": 0.22
+    }
+   ]
+  },
+  {
+   "id": "s5-throw",
+   "text": "{{l3}}Level three: {{thr}}a throw-in. {{nat}}Natural position.",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "cue": "thr",
+     "offset": 0.1,
+     "volume": 0.18
+    },
+    {
+     "name": "net",
+     "cue": "thr",
+     "offset": 0.7,
+     "volume": 0.25
+    },
+    {
+     "name": "ding",
+     "cue": "nat",
+     "offset": 0.0,
+     "volume": 0.22
+    }
+   ]
+  },
+  {
+   "id": "s6-follow",
+   "text": "{{follow}}Like and follow. {{q}}Penalty, or not?",
+   "sfx": []
+  },
+  {
+   "id": "s7-donna",
+   "text": "{{same}}Same game: {{city}}City say Donnarumma was fouled at a corner. {{var}}VAR: no foul on the goalkeeper.",
+   "sfx": [
+    {
+     "name": "net",
+     "cue": "var",
+     "offset": -0.6,
+     "volume": 0.25
+    },
+    {
+     "name": "ding",
+     "cue": "var",
+     "offset": 0.6,
+     "volume": 0.22
+    }
+   ]
+  },
+  {
+   "id": "s8-bag",
+   "text": "{{l5}}Level five: {{bag}}he puts the ball in his bag… {{home}}and walks home. {{nat}}Natural position.",
+   "sfx": [
+    {
+     "name": "rustle",
+     "cue": "bag",
+     "offset": 0.4,
+     "volume": 0.18
+    },
+    {
+     "name": "ding",
+     "cue": "nat",
+     "offset": 0.0,
+     "volume": 0.22
+    }
+   ]
+  },
+  {
+   "id": "s9-end",
+   "text": "{{cm}}Comment: penalty, or not? {{yn}}Yes, or no?",
+   "sfx": []
+  }
+ ]
+}

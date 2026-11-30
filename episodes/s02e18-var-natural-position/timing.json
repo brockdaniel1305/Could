@@ -1,0 +1,666 @@
+{
+ "duration": 34.076,
+ "voice": "prerecorded:elevenlabs:Nathaniel - Live Football Commentator (9rR45HW0vcBmpCbkc4m9)",
+ "scenes": [
+  {
+   "id": "s1-hook",
+   "start": 0.0,
+   "duration": 3.732,
+   "voice": "assets/voice/s1-hook.wav",
+   "voiceStart": 0.02,
+   "speech": 3.312,
+   "cues": {
+    "var": 1.873,
+    "nat": 2.105
+   },
+   "words": [
+    {
+     "text": "Gy\u00f6keres",
+     "start": 0.02,
+     "end": 0.715
+    },
+    {
+     "text": "catches",
+     "start": 0.715,
+     "end": 1.255
+    },
+    {
+     "text": "the",
+     "start": 1.255,
+     "end": 1.487
+    },
+    {
+     "text": "ball.",
+     "start": 1.487,
+     "end": 1.873
+    },
+    {
+     "text": "VAR:",
+     "start": 1.873,
+     "end": 2.105
+    },
+    {
+     "text": "natural",
+     "start": 2.105,
+     "end": 2.645
+    },
+    {
+     "text": "position.",
+     "start": 2.645,
+     "end": 3.34
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "cue": "nat",
+     "offset": 0.0,
+     "volume": 0.22
+    }
+   ]
+  },
+  {
+   "id": "s2-real",
+   "start": 3.732,
+   "duration": 6.385,
+   "voice": "assets/voice/s2-real.wav",
+   "voiceStart": 0.15,
+   "speech": 5.835,
+   "cues": {
+    "what": 0.15,
+    "stop": 1.488,
+    "arm": 2.604,
+    "tuck": 3.942,
+    "nopen": 5.206
+   },
+   "words": [
+    {
+     "text": "What",
+     "start": 0.15,
+     "end": 0.447
+    },
+    {
+     "text": "really",
+     "start": 0.447,
+     "end": 0.894
+    },
+    {
+     "text": "happened:",
+     "start": 0.894,
+     "end": 1.488
+    },
+    {
+     "text": "in",
+     "start": 1.488,
+     "end": 1.637
+    },
+    {
+     "text": "stoppage",
+     "start": 1.637,
+     "end": 2.232
+    },
+    {
+     "text": "time,",
+     "start": 2.232,
+     "end": 2.604
+    },
+    {
+     "text": "a",
+     "start": 2.604,
+     "end": 2.678
+    },
+    {
+     "text": "header",
+     "start": 2.678,
+     "end": 3.124
+    },
+    {
+     "text": "hits",
+     "start": 3.124,
+     "end": 3.422
+    },
+    {
+     "text": "his",
+     "start": 3.422,
+     "end": 3.645
+    },
+    {
+     "text": "arm.",
+     "start": 3.645,
+     "end": 3.942
+    },
+    {
+     "text": "VAR",
+     "start": 3.942,
+     "end": 4.165
+    },
+    {
+     "text": "says:",
+     "start": 4.165,
+     "end": 4.537
+    },
+    {
+     "text": "tucked",
+     "start": 4.537,
+     "end": 4.983
+    },
+    {
+     "text": "in.",
+     "start": 4.983,
+     "end": 5.206
+    },
+    {
+     "text": "No",
+     "start": 5.206,
+     "end": 5.355
+    },
+    {
+     "text": "penalty.",
+     "start": 5.355,
+     "end": 5.95
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whistle",
+     "cue": "nopen",
+     "offset": 0.2,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s3-how",
+   "start": 10.117,
+   "duration": 1.763,
+   "voice": "assets/voice/s3-how.wav",
+   "voiceStart": 0.15,
+   "speech": 1.213,
+   "cues": {
+    "how": 0.15
+   },
+   "words": [
+    {
+     "text": "So",
+     "start": 0.15,
+     "end": 0.328
+    },
+    {
+     "text": "how",
+     "start": 0.328,
+     "end": 0.594
+    },
+    {
+     "text": "far",
+     "start": 0.594,
+     "end": 0.86
+    },
+    {
+     "text": "can",
+     "start": 0.86,
+     "end": 1.126
+    },
+    {
+     "text": "he",
+     "start": 1.126,
+     "end": 1.304
+    },
+    {
+     "text": "go?",
+     "start": 1.304,
+     "end": 1.57
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sting",
+     "cue": "how",
+     "offset": 0.4,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s4-juggle",
+   "start": 11.88,
+   "duration": 3.531,
+   "voice": "assets/voice/s4-juggle.wav",
+   "voiceStart": 0.15,
+   "speech": 2.981,
+   "cues": {
+    "l2": 0.15,
+    "jug": 0.597,
+    "nat": 2.129
+   },
+   "words": [
+    {
+     "text": "Level",
+     "start": 0.15,
+     "end": 0.469
+    },
+    {
+     "text": "two:",
+     "start": 0.469,
+     "end": 0.597
+    },
+    {
+     "text": "he",
+     "start": 0.597,
+     "end": 0.724
+    },
+    {
+     "text": "juggles",
+     "start": 0.724,
+     "end": 1.171
+    },
+    {
+     "text": "it",
+     "start": 1.171,
+     "end": 1.299
+    },
+    {
+     "text": "with",
+     "start": 1.299,
+     "end": 1.554
+    },
+    {
+     "text": "his",
+     "start": 1.554,
+     "end": 1.746
+    },
+    {
+     "text": "hands.",
+     "start": 1.746,
+     "end": 2.129
+    },
+    {
+     "text": "Natural",
+     "start": 2.129,
+     "end": 2.576
+    },
+    {
+     "text": "position.",
+     "start": 2.576,
+     "end": 3.15
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "cue": "nat",
+     "offset": 0.0,
+     "volume": 0.22
+    }
+   ]
+  },
+  {
+   "id": "s5-throw",
+   "start": 15.411,
+   "duration": 2.813,
+   "voice": "assets/voice/s5-throw.wav",
+   "voiceStart": 0.15,
+   "speech": 2.263,
+   "cues": {
+    "l3": 0.15,
+    "thr": 0.908,
+    "nat": 1.528
+   },
+   "words": [
+    {
+     "text": "Level",
+     "start": 0.15,
+     "end": 0.494
+    },
+    {
+     "text": "three:",
+     "start": 0.494,
+     "end": 0.908
+    },
+    {
+     "text": "a",
+     "start": 0.908,
+     "end": 0.977
+    },
+    {
+     "text": "throw-in.",
+     "start": 0.977,
+     "end": 1.528
+    },
+    {
+     "text": "Natural",
+     "start": 1.528,
+     "end": 2.01
+    },
+    {
+     "text": "position.",
+     "start": 2.01,
+     "end": 2.63
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh",
+     "cue": "thr",
+     "offset": 0.1,
+     "volume": 0.18
+    },
+    {
+     "name": "net",
+     "cue": "thr",
+     "offset": 0.7,
+     "volume": 0.25
+    },
+    {
+     "name": "ding",
+     "cue": "nat",
+     "offset": 0.0,
+     "volume": 0.22
+    }
+   ]
+  },
+  {
+   "id": "s6-follow",
+   "start": 18.224,
+   "duration": 2.219,
+   "voice": "assets/voice/s6-follow.wav",
+   "voiceStart": 0.15,
+   "speech": 1.669,
+   "cues": {
+    "follow": 0.15,
+    "q": 1.031
+   },
+   "words": [
+    {
+     "text": "Like",
+     "start": 0.15,
+     "end": 0.402
+    },
+    {
+     "text": "and",
+     "start": 0.402,
+     "end": 0.591
+    },
+    {
+     "text": "follow.",
+     "start": 0.591,
+     "end": 1.031
+    },
+    {
+     "text": "Penalty,",
+     "start": 1.031,
+     "end": 1.472
+    },
+    {
+     "text": "or",
+     "start": 1.472,
+     "end": 1.598
+    },
+    {
+     "text": "not?",
+     "start": 1.598,
+     "end": 1.85
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "s7-donna",
+   "start": 20.443,
+   "duration": 6.418,
+   "voice": "assets/voice/s7-donna.wav",
+   "voiceStart": 0.15,
+   "speech": 5.868,
+   "cues": {
+    "same": 0.15,
+    "city": 0.901,
+    "var": 3.904
+   },
+   "words": [
+    {
+     "text": "Same",
+     "start": 0.15,
+     "end": 0.484
+    },
+    {
+     "text": "game:",
+     "start": 0.484,
+     "end": 0.901
+    },
+    {
+     "text": "City",
+     "start": 0.901,
+     "end": 1.235
+    },
+    {
+     "text": "say",
+     "start": 1.235,
+     "end": 1.485
+    },
+    {
+     "text": "Donnarumma",
+     "start": 1.485,
+     "end": 2.319
+    },
+    {
+     "text": "was",
+     "start": 2.319,
+     "end": 2.569
+    },
+    {
+     "text": "fouled",
+     "start": 2.569,
+     "end": 3.07
+    },
+    {
+     "text": "at",
+     "start": 3.07,
+     "end": 3.237
+    },
+    {
+     "text": "a",
+     "start": 3.237,
+     "end": 3.32
+    },
+    {
+     "text": "corner.",
+     "start": 3.32,
+     "end": 3.904
+    },
+    {
+     "text": "VAR:",
+     "start": 3.904,
+     "end": 4.155
+    },
+    {
+     "text": "no",
+     "start": 4.155,
+     "end": 4.321
+    },
+    {
+     "text": "foul",
+     "start": 4.321,
+     "end": 4.655
+    },
+    {
+     "text": "on",
+     "start": 4.655,
+     "end": 4.822
+    },
+    {
+     "text": "the",
+     "start": 4.822,
+     "end": 5.072
+    },
+    {
+     "text": "goalkeeper.",
+     "start": 5.072,
+     "end": 5.99
+    }
+   ],
+   "sfx": [
+    {
+     "name": "net",
+     "cue": "var",
+     "offset": -0.6,
+     "volume": 0.25
+    },
+    {
+     "name": "ding",
+     "cue": "var",
+     "offset": 0.6,
+     "volume": 0.22
+    }
+   ]
+  },
+  {
+   "id": "s8-bag",
+   "start": 26.861,
+   "duration": 4.813,
+   "voice": "assets/voice/s8-bag.wav",
+   "voiceStart": 0.15,
+   "speech": 4.263,
+   "cues": {
+    "l5": 0.15,
+    "bag": 0.676,
+    "home": 2.252,
+    "nat": 3.229
+   },
+   "words": [
+    {
+     "text": "Level",
+     "start": 0.15,
+     "end": 0.525
+    },
+    {
+     "text": "five:",
+     "start": 0.525,
+     "end": 0.676
+    },
+    {
+     "text": "he",
+     "start": 0.676,
+     "end": 0.826
+    },
+    {
+     "text": "puts",
+     "start": 0.826,
+     "end": 1.126
+    },
+    {
+     "text": "the",
+     "start": 1.126,
+     "end": 1.351
+    },
+    {
+     "text": "ball",
+     "start": 1.351,
+     "end": 1.652
+    },
+    {
+     "text": "in",
+     "start": 1.652,
+     "end": 1.802
+    },
+    {
+     "text": "his",
+     "start": 1.802,
+     "end": 2.027
+    },
+    {
+     "text": "bag\u2026",
+     "start": 2.027,
+     "end": 2.252
+    },
+    {
+     "text": "and",
+     "start": 2.252,
+     "end": 2.478
+    },
+    {
+     "text": "walks",
+     "start": 2.478,
+     "end": 2.853
+    },
+    {
+     "text": "home.",
+     "start": 2.853,
+     "end": 3.229
+    },
+    {
+     "text": "Natural",
+     "start": 3.229,
+     "end": 3.754
+    },
+    {
+     "text": "position.",
+     "start": 3.754,
+     "end": 4.43
+    }
+   ],
+   "sfx": [
+    {
+     "name": "rustle",
+     "cue": "bag",
+     "offset": 0.4,
+     "volume": 0.18
+    },
+    {
+     "name": "ding",
+     "cue": "nat",
+     "offset": 0.0,
+     "volume": 0.22
+    }
+   ]
+  },
+  {
+   "id": "s9-end",
+   "start": 31.674,
+   "duration": 2.402,
+   "voice": "assets/voice/s9-end.wav",
+   "voiceStart": 0.15,
+   "speech": 1.952,
+   "cues": {
+    "cm": 0.15,
+    "yn": 1.598
+   },
+   "words": [
+    {
+     "text": "Comment:",
+     "start": 0.15,
+     "end": 0.702
+    },
+    {
+     "text": "penalty,",
+     "start": 0.702,
+     "end": 1.184
+    },
+    {
+     "text": "or",
+     "start": 1.184,
+     "end": 1.322
+    },
+    {
+     "text": "not?",
+     "start": 1.322,
+     "end": 1.598
+    },
+    {
+     "text": "Yes,",
+     "start": 1.598,
+     "end": 1.805
+    },
+    {
+     "text": "or",
+     "start": 1.805,
+     "end": 1.943
+    },
+    {
+     "text": "no?",
+     "start": 1.943,
+     "end": 2.15
+    }
+   ],
+   "sfx": []
+  }
+ ]
+}

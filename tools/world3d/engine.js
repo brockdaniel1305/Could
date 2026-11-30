@@ -157,6 +157,7 @@ export function createWorld(plot) {
     let seg = plot.ball[0];
     for (const s of plot.ball) if (t >= s.t0) seg = s;
     if (seg.k === "rest") return seg.p;
+    if (seg.k === "toss") { const a = actors[seg.who].pos(t); return [a.x + (seg.dx || 0), (seg.y || 1.9) + Math.abs(Math.sin((t - seg.t0) * (seg.f || 6))) * (seg.amp || 0.6), a.z + (seg.dz || 0.15)]; }   // tossed up from the hands (hand juggling)
     if (seg.k === "juggle") { const a = actors[seg.who].pos(t); return [a.x + 0.32, 0.12 + Math.abs(Math.sin(t * 4.4)) * 0.85, a.z + 0.25]; }
     if (seg.k === "at") {
       const a = actors[seg.who].pos(t), sp = actors[seg.who];
