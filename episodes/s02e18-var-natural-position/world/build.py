@@ -120,6 +120,7 @@ write(EP, sprites, "", extra_css="""
     .bub.small { font-size: 30px; padding: 8px 16px; }
     .bub.city { background: #6cabdd; color: #14141f; } .bub.ars { background: #db0007; color: #fff; }
     .chip.var { background: #1f9d55; border-color: #0d1b2a; } .chip.var .ck { color: #d6ffe6; } .chip.var .cv { color: #fff; font-size: 70px; }
+    .chip.varred { background: #e0412f; border-color: #0d1b2a; } .chip.varred .ck { color: #ffe0dc; } .chip.varred .cv { color: #fff; font-size: 66px; }
     .chip.lvl { background: #14141f; border-color: #ffd23f; } .chip.lvl .ck { color: #ffd23f; } .chip.lvl .cv { color: #ffd23f; font-size: 56px; }
     .topline { font: 900 42px/1 "Inter"; color: #fff; padding: 10px 22px; background: #db0007; border: 5px solid #14141f; border-radius: 14px; box-shadow: 6px 6px 0 #14141f; white-space: nowrap; }
     .topline b { color: #6cabdd; }""")

@@ -38,7 +38,7 @@ export default function plot(T) {
   jumpAll(s("s6") - 0.05, (n) => ({ GYO: [-0.65, 0], GVA: [0.65, 0], REF: [0, -2.4] }[n] || OFF(n)));
 
   // ---------- s7 Donnarumma: the corner (real), then level four: Arsenal carry him out of his goal ----------
-  const CORNER = c("s7.city") - 0.3, HEAD = c("s7.city") + 0.9, CARRY0 = c("s7.city") + 2.1, TAP = c("s7.var") - 0.55;
+  const CORNER = c("s7.city") - 0.3, HEAD = c("s7.city") + 0.9, CARRY0 = c("s7.carry") - 0.1, TAP = c("s7.var") - 0.55;
   jumpAll(s("s7") - 0.05, (n) => ({ DON: [51.6, 0.3], TIM: [48.6, 0.8], A3: [50.4, 1.4], A4: [49.6, -1.0], A5: [48.0, -2.4], C2: [47.5, -3.2], C4: [46.6, -1.4], REF: [42, 8] }[n] || OFF(n)));
   at("TIM", HEAD - 0.4, 48.6, 0.8); at("TIM", HEAD, 49.8, 0.4, "o");
   // the carry: three Arsenal players pick him up and walk him out of the goal
@@ -53,7 +53,10 @@ export default function plot(T) {
   at("GYO", c("s8.bag") + 0.6, -1.0, 24.0); at("GYO", s("s9") - 0.1, 2.0, 31.5, "l");
 
   // ---------- s9 the question ----------
-  jumpAll(s("s9") - 0.05, (n) => ({ GYO: [0, 0], GVA: [1.5, -1.2], C2: [2.6, -1.6], TIM: [-1.5, -1.2] }[n] || OFF(n)));
+  // ---------- s9 the twist: a City finger touches the ball -> instant penalty for Arsenal ----------
+  const FING = c("s9.finger") + 0.8;
+  jumpAll(s("s9") - 0.05, (n) => ({ C2: [47.2, 0.9], C3: [48.6, -1.6], C4: [46.2, -2.2], GVA: [49.2, 2.0], DON: [51.6, 0.2], GYO: [45.4, -2.9], TIM: [44.8, -1.4], REF: [46.0, -3.9] }[n] || OFF(n)));
+  jumpAll(s("s10") - 0.05, (n) => ({ GYO: [0, 0], GVA: [1.5, -1.2], C2: [2.6, -1.6], TIM: [-1.5, -1.2] }[n] || OFF(n)));
 
   // loop back into the hook
   names.forEach((n) => { const p = HOOK(n); at(n, LOOPJ, p[0], p[1], "j"); at(n, END, p[0], p[1]); });
@@ -64,9 +67,12 @@ export default function plot(T) {
   for (const n of names) {
     const ev = [];
     if (n === "GYO") ev.push(["armsUp", 0, s("s2") - 0.05], ["armsUp", LOOPJ, 1],
-      ["arms", c("s4.jug") - 0.1, s("s5") - c("s4.jug"), 150], ["armsUp", c("s5.thr") - 0.4, 0.75], ["arms", s("s9") - 0.1, END - s("s9") - 0.2, 40]);
+      ["arms", c("s4.jug") - 0.1, s("s5") - c("s4.jug"), 150], ["armsUp", c("s5.thr") - 0.4, 0.75], ["arms", s("s10") - 0.1, END - s("s10") - 0.2, 40], ["armsUp", c("s9.ars") - 0.1, 1.0]);
     if (["GVA", "C2", "C3"].includes(n)) ev.push(["armR", 0.9 + CTY.indexOf(n) * 0.1, s("s2") - 1.0, 160], ["armR", c("s4.nat") - 0.1, s("s5") - c("s4.nat"), 160]);
-    if (n === "GVA") ev.push(["leap", ARM - 0.35, 0.5, 0.45], ["arms", c("s6.q"), s("s7") - c("s6.q") - 0.1, 150]);
+    if (n === "GVA") ev.push(["leap", ARM - 0.35, 0.5, 0.45], ["arms", c("s6.worse"), s("s7") - c("s6.worse") - 0.1, 150]);
+    if (n === "C2") ev.push(["armR", FING - 0.3, 1.2, 75]);
+    if (["C2", "C3", "C4", "GVA"].includes(n)) ev.push(["fall", c("s9.ars") + 0.05 * CTY.indexOf(n), 0, CTY.indexOf(n) % 2 ? 1 : -1], ["up", s("s10") - 0.1]);
+    if (n === "REF") ev.push(["armR", c("s9.pen") - 0.1, s("s10") - c("s9.pen"), 60]);
     if (n === "MGR") ev.push(["armsUp", c("s2.nopen"), 1.0], ["fall", c("s8.nat") - 0.2, 0, 1]);
     if (n === "DON") ev.push(["fall", CARRY0 + 0.25, 0, 1], ["up", s("s8") - 0.1], ["armR", s("s5") - 0.05, 0.1, 0]);
     if (["A3", "A4", "A5"].includes(n)) ev.push(["armsUp", CARRY0 + 0.2, c("s7.var") - CARRY0]);
@@ -98,6 +104,12 @@ export default function plot(T) {
     { t0: TAP + 0.35, k: "rest", p: [53.5, 0.1, 0.3] },
     { t0: s("s8") - 0.05, k: "at", who: "GYO", dx: 0.45, dz: 0.1 },
     { t0: c("s8.bag") + 0.45, k: "rest", p: [0, -50, 0] },
+    { t0: s("s9") - 0.05, k: "rest", p: [43.5, 0, -1.2] },
+    { t0: c("s9.finger") - 0.3, t1: FING, k: "fly", a: [43.5, 0, -1.2], b: [48.0, 1.42, 1.35], h: 0.8 },
+    { t0: FING, t1: FING + 0.6, k: "fly", a: [48.0, 1.42, 1.35], b: [48.6, 0, 1.9], h: 0.2, ease: "o" },
+    { t0: FING + 0.6, k: "rest", p: [48.2, 0, 1.8] },
+    { t0: c("s9.pen") + 0.3, k: "rest", p: [41.5, 0, 0] },
+    { t0: s("s10") - 0.05, k: "rest", p: [0, -50, 0] },
     { t0: LOOPJ, k: "rest", p: [-46.7, 2.45, 0.45] },
   ];
 
@@ -122,7 +134,10 @@ export default function plot(T) {
   add({ t0: s("s7") + 0.05, whip: true, k: "path", P: [[44.6, 2.0, 4.8], [45.2, 1.9, 4.4]], T: [[50.8, 1.1, 0.2], [50.8, 1.1, 0.2]], fov: [54, 52], blur: 1.0 });
   add({ t0: CARRY0 - 0.05, whip: true, k: "path", P: [[44.0, 1.6, 9.5], [43.6, 1.6, 9.8]], T: [[49.4, 1.1, 2.2], [47.8, 1.1, 3.8]], fov: [54, 54], blur: 1.0, ease: "l" });
   add({ t0: s("s8") + 0.05, whip: true, k: "follow", who: "GYO", off: [[-1.6, 1.6, -4.6], [-1.6, 1.6, -4.8]], look: [0.6, 1.0, 3.0], fov: [54, 54], blur: 1.2 });
-  add({ t0: s("s9") + 0.05, whip: true, k: "path", P: [[0, 1.4, 5.0], [0, 1.4, 4.4]], T: [[0.3, 1.15, -0.6], [0.3, 1.15, -0.6]], fov: [52, 48], blur: 1.6 });
+  add({ t0: s("s9") + 0.05, whip: true, k: "path", P: [[43.2, 1.6, 4.6], [43.8, 1.6, 4.2]], T: [[47.6, 1.1, 0.4], [47.6, 1.1, 0.4]], fov: [52, 50], blur: 1.2 });
+  add({ t0: FING - 0.15, blend: 0.2, k: "path", P: [[45.0, 1.5, 4.0], [45.2, 1.5, 3.7]], T: [[47.4, 1.15, 0.9], [47.4, 1.15, 0.9]], fov: [46, 42], blur: 2.0 });
+  add({ t0: c("s9.pen") - 0.05, whip: true, k: "path", P: [[42.6, 1.8, 6.2], [42.2, 1.9, 6.8]], T: [[47.6, 0.9, 0.2], [47.6, 0.9, 0.2]], fov: [54, 56], blur: 1.0 });
+  add({ t0: s("s10") + 0.05, whip: true, k: "path", P: [[0, 1.4, 5.0], [0, 1.4, 4.4]], T: [[0.3, 1.15, -0.6], [0.3, 1.15, -0.6]], fov: [52, 48], blur: 1.6 });
   add({ t0: LOOPJ, blend: 0.12, ...HOOKCAM });
   sh.forEach((x, i) => { x.t1 = x.t1 ?? (sh[i + 1] ? sh[i + 1].t0 : END); });
   sh[sh.length - 1].t1 = END;
@@ -147,21 +162,27 @@ export default function plot(T) {
     VARC("v3", c("s5.nat") - 0.05, s("s6") - 0.05, "NATURAL POSITION"),
     chip("c-don", c("s7.city"), CARRY0 - 0.05, "SAME GAME · CORNER", "FOUL ON DONNARUMMA?", 40, 420, "dark"),
     LVL("l4", CARRY0, s("s8") - 0.05, 4, "CARRY THE KEEPER"),
-    VARC("v4", c("s7.var") - 0.05, s("s8") - 0.05, "NO FOUL ON THE GOALKEEPER"),
+    VARC("v4", c("s7.nofoul") - 0.05, s("s8") - 0.05, "NO FOUL ON THE GOALKEEPER"),
     LVL("l5", c("s8.l5"), s("s9") - 0.05, 5, "BALL IN THE BAG"),
     VARC("v5", c("s8.nat") - 0.05, s("s9") - 0.05, "NATURAL POSITION"),
-    chip("c-who", c("s9.cm"), LOOPJ, "COMMENT · YES or NO", "PENALTY or NOT?", 100, 420, "red"),
+    chip("c-exp", c("s3.exp"), c("s3.how") - 0.05, "THE COULD? LAB", "VAR EXPERIMENT 🧪", 80, 420, "gold"),
+    chip("c-fing", c("s9.finger") + 0.2, c("s9.pen") - 0.05, "99' · CITY PLAYER", "1 FINGER → BALL", 80, 420, "dark"),
+    { id: "vpen", t0: c("s9.pen") - 0.05, t1: s("s10") - 0.05, from: "right", cls: "chip varred", style: "left:80px;top:420px",
+      html: `<div class="ck">VAR ❌ CHECK COMPLETE</div><div class="cv">PENALTY · ARSENAL</div>` },
+    chip("c-who", c("s10.cm"), LOOPJ, "COMMENT · YES or NO", "PENALTY or NOT?", 100, 420, "red"),
   ];
   // the VAR chip with the long text needs a smaller font
   overlays.find((o) => o.id === "v4").html = `<div class="ck">VAR ✅ CHECK COMPLETE</div><div class="cv" style="font-size:46px">NO FOUL ON THE GOALKEEPER</div>`;
   const bubbles = [
     { who: "C2", t0: 0.9, t1: c("s1.var") - 0.1, text: "HANDBALL!!", cls: "city small" },
     { who: "GYO", t0: c("s3.how") + 0.2, t1: s("s4") - 0.1, text: "HEH.", cls: "ars small" },
-    { who: "REF", t0: c("s6.follow") + 0.05, t1: c("s6.q") - 0.05, text: "♥ LIKE + FOLLOW +", cls: "red follow" },
-    { who: "GVA", t0: c("s6.q"), t1: s("s7") - 0.1, text: "PENALTY!", cls: "city" },
-    { who: "GYO", t0: c("s6.q") + 0.3, t1: s("s7") - 0.1, text: "NO!", cls: "ars" },
+    { who: "REF", t0: c("s6.follow") + 0.05, t1: c("s6.worse") - 0.05, text: "♥ LIKE + FOLLOW +", cls: "red follow" },
+    { who: "GVA", t0: c("s6.worse"), t1: s("s7") - 0.1, text: "PENALTY!", cls: "city" },
+    { who: "GYO", t0: c("s6.worse") + 0.3, t1: s("s7") - 0.1, text: "NO!", cls: "ars" },
     { who: "DON", t0: CARRY0 + 0.6, t1: c("s7.var") - 0.1, text: "HELLO?!", cls: "city small" },
     { who: "GYO", t0: c("s8.home") + 0.2, t1: s("s9") - 0.1, text: "BYE!", cls: "ars small" },
+    { who: "C2", t0: FING + 0.3, t1: c("s9.pen") - 0.1, text: "OOPS?", cls: "city small" },
+    { who: "GYO", t0: c("s9.ars") + 0.1, t1: s("s10") - 0.1, text: "FINALLY!", cls: "ars small" },
   ];
   const bursts = [{ who: "GYO", t: CATCH, text: "CATCH!" }, { who: "GYO", t: ARM, text: "ARM?" }];
 

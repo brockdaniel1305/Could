@@ -1,131 +1,166 @@
 {
  "s1-hook.part0.wav": {
-  "key": "f2d5474901d186cd380bdcee6c4bf80485f2d187",
+  "key": "7e0a9fe106e228b25bc95d37f05a6fde47c85fd9",
   "words": [
    {
-    "text": "Gruykaris",
+    "text": "Gilkerez",
     "start": 0,
-    "end": 0.695
+    "end": 0.57
    },
    {
-    "text": "catches",
-    "start": 0.695,
-    "end": 1.235
+    "text": "just",
+    "start": 0.57,
+    "end": 0.855
+   },
+   {
+    "text": "caught",
+    "start": 0.855,
+    "end": 1.283
    },
    {
     "text": "the",
-    "start": 1.235,
-    "end": 1.467
+    "start": 1.283,
+    "end": 1.497
    },
    {
-    "text": "ball.",
-    "start": 1.467,
-    "end": 1.853
+    "text": "ball",
+    "start": 1.497,
+    "end": 1.782
    },
    {
-    "text": "VAR",
-    "start": 1.853,
-    "end": 2.085
+    "text": "with",
+    "start": 1.782,
+    "end": 2.067
+   },
+   {
+    "text": "both",
+    "start": 2.067,
+    "end": 2.352
+   },
+   {
+    "text": "hands.",
+    "start": 2.352,
+    "end": 2.78
+   },
+   {
+    "text": "VAR,",
+    "start": 2.78,
+    "end": 3.144
    },
    {
     "text": "natural",
-    "start": 2.085,
-    "end": 2.625
+    "start": 3.144,
+    "end": 3.781
    },
    {
     "text": "position.",
-    "start": 2.625,
-    "end": 3.32
+    "start": 3.781,
+    "end": 4.6
    }
   ]
  },
  "s2-real.part0.wav": {
-  "key": "c11bbcfb7b06883c04308d30b267fbd0130283ce",
+  "key": "3caff6011201a6ae280ad00c5eea247b194fa81b",
   "words": [
    {
-    "text": "What",
+    "text": "Arsenal",
     "start": 0,
-    "end": 0.297
+    "end": 0.519
    },
    {
-    "text": "really",
-    "start": 0.297,
-    "end": 0.744
+    "text": "versus",
+    "start": 0.519,
+    "end": 0.965
    },
    {
-    "text": "happened",
-    "start": 0.744,
-    "end": 1.338
-   },
-   {
-    "text": "in",
-    "start": 1.338,
-    "end": 1.487
+    "text": "City,",
+    "start": 0.965,
+    "end": 1.335
    },
    {
     "text": "stoppage",
-    "start": 1.487,
-    "end": 2.082
+    "start": 1.335,
+    "end": 1.929
    },
    {
-    "text": "time,",
-    "start": 2.082,
-    "end": 2.454
+    "text": "time!",
+    "start": 1.929,
+    "end": 2.3
    },
    {
-    "text": "a",
-    "start": 2.454,
-    "end": 2.528
+    "text": "A",
+    "start": 2.3,
+    "end": 2.366
    },
    {
     "text": "header",
-    "start": 2.528,
-    "end": 2.974
+    "start": 2.366,
+    "end": 2.759
    },
    {
-    "text": "hits",
-    "start": 2.974,
-    "end": 3.272
+    "text": "hits,",
+    "start": 2.759,
+    "end": 3.086
    },
    {
-    "text": "his",
-    "start": 3.272,
-    "end": 3.495
+    "text": "Gokore",
+    "start": 3.086,
+    "end": 3.479
    },
    {
-    "text": "arm,",
-    "start": 3.495,
-    "end": 3.792
+    "text": "is",
+    "start": 3.479,
+    "end": 3.61
+   },
+   {
+    "text": "on",
+    "start": 3.61,
+    "end": 3.741
+   },
+   {
+    "text": "the",
+    "start": 3.741,
+    "end": 3.938
+   },
+   {
+    "text": "arm!",
+    "start": 3.938,
+    "end": 4.2
    },
    {
     "text": "VAR",
-    "start": 3.792,
-    "end": 4.015
+    "start": 4.2,
+    "end": 4.471
    },
    {
-    "text": "says,",
-    "start": 4.015,
-    "end": 4.387
+    "text": "checks",
+    "start": 4.471,
+    "end": 5.013
    },
    {
-    "text": "tucked",
-    "start": 4.387,
-    "end": 4.833
+    "text": "it!",
+    "start": 5.013,
+    "end": 5.284
    },
    {
-    "text": "in,",
-    "start": 4.833,
-    "end": 5.056
+    "text": "Tucked",
+    "start": 5.284,
+    "end": 5.826
    },
    {
-    "text": "no",
-    "start": 5.056,
-    "end": 5.205
+    "text": "in!",
+    "start": 5.826,
+    "end": 6.097
    },
    {
-    "text": "penalty.",
-    "start": 5.205,
-    "end": 5.8
+    "text": "No",
+    "start": 6.097,
+    "end": 6.277
+   },
+   {
+    "text": "penalty!",
+    "start": 6.277,
+    "end": 7
    }
   ]
  },
@@ -165,292 +200,382 @@
   ]
  },
  "s4-juggle.part0.wav": {
-  "key": "a1143b930ae1520077677d5a4e768a360793a1ba",
+  "key": "b418b5a3d7659a8123d31fdd77f8b393b333f36d",
   "words": [
    {
     "text": "Level",
     "start": 0,
-    "end": 0.319
+    "end": 0.412
    },
    {
-    "text": "2,",
-    "start": 0.319,
-    "end": 0.447
+    "text": "2.",
+    "start": 0.412,
+    "end": 0.577
    },
    {
-    "text": "he",
-    "start": 0.447,
-    "end": 0.574
+    "text": "He",
+    "start": 0.577,
+    "end": 0.742
    },
    {
     "text": "juggles",
-    "start": 0.574,
-    "end": 1.021
-   },
-   {
-    "text": "it",
-    "start": 1.021,
-    "end": 1.149
+    "start": 0.742,
+    "end": 1.319
    },
    {
     "text": "with",
-    "start": 1.149,
-    "end": 1.404
+    "start": 1.319,
+    "end": 1.648
    },
    {
     "text": "his",
-    "start": 1.404,
-    "end": 1.596
+    "start": 1.648,
+    "end": 1.896
    },
    {
-    "text": "hand's",
-    "start": 1.596,
-    "end": 1.979
+    "text": "hands.",
+    "start": 1.896,
+    "end": 2.39
    },
    {
-    "text": "natural",
-    "start": 1.979,
-    "end": 2.426
+    "text": "City",
+    "start": 2.39,
+    "end": 2.72
+   },
+   {
+    "text": "are",
+    "start": 2.72,
+    "end": 2.967
+   },
+   {
+    "text": "screaming.",
+    "start": 2.967,
+    "end": 3.792
+   },
+   {
+    "text": "VAR.",
+    "start": 3.792,
+    "end": 4.121
+   },
+   {
+    "text": "Natural",
+    "start": 4.121,
+    "end": 4.698
    },
    {
     "text": "position.",
-    "start": 2.426,
-    "end": 3
+    "start": 4.698,
+    "end": 5.44
    }
   ]
  },
  "s5-throw.part0.wav": {
-  "key": "690ed6d9e3982711dad431c3d53224b5f8ece318",
+  "key": "f1b494eb608d23be6128d1e17063bee23d75b343",
   "words": [
    {
     "text": "Level",
     "start": 0,
-    "end": 0.344
+    "end": 0.407
    },
    {
-    "text": "three,",
-    "start": 0.344,
-    "end": 0.758
+    "text": "3.",
+    "start": 0.407,
+    "end": 0.569
    },
    {
-    "text": "a",
-    "start": 0.758,
-    "end": 0.827
+    "text": "A",
+    "start": 0.569,
+    "end": 0.651
    },
    {
-    "text": "throw",
-    "start": 0.827,
-    "end": 1.171
+    "text": "throw-in",
+    "start": 0.651,
+    "end": 1.302
    },
    {
-    "text": "in,",
-    "start": 1.171,
-    "end": 1.378
+    "text": "straight",
+    "start": 1.302,
+    "end": 1.953
    },
    {
-    "text": "natural",
-    "start": 1.378,
-    "end": 1.86
+    "text": "into",
+    "start": 1.953,
+    "end": 2.278
+   },
+   {
+    "text": "city's",
+    "start": 2.278,
+    "end": 2.766
+   },
+   {
+    "text": "goal.",
+    "start": 2.766,
+    "end": 3.173
+   },
+   {
+    "text": "VAR.",
+    "start": 3.173,
+    "end": 3.498
+   },
+   {
+    "text": "Natural",
+    "start": 3.498,
+    "end": 4.068
    },
    {
     "text": "position.",
-    "start": 1.86,
-    "end": 2.48
+    "start": 4.068,
+    "end": 4.8
    }
   ]
  },
  "s6-follow.part0.wav": {
-  "key": "67eed724f73ad6337140046e870e3766a215ce85",
+  "key": "6e91edfee3ecf3be3ec20b68a7aef917a1b4a8b4",
   "words": [
    {
     "text": "Like",
     "start": 0,
-    "end": 0.252
+    "end": 0.308
    },
    {
     "text": "and",
-    "start": 0.252,
-    "end": 0.441
+    "start": 0.308,
+    "end": 0.538
    },
    {
-    "text": "follow,",
-    "start": 0.441,
-    "end": 0.881
+    "text": "follow.",
+    "start": 0.538,
+    "end": 1.077
    },
    {
-    "text": "penalty",
-    "start": 0.881,
-    "end": 1.322
+    "text": "It",
+    "start": 1.077,
+    "end": 1.231
    },
    {
-    "text": "or",
-    "start": 1.322,
-    "end": 1.448
+    "text": "gets",
+    "start": 1.231,
+    "end": 1.538
    },
    {
-    "text": "not.",
-    "start": 1.448,
-    "end": 1.7
+    "text": "worse.",
+    "start": 1.538,
+    "end": 2
    }
   ]
  },
  "s7-donna.part0.wav": {
-  "key": "9547cab57b1c907d70cf753b3329cc5165f90a24",
-  "words": [
-   {
-    "text": "Same",
-    "start": 0,
-    "end": 0.334
-   },
-   {
-    "text": "game,",
-    "start": 0.334,
-    "end": 0.751
-   },
-   {
-    "text": "City",
-    "start": 0.751,
-    "end": 1.085
-   },
-   {
-    "text": "say",
-    "start": 1.085,
-    "end": 1.335
-   },
-   {
-    "text": "Donnarumma",
-    "start": 1.335,
-    "end": 2.169
-   },
-   {
-    "text": "was",
-    "start": 2.169,
-    "end": 2.419
-   },
-   {
-    "text": "fouled",
-    "start": 2.419,
-    "end": 2.92
-   },
-   {
-    "text": "at",
-    "start": 2.92,
-    "end": 3.087
-   },
-   {
-    "text": "a",
-    "start": 3.087,
-    "end": 3.17
-   },
-   {
-    "text": "corner,",
-    "start": 3.17,
-    "end": 3.754
-   },
-   {
-    "text": "VAR",
-    "start": 3.754,
-    "end": 4.005
-   },
-   {
-    "text": "no",
-    "start": 4.005,
-    "end": 4.171
-   },
-   {
-    "text": "foul",
-    "start": 4.171,
-    "end": 4.505
-   },
-   {
-    "text": "on",
-    "start": 4.505,
-    "end": 4.672
-   },
-   {
-    "text": "the",
-    "start": 4.672,
-    "end": 4.922
-   },
-   {
-    "text": "goalkeeper.",
-    "start": 4.922,
-    "end": 5.84
-   }
-  ]
- },
- "s8-bag.part0.wav": {
-  "key": "b0a33afdf41e94c458d2ce46bf513ea442281331",
+  "key": "8a03308326cea90d15b822bbed7bf2f35b3cf14f",
   "words": [
    {
     "text": "Level",
     "start": 0,
-    "end": 0.375
+    "end": 0.368
    },
    {
-    "text": "5,",
-    "start": 0.375,
-    "end": 0.526
+    "text": "four,",
+    "start": 0.368,
+    "end": 0.735
    },
    {
-    "text": "he",
-    "start": 0.526,
-    "end": 0.676
+    "text": "Citi",
+    "start": 0.735,
+    "end": 1.029
    },
    {
-    "text": "puts",
-    "start": 0.676,
-    "end": 0.976
+    "text": "said",
+    "start": 1.029,
+    "end": 1.323
    },
    {
-    "text": "the",
-    "start": 0.976,
-    "end": 1.201
+    "text": "Donnaruma",
+    "start": 1.323,
+    "end": 1.985
    },
    {
-    "text": "ball",
-    "start": 1.201,
-    "end": 1.502
+    "text": "was",
+    "start": 1.985,
+    "end": 2.205
    },
    {
-    "text": "in",
-    "start": 1.502,
-    "end": 1.652
+    "text": "fouled.",
+    "start": 2.205,
+    "end": 2.72
+   },
+   {
+    "text": "So",
+    "start": 2.72,
+    "end": 2.885
+   },
+   {
+    "text": "Arsenal",
+    "start": 2.885,
+    "end": 3.461
+   },
+   {
+    "text": "just",
+    "start": 3.461,
+    "end": 3.791
+   },
+   {
+    "text": "carry",
+    "start": 3.791,
+    "end": 4.202
+   },
+   {
+    "text": "him",
+    "start": 4.202,
+    "end": 4.449
+   },
+   {
+    "text": "out",
+    "start": 4.449,
+    "end": 4.696
+   },
+   {
+    "text": "of",
+    "start": 4.696,
+    "end": 4.861
    },
    {
     "text": "his",
-    "start": 1.652,
-    "end": 1.877
+    "start": 4.861,
+    "end": 5.108
+   },
+   {
+    "text": "goal.",
+    "start": 5.108,
+    "end": 5.52
+   },
+   {
+    "text": "VAR,",
+    "start": 5.52,
+    "end": 5.96
+   },
+   {
+    "text": "no",
+    "start": 5.96,
+    "end": 6.18
+   },
+   {
+    "text": "foul",
+    "start": 6.18,
+    "end": 6.62
+   },
+   {
+    "text": "on",
+    "start": 6.62,
+    "end": 6.84
+   },
+   {
+    "text": "the",
+    "start": 6.84,
+    "end": 7.17
+   },
+   {
+    "text": "goalkeeper.",
+    "start": 7.17,
+    "end": 8.38
+   }
+  ]
+ },
+ "s8-bag.part0.wav": {
+  "key": "b74d51b0abba6a1fd349e1081da4a1460c15e1bb",
+  "words": [
+   {
+    "text": "Level",
+    "start": 0,
+    "end": 0.415
+   },
+   {
+    "text": "5.",
+    "start": 0.415,
+    "end": 0.581
+   },
+   {
+    "text": "Ball",
+    "start": 0.581,
+    "end": 0.912
+   },
+   {
+    "text": "in",
+    "start": 0.912,
+    "end": 1.078
+   },
+   {
+    "text": "the",
+    "start": 1.078,
+    "end": 1.327
    },
    {
     "text": "bag",
-    "start": 1.877,
-    "end": 2.102
+    "start": 1.327,
+    "end": 1.576
    },
    {
     "text": "and",
-    "start": 2.102,
-    "end": 2.328
+    "start": 1.576,
+    "end": 1.825
+   },
+   {
+    "text": "he",
+    "start": 1.825,
+    "end": 1.991
    },
    {
     "text": "walks",
-    "start": 2.328,
-    "end": 2.703
+    "start": 1.991,
+    "end": 2.405
    },
    {
-    "text": "home,",
-    "start": 2.703,
-    "end": 3.079
+    "text": "home.",
+    "start": 2.405,
+    "end": 2.82
    },
    {
-    "text": "natural",
-    "start": 3.079,
-    "end": 3.604
+    "text": "VAR?",
+    "start": 2.82,
+    "end": 3.201
+   },
+   {
+    "text": "Natural",
+    "start": 3.201,
+    "end": 3.867
    },
    {
     "text": "position.",
-    "start": 3.604,
-    "end": 4.28
+    "start": 3.867,
+    "end": 4.724
+   },
+   {
+    "text": "The",
+    "start": 4.724,
+    "end": 5.01
+   },
+   {
+    "text": "VAR",
+    "start": 5.01,
+    "end": 5.296
+   },
+   {
+    "text": "room",
+    "start": 5.296,
+    "end": 5.677
+   },
+   {
+    "text": "is",
+    "start": 5.677,
+    "end": 5.867
+   },
+   {
+    "text": "eating",
+    "start": 5.867,
+    "end": 6.438
+   },
+   {
+    "text": "popcorn.",
+    "start": 6.438,
+    "end": 7.2
    }
   ]
  },
@@ -491,6 +616,186 @@
     "text": "no.",
     "start": 1.793,
     "end": 2
+   }
+  ]
+ },
+ "s3-exp.part0.wav": {
+  "key": "49289f86461666153ad4b0ff286b23e5db0c5883",
+  "words": [
+   {
+    "text": "So",
+    "start": 0,
+    "end": 0.161
+   },
+   {
+    "text": "we",
+    "start": 0.161,
+    "end": 0.321
+   },
+   {
+    "text": "ran",
+    "start": 0.321,
+    "end": 0.563
+   },
+   {
+    "text": "an",
+    "start": 0.563,
+    "end": 0.723
+   },
+   {
+    "text": "experiment.",
+    "start": 0.723,
+    "end": 1.607
+   },
+   {
+    "text": "How",
+    "start": 1.607,
+    "end": 1.848
+   },
+   {
+    "text": "far",
+    "start": 1.848,
+    "end": 2.089
+   },
+   {
+    "text": "can",
+    "start": 2.089,
+    "end": 2.33
+   },
+   {
+    "text": "he",
+    "start": 2.33,
+    "end": 2.491
+   },
+   {
+    "text": "go",
+    "start": 2.491,
+    "end": 2.652
+   },
+   {
+    "text": "before",
+    "start": 2.652,
+    "end": 3.134
+   },
+   {
+    "text": "VAR",
+    "start": 3.134,
+    "end": 3.375
+   },
+   {
+    "text": "gives",
+    "start": 3.375,
+    "end": 3.777
+   },
+   {
+    "text": "a",
+    "start": 3.777,
+    "end": 3.857
+   },
+   {
+    "text": "penalty?",
+    "start": 3.857,
+    "end": 4.5
+   }
+  ]
+ },
+ "s9-twist.part0.wav": {
+  "key": "1e60f62989e327db5db10581c34695c8c985aaed",
+  "words": [
+   {
+    "text": "Minute",
+    "start": 0,
+    "end": 0.477
+   },
+   {
+    "text": "99,",
+    "start": 0.477,
+    "end": 0.715
+   },
+   {
+    "text": "a",
+    "start": 0.715,
+    "end": 0.794
+   },
+   {
+    "text": "city",
+    "start": 0.794,
+    "end": 1.112
+   },
+   {
+    "text": "finger",
+    "start": 1.112,
+    "end": 1.589
+   },
+   {
+    "text": "touches",
+    "start": 1.589,
+    "end": 2.145
+   },
+   {
+    "text": "the",
+    "start": 2.145,
+    "end": 2.383
+   },
+   {
+    "text": "ball.",
+    "start": 2.383,
+    "end": 2.78
+   },
+   {
+    "text": "VAR,",
+    "start": 2.78,
+    "end": 3.224
+   },
+   {
+    "text": "penalty,",
+    "start": 3.224,
+    "end": 4.112
+   },
+   {
+    "text": "arsenal.",
+    "start": 4.112,
+    "end": 5
+   }
+  ]
+ },
+ "s10-end.part0.wav": {
+  "key": "df61f2aae009c28bd81b4e4bba1cd7a8e8715552",
+  "words": [
+   {
+    "text": "Comment,",
+    "start": 0,
+    "end": 0.607
+   },
+   {
+    "text": "penalty",
+    "start": 0.607,
+    "end": 1.138
+   },
+   {
+    "text": "or",
+    "start": 1.138,
+    "end": 1.29
+   },
+   {
+    "text": "not,",
+    "start": 1.29,
+    "end": 1.593
+   },
+   {
+    "text": "yes",
+    "start": 1.593,
+    "end": 1.821
+   },
+   {
+    "text": "or",
+    "start": 1.821,
+    "end": 1.972
+   },
+   {
+    "text": "no.",
+    "start": 1.972,
+    "end": 2.2
    }
   ]
  }

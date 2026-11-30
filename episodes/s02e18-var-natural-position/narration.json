@@ -7,7 +7,7 @@
  "loop": true,
  "world": true,
  "provider": "prerecorded",
- "voice": "elevenlabs:Nathaniel - Live Football Commentator (9rR45HW0vcBmpCbkc4m9)",
+ "voice": "elevenlabs:Quibble – Silly & Wacky (Pc8v3DjQV7T6YEsmz5IE)",
  "preview_voice": "am_adam",
  "speed": 1.0,
  "caption": "Gyökeres catches the ball. VAR: natural position. 🙌📺 Penalty or not? Comment YES or NO 👇 #arsenal #mancity #var #gyokeres #donnarumma #premierleague #football #could #shorts | Music: \"Fusion - Dark Epic Trailer\" by E. Erkut (CC BY 3.0)",
@@ -20,7 +20,7 @@
  "scenes": [
   {
    "id": "s1-hook",
-   "text": "Gyökeres catches the ball. {{var}}VAR: {{nat}}natural position.",
+   "text": "Gyökeres just caught the ball. With both hands. {{var}}VAR? {{nat}}Natural position.",
    "sfx": [
     {
      "name": "ding",
@@ -33,7 +33,7 @@
   },
   {
    "id": "s2-real",
-   "text": "{{what}}What really happened: {{stop}}in stoppage time, {{arm}}a header hits his arm. {{tuck}}VAR says: tucked in. {{nopen}}No penalty.",
+   "text": "{{vs}}Arsenal versus City, {{stop}}stoppage time. {{arm}}A header hits Gyökeres on the arm. {{var}}VAR checks it… {{tuck}}tucked in. {{nopen}}No penalty.",
    "sfx": [
     {
      "name": "whistle",
@@ -44,20 +44,20 @@
    ]
   },
   {
-   "id": "s3-how",
-   "text": "{{how}}So how far can he go?",
+   "id": "s3-exp",
+   "text": "{{exp}}So we ran an experiment: {{how}}how far can he go before VAR gives a penalty?",
    "sfx": [
     {
      "name": "sting",
      "cue": "how",
-     "offset": 0.4,
+     "offset": 0.3,
      "volume": 0.18
     }
    ]
   },
   {
    "id": "s4-juggle",
-   "text": "{{l2}}Level two: {{jug}}he juggles it with his hands. {{nat}}Natural position.",
+   "text": "{{l2}}Level two: {{jug}}he juggles with his hands. {{scr}}City are screaming. {{var}}VAR? {{nat}}Natural position.",
    "sfx": [
     {
      "name": "ding",
@@ -69,7 +69,7 @@
   },
   {
    "id": "s5-throw",
-   "text": "{{l3}}Level three: {{thr}}a throw-in. {{nat}}Natural position.",
+   "text": "{{l3}}Level three: {{thr}}a throw-in, {{goal}}straight into City's goal. {{var}}VAR? {{nat}}Natural position.",
    "sfx": [
     {
      "name": "swoosh",
@@ -79,8 +79,8 @@
     },
     {
      "name": "net",
-     "cue": "thr",
-     "offset": 0.7,
+     "cue": "goal",
+     "offset": 0.3,
      "volume": 0.25
     },
     {
@@ -93,35 +93,35 @@
   },
   {
    "id": "s6-follow",
-   "text": "{{follow}}Like and follow. {{q}}Penalty, or not?",
+   "text": "{{follow}}Like and follow, {{worse}}it gets worse.",
    "sfx": []
   },
   {
    "id": "s7-donna",
-   "text": "{{same}}Same game: {{city}}City say Donnarumma was fouled at a corner. {{var}}VAR: no foul on the goalkeeper.",
+   "text": "{{l4}}Level four: {{city}}City said Donnarumma was fouled. {{carry}}So Arsenal just carry him out of his goal. {{var}}VAR? {{nofoul}}No foul on the goalkeeper.",
    "sfx": [
     {
      "name": "net",
      "cue": "var",
-     "offset": -0.6,
+     "offset": -0.5,
      "volume": 0.25
     },
     {
      "name": "ding",
-     "cue": "var",
-     "offset": 0.6,
+     "cue": "nofoul",
+     "offset": 0.0,
      "volume": 0.22
     }
    ]
   },
   {
    "id": "s8-bag",
-   "text": "{{l5}}Level five: {{bag}}he puts the ball in his bag… {{home}}and walks home. {{nat}}Natural position.",
+   "text": "{{l5}}Level five: {{bag}}ball in the bag, {{home}}and he walks home. {{var}}VAR? {{nat}}Natural position. {{pop}}The VAR room is eating popcorn.",
    "sfx": [
     {
      "name": "rustle",
      "cue": "bag",
-     "offset": 0.4,
+     "offset": 0.3,
      "volume": 0.18
     },
     {
@@ -133,8 +133,26 @@
    ]
   },
   {
-   "id": "s9-end",
-   "text": "{{cm}}Comment: penalty, or not? {{yn}}Yes, or no?",
+   "id": "s9-twist",
+   "text": "{{min}}Minute ninety-nine: {{finger}}a City finger touches the ball. {{var}}VAR? {{pen}}Penalty! {{ars}}Arsenal!",
+   "sfx": [
+    {
+     "name": "whistle",
+     "cue": "pen",
+     "offset": -0.05,
+     "volume": 0.25
+    },
+    {
+     "name": "impact-bass-1",
+     "cue": "pen",
+     "offset": 0.0,
+     "volume": 0.22
+    }
+   ]
+  },
+  {
+   "id": "s10-end",
+   "text": "{{cm}}Comment: penalty or not? {{yn}}Yes or no?",
    "sfx": []
   }
  ]
