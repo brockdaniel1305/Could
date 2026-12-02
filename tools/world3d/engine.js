@@ -123,6 +123,8 @@ export function createWorld(plot) {
       a.vSide.style.display = front ? "none" : "inline"; a.vFront.style.display = front ? "inline" : "none";
     }
     if (!a.vSide && a.autoFlip && s.speed > 0.4) { const q = project(s.x + s.vx * 0.1, s.dy, s.z + s.vz * 0.1, a.h); if (q.X < pr.X) sx *= -1; }
+    // faceX: world x-direction a standing (side-view) sprite faces (+1 / -1, or a function of t); sprites are drawn facing right
+    if (!a.vSide && a.faceX && !(a.autoFlip && s.speed > 0.4)) { const fx = typeof a.faceX === "function" ? a.faceX(t) : a.faceX; const q = project(s.x + fx * 0.5, s.dy, s.z, a.h); if (q.X < pr.X) sx *= -1; }
     if (a.nums) for (const nn of a.nums) nn.style.transform = sx < 0 ? "scaleX(-1)" : "none";   // shirt numbers stay readable when mirrored
     if (a.stars) a.stars.setAttribute("opacity", s.dizzy ? "1" : "0");
     if (a.mO) { a.mO.setAttribute("opacity", s.yawn ? "1" : "0"); if (a.mSmile) a.mSmile.setAttribute("opacity", s.yawn ? "0" : "1"); }

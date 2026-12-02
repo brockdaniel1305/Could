@@ -1,0 +1,156 @@
+{
+ "id": "S2E19",
+ "title": "Could Dayot Upamecano have stopped the 1940 invasion of France? (Remake)",
+ "season": 2,
+ "episode": 19,
+ "format": "short",
+ "loop": true,
+ "world": true,
+ "provider": "prerecorded",
+ "voice": "elevenlabs:Ed - Sarcastic Comedy Narrator (3IwIPyXc0WRkgKBE8KXP)",
+ "preview_voice": "am_adam",
+ "speed": 1.0,
+ "caption": "Could Dayot Upamecano have stopped the 1940 invasion of France? 🛡️🇫🇷 Would YOU trust him with France? YES or NO 👇 #upamecano #football #history #whatif #france #defender #could #shorts | Music: \"Fusion - Dark Epic Trailer\" by E. Erkut (CC BY 3.0)",
+ "music": {
+  "src": "assets/music/fusion.wav",
+  "volume": 0.11,
+  "duck": true,
+  "credit": "Music: \"Fusion - Dark Epic Trailer\" by E. Erkut (CC BY 3.0) jamendo.com/track/1308697"
+ },
+ "scenes": [
+  {
+   "id": "s1-hook",
+   "text": "Dayot Upamecano just slide-tackled a tank. {{could}}Could he have stopped Hitler's army in 1940?",
+   "sfx": [
+    {
+     "name": "clang",
+     "at": 0.5,
+     "volume": 0.22
+    },
+    {
+     "name": "impact-bass-1",
+     "at": 0.55,
+     "volume": 0.2
+    }
+   ],
+   "lead": 0.02
+  },
+  {
+   "id": "s2-facts",
+   "text": "{{qf}}Quick facts. {{may}}May 1940: {{men}}three million soldiers, {{tanks}}two and a half thousand tanks.",
+   "sfx": [
+    {
+     "name": "rumble",
+     "cue": "tanks",
+     "offset": 0,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s3-maginot",
+   "text": "{{fr}}France built the Maginot Line. {{so}}So the Germans simply drove around it… {{ard}}through the Ardennes forest.",
+   "sfx": []
+  },
+  {
+   "id": "s4-upa",
+   "text": "{{def}}Defending France: one man. {{upa}}Upamecano. {{best}}One of the best centre-backs in the world.",
+   "sfx": [
+    {
+     "name": "whistle",
+     "cue": "upa",
+     "offset": 0,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s5-line",
+   "text": "{{p1}}Phase one: {{line}}a perfect high line… {{forest}}across an entire forest. {{none}}Not one tank gets through the half-space.",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "cue": "forest",
+     "offset": 0,
+     "volume": 0.16
+    }
+   ]
+  },
+  {
+   "id": "s6-tackle",
+   "text": "{{p2}}Phase two: {{t20}}a tank weighs twenty tonnes. {{u90}}Upamecano, ninety kilos. {{slide}}Sliding tackle. {{all}}All ball. {{booked}}Tank booked for diving.",
+   "sfx": [
+    {
+     "name": "clang",
+     "cue": "slide",
+     "offset": 0.35,
+     "volume": 0.22
+    },
+    {
+     "name": "whistle",
+     "cue": "booked",
+     "offset": 0,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s7-follow",
+   "text": "{{follow}}Like and follow, {{best}}the best part is coming.",
+   "sfx": []
+  },
+  {
+   "id": "s8-offside",
+   "text": "{{p3}}Phase three: {{trap}}the offside trap. {{three}}Three million soldiers… {{off}}all offside. {{var}}VAR needs six weeks.",
+   "sfx": [
+    {
+     "name": "whistle",
+     "cue": "off",
+     "offset": 0,
+     "volume": 0.22
+    },
+    {
+     "name": "tick",
+     "cue": "var",
+     "offset": 0.2,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s9-pass",
+   "text": "{{yes}}So yes. {{stops}}He stops them. {{then}}Then, under zero pressure… {{pass}}he tries one simple pass.",
+   "sfx": [
+    {
+     "name": "kick",
+     "cue": "pass",
+     "offset": 0.6,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s10-past",
+   "text": "{{army}}And the entire army walks past him. {{like}}Even the tanks left a like.",
+   "sfx": [
+    {
+     "name": "rumble",
+     "cue": "army",
+     "offset": 0,
+     "volume": 0.18
+    },
+    {
+     "name": "ding",
+     "cue": "like",
+     "offset": 0.4,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s11-end",
+   "text": "{{cm}}Comment: would you trust Upamecano with France? {{yn}}Yes or no?",
+   "sfx": []
+  }
+ ]
+}
