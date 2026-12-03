@@ -42,6 +42,7 @@ LEXICON = {k: v for k, v in json.loads((ROOT / "channel/pronunciation.json").rea
 SFX_MANIFEST = json.loads((SFX_LIB / "manifest.json").read_text())
 # channel cartoon library (tools/make_sfx.py) first, then the bundled HyperFrames library
 KIT_SFX = ROOT / "channel/kit/sfx"
+DROPPED_SFX = {"whistle"}   # removed from every episode (S2E20 feedback)
 SFX = {k: (KIT_SFX / v["file"], v["duration"]) for k, v in json.loads((KIT_SFX / "manifest.json").read_text()).items()}
 for k, v in SFX_MANIFEST.items():
     SFX.setdefault(k, (SFX_LIB / v["file"], v["duration"]))
@@ -359,6 +360,8 @@ def main():
         audio_tags.append(f'      <audio id="vo-{s["id"]}" class="clip" src="{s["voice"]}" data-start="{s["start"] + s["voiceStart"]:.3f}" '
                           f'data-duration="{s["speech"]:.3f}" data-track-index="20" data-volume="1"></audio>')
         for k, fx in enumerate(s["sfx"]):
+            if fx["name"] in DROPPED_SFX:   # creator: the synthetic referee whistle is "extremely annoying" -> never used
+                continue
             if fx["name"] not in SFX:
                 sys.exit(f"unknown sfx {fx['name']}")
             src, fx_dur = SFX[fx["name"]]
