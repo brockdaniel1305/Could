@@ -74,7 +74,7 @@ export function buildStadium(THREE, scene, opts = {}) {
       const concrete = new THREE.MeshLambertMaterial({ color: 0x9aa3b5 });
       const darkband = new THREE.MeshLambertMaterial({ color: 0x23263a });
       const fanBodies = [], fanHeads = [];
-      const shirtCols = [0xf4f4f2, 0xf4f4f2, 0xf4f4f2, 0xe8e8ee, 0x6a3fa0, 0x1a1a2e, 0xffd23f, 0xd0d4e0];
+      const shirtCols = opts.crowd || [0xf4f4f2, 0xf4f4f2, 0xf4f4f2, 0xe8e8ee, 0x6a3fa0, 0x1a1a2e, 0xffd23f, 0xd0d4e0];   // opts.crowd: club colours
       const skinCols = [0xf1c9a5, 0xe0ac7e, 0xc68863, 0x8d5a3b, 0x5a3825];
       const TIERS = [ { d0: 0, rows: 26, run: 0.85, rise: 0.42, y0: 1.2 }, { d0: 26, rows: 22, run: 0.85, rise: 0.75, y0: 15.5 } ];
 

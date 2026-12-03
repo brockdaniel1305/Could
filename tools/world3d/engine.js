@@ -3,6 +3,7 @@
 // Everything is a pure function of time t (HyperFrames hf-seek), built from a "plot" object (see the episode's world/director.js).
 import * as THREE from "../lib/three.module.min.js";
 import { buildStadium } from "./stadium3d.js";
+import { makeMannequin, poseMannequin } from "./mannequin.js";
 
 export const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 export const sstep = (a, b, t) => { const x = clamp((t - a) / (b - a), 0, 1); return x * x * (3 - 2 * x); };
@@ -48,6 +49,11 @@ export function createWorld(plot) {
   const el = (id) => document.getElementById(id);
   const actors = {};
   for (const [name, a] of Object.entries(plot.actors)) {
+    if (a.mesh) {   // real 3D mannequin player instead of a 2D sprite
+      const m = makeMannequin(THREE, a.mesh); scene.add(m.root);
+      actors[name] = { ...a, name, m3: m, node: null, pos: path(a.path), ev: a.ev || [], h: a.h || m.H, unit: 1, y: a.y || 0, legsA: [], legsB: [] };
+      continue;
+    }
     const node = el("w3-" + name);
     const rig = (p) => node.querySelector(`[id$="-${p}"]`);
     actors[name] = { ...a, name, node, pos: path(a.path), ev: a.ev || [],
@@ -104,7 +110,25 @@ export function createWorld(plot) {
     if (a.only && !(t >= a.only[0] && t < a.only[1])) show = false;
     return { x: p.x, z: p.z, d: p.d, vx: (p2.x - p.x) / 0.05, vz: (p2.z - p.z) / 0.05, speed, rot, sx, dy, arms, armR, show, dizzy, yawn, legs };
   }
+  function drawMesh(a, t) {
+    const s = actorAt(a, t);
+    a.m3.root.visible = s.show;
+    if (!s.show) return null;
+    const p0 = a.pos(t - 0.15), p1 = a.pos(t + 0.15), dx = p1.x - p0.x, dz = p1.z - p0.z;
+    let heading;
+    if (Math.hypot(dx, dz) > 0.12) heading = Math.atan2(dx, dz);
+    else if (a.faceAt) { const f = a.faceAt(t); heading = Math.atan2(f[0] - s.x, f[1] - s.z); }
+    else if (a.faceX) { const fx = typeof a.faceX === "function" ? a.faceX(t) : a.faceX; heading = fx > 0 ? Math.PI / 2 : -Math.PI / 2; }
+    else { const b = ballPos(t); heading = Math.atan2(b[0] - s.x, b[2] - s.z); }
+    let kick = 0;
+    for (const e of a.ev) if (e[0] === "kick" && t >= e[1] && t < e[1] + (e[2] || 0.5)) kick = (t - e[1]) / (e[2] || 0.5);
+    const run = clamp(s.speed / 3.0, 0, 1);
+    poseMannequin(a.m3, { x: s.x, z: s.z, y: s.dy, heading, run, phase: (s.d / (a.stride || 1.7)) * Math.PI * 2, arms: s.arms, armR: s.armR,
+      rot: s.rot, kick, legs: s.legs, t, seed: a.name.length * 1.7 });
+    return { ...s, pr: project(s.x, s.dy, s.z, a.h) };
+  }
   function drawActor(a, t) {
+    if (a.m3) return drawMesh(a, t);
     const s = actorAt(a, t);
     if (!s.show) { a.node.style.display = "none"; return; }
     const pr = project(s.x, s.dy, s.z, a.h);

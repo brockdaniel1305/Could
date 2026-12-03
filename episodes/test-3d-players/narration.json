@@ -1,0 +1,3 @@
+{"id":"TEST","title":"3D player test","season":0,"episode":0,"format":"short","loop":false,"world":true,"provider":"prerecorded",
+ "voice":"none","preview_voice":"am_adam","speed":1.0,"caption":"test",
+ "scenes":[{"id":"s1-test","text":"New 3D players.","sfx":[{"name":"kick","at":2.3,"volume":0.25},{"name":"net","at":2.8,"volume":0.3}]}]}

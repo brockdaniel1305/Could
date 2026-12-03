@@ -1,0 +1,44 @@
+{
+ "duration": 7.35,
+ "voice": "prerecorded:none",
+ "scenes": [
+  {
+   "id": "s1-test",
+   "start": 0.0,
+   "duration": 7.35,
+   "voice": "assets/voice/s1-test.wav",
+   "voiceStart": 0.15,
+   "speech": 5.6,
+   "cues": {},
+   "words": [
+    {
+     "text": "New",
+     "start": 0.15,
+     "end": 1.624
+    },
+    {
+     "text": "3D",
+     "start": 1.624,
+     "end": 2.803
+    },
+    {
+     "text": "players.",
+     "start": 2.803,
+     "end": 5.75
+    }
+   ],
+   "sfx": [
+    {
+     "name": "kick",
+     "at": 2.3,
+     "volume": 0.25
+    },
+    {
+     "name": "net",
+     "at": 2.8,
+     "volume": 0.3
+    }
+   ]
+  }
+ ]
+}
