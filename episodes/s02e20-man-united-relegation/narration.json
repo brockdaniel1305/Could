@@ -1,0 +1,176 @@
+{
+ "id": "S2E20",
+ "title": "We simulated Man United's future",
+ "season": 2,
+ "episode": 20,
+ "format": "short",
+ "loop": true,
+ "world": true,
+ "provider": "prerecorded",
+ "captions": "game",
+ "voice": "elevenlabs:Ed - Sarcastic Comedy Narrator (3IwIPyXc0WRkgKBE8KXP)",
+ "preview_voice": "am_adam",
+ "speed": 1.0,
+ "caption": "We simulated Man United's future 📉🍺 Which league would United finally win a game in? 👇 #manutd #manchesterunited #mufc #premierleague #football #brunofernandes #deligt #could #shorts | Music: \"Fusion - Dark Epic Trailer\" by E. Erkut (CC BY 3.0)",
+ "music": {
+  "src": "assets/music/fusion.wav",
+  "volume": 0.1,
+  "duck": true,
+  "credit": "Music: \"Fusion - Dark Epic Trailer\" by E. Erkut (CC BY 3.0) jamendo.com/track/1308697"
+ },
+ "scenes": [
+  {
+   "id": "s1-hook",
+   "text": "Manchester United: {{one}}one win in thirteen. {{sim}}So we simulated their future.",
+   "sfx": [
+    {
+     "name": "kick",
+     "at": 0.25,
+     "volume": 0.22
+    },
+    {
+     "name": "clang",
+     "at": 0.7,
+     "volume": 0.18
+    }
+   ],
+   "lead": 0.02
+  },
+  {
+   "id": "s2-real",
+   "text": "{{real}}Real life first: {{new}}Newcastle, two-one. {{poch}}Pochettino is the first United boss {{since}}since 1921 {{lose}}to lose his first three league games.",
+   "sfx": [
+    {
+     "name": "net",
+     "cue": "new",
+     "offset": 0.6,
+     "volume": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s3-pl",
+   "text": "{{pl}}Premier League, simulated: {{dl}}De Ligt scores twelve own goals. {{top}}He's United's top scorer… {{for}}for the other teams.",
+   "sfx": [
+    {
+     "name": "net",
+     "cue": "dl",
+     "offset": 0.9,
+     "volume": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s4-champ",
+   "text": "{{rel}}Relegated. {{ch}}Championship: {{zz}}Zirkzee finds an empty goal… {{bar}}and hits the bar from one metre.",
+   "sfx": [
+    {
+     "name": "clang",
+     "cue": "bar",
+     "offset": 0.1,
+     "volume": 0.22
+    }
+   ]
+  },
+  {
+   "id": "s5-l1",
+   "text": "{{l1}}League One: {{bf}}Bruno Fernandes misses a penalty… {{comp}}then complains to the referee about it.",
+   "sfx": [
+    {
+     "name": "kick",
+     "cue": "bf",
+     "offset": 1.0,
+     "volume": 0.22
+    },
+    {
+     "name": "whistle",
+     "cue": "comp",
+     "offset": 0,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s6-follow",
+   "text": "{{follow}}Like and follow, {{lower}}it goes lower.",
+   "sfx": []
+  },
+  {
+   "id": "s7-l2",
+   "text": "{{l2}}League Two: {{mt}}Mainoo and Tielemans pass it sideways for ninety minutes. {{pos}}Possession: eighty-one percent. {{shots}}Shots: zero.",
+   "sfx": [
+    {
+     "name": "whistle",
+     "cue": "shots",
+     "offset": 0.3,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s8-nl",
+   "text": "{{nl}}National League: {{wash}}Pochettino now also washes the kits.",
+   "sfx": [
+    {
+     "name": "bubbles",
+     "cue": "wash",
+     "offset": 0.3,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s9-sunday",
+   "text": "{{eight}}Eight relegations later: {{sun}}Sunday League. {{opp}}The opponents: eleven dads. {{pint}}Their warm-up is a pint.",
+   "sfx": [
+    {
+     "name": "gulp",
+     "cue": "pint",
+     "offset": 0.3,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s10-beer",
+   "text": "{{score}}The dads score without putting their beer down. {{drop}}Not one drop spilled.",
+   "sfx": [
+    {
+     "name": "kick",
+     "cue": "score",
+     "offset": 0.5,
+     "volume": 0.22
+    },
+    {
+     "name": "net",
+     "cue": "score",
+     "offset": 1.1,
+     "volume": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s11-five",
+   "text": "{{dl}}Then De Ligt makes it five-nil… {{for}}for the dads. {{ft}}Full time. {{bbq}}They go straight back to the barbecue.",
+   "sfx": [
+    {
+     "name": "net",
+     "cue": "dl",
+     "offset": 0.9,
+     "volume": 0.25
+    },
+    {
+     "name": "whistle",
+     "cue": "ft",
+     "offset": 0,
+     "volume": 0.22
+    }
+   ]
+  },
+  {
+   "id": "s12-end",
+   "text": "{{cm}}Comment: in which league would United finally win a game?",
+   "sfx": []
+  }
+ ]
+}

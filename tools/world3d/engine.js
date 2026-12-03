@@ -269,6 +269,8 @@ export function createWorld(plot) {
     }
     puffsAt(t);
     if (st.envAt) st.envAt(cam);
+    for (const a of Object.values(actors)) if (a.m3) drawMesh(a, t);   // pose 3D players BEFORE rendering (else they lag one frame)
+    if (plot.preRender) plot.preRender(t);
     renderer.render(scene, cam);
     let dmin = Infinity;
     for (const a of Object.values(actors)) { const r = drawActor(a, t); if (r && r.pr && r.pr.vis && !a.noOcclude && r.pr.X > -150 && r.pr.X < 1230 && r.pr.Y > 0 && r.pr.Y < 2300) dmin = Math.min(dmin, r.pr.dist); }

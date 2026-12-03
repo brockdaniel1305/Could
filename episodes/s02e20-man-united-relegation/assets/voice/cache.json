@@ -1,0 +1,852 @@
+{
+ "s1-hook.part0.wav": {
+  "key": "8fab04ec317cd247d6d21acbda074209d50525ad",
+  "words": [
+   {
+    "text": "Manchester",
+    "start": 0,
+    "end": 0.769
+   },
+   {
+    "text": "United",
+    "start": 0.769,
+    "end": 1.231
+   },
+   {
+    "text": "won",
+    "start": 1.231,
+    "end": 1.462
+   },
+   {
+    "text": "win",
+    "start": 1.462,
+    "end": 1.692
+   },
+   {
+    "text": "in",
+    "start": 1.692,
+    "end": 1.846
+   },
+   {
+    "text": "13,",
+    "start": 1.846,
+    "end": 2.077
+   },
+   {
+    "text": "so",
+    "start": 2.077,
+    "end": 2.231
+   },
+   {
+    "text": "we",
+    "start": 2.231,
+    "end": 2.385
+   },
+   {
+    "text": "simulated",
+    "start": 2.385,
+    "end": 3.077
+   },
+   {
+    "text": "their",
+    "start": 3.077,
+    "end": 3.462
+   },
+   {
+    "text": "future.",
+    "start": 3.462,
+    "end": 4
+   }
+  ]
+ },
+ "s2-real.part0.wav": {
+  "key": "4c7b47ece22984bbf7daa2a3e0d59b8337a37855",
+  "words": [
+   {
+    "text": "Real",
+    "start": 0,
+    "end": 0.444
+   },
+   {
+    "text": "life",
+    "start": 0.444,
+    "end": 0.889
+   },
+   {
+    "text": "first,",
+    "start": 0.889,
+    "end": 1.556
+   },
+   {
+    "text": "Newcastle",
+    "start": 1.556,
+    "end": 2.556
+   },
+   {
+    "text": "2-1.",
+    "start": 2.556,
+    "end": 3
+   },
+   {
+    "text": "Pochettino",
+    "start": 3,
+    "end": 3.817
+   },
+   {
+    "text": "is",
+    "start": 3.817,
+    "end": 3.981
+   },
+   {
+    "text": "the",
+    "start": 3.981,
+    "end": 4.226
+   },
+   {
+    "text": "first",
+    "start": 4.226,
+    "end": 4.634
+   },
+   {
+    "text": "United",
+    "start": 4.634,
+    "end": 5.125
+   },
+   {
+    "text": "boss",
+    "start": 5.125,
+    "end": 5.451
+   },
+   {
+    "text": "since",
+    "start": 5.451,
+    "end": 5.86
+   },
+   {
+    "text": "1921",
+    "start": 5.86,
+    "end": 6.187
+   },
+   {
+    "text": "to",
+    "start": 6.187,
+    "end": 6.35
+   },
+   {
+    "text": "lose",
+    "start": 6.35,
+    "end": 6.677
+   },
+   {
+    "text": "his",
+    "start": 6.677,
+    "end": 6.922
+   },
+   {
+    "text": "first",
+    "start": 6.922,
+    "end": 7.331
+   },
+   {
+    "text": "three",
+    "start": 7.331,
+    "end": 7.739
+   },
+   {
+    "text": "league",
+    "start": 7.739,
+    "end": 8.23
+   },
+   {
+    "text": "games.",
+    "start": 8.23,
+    "end": 8.72
+   }
+  ]
+ },
+ "s3-pl.part0.wav": {
+  "key": "70ce02f0beb6531d56a4f4c293cc68422232c2a7",
+  "words": [
+   {
+    "text": "Premier",
+    "start": 0,
+    "end": 0.569
+   },
+   {
+    "text": "League",
+    "start": 0.569,
+    "end": 1.057
+   },
+   {
+    "text": "simulated",
+    "start": 1.057,
+    "end": 1.789
+   },
+   {
+    "text": "Delict",
+    "start": 1.789,
+    "end": 2.277
+   },
+   {
+    "text": "scores",
+    "start": 2.277,
+    "end": 2.765
+   },
+   {
+    "text": "12",
+    "start": 2.765,
+    "end": 2.928
+   },
+   {
+    "text": "own",
+    "start": 2.928,
+    "end": 3.172
+   },
+   {
+    "text": "goals.",
+    "start": 3.172,
+    "end": 3.66
+   },
+   {
+    "text": "He's",
+    "start": 3.66,
+    "end": 4.045
+   },
+   {
+    "text": "United's",
+    "start": 4.045,
+    "end": 4.816
+   },
+   {
+    "text": "top",
+    "start": 4.816,
+    "end": 5.105
+   },
+   {
+    "text": "scorer",
+    "start": 5.105,
+    "end": 5.683
+   },
+   {
+    "text": "for",
+    "start": 5.683,
+    "end": 5.972
+   },
+   {
+    "text": "the",
+    "start": 5.972,
+    "end": 6.261
+   },
+   {
+    "text": "other",
+    "start": 6.261,
+    "end": 6.742
+   },
+   {
+    "text": "teams.",
+    "start": 6.742,
+    "end": 7.32
+   }
+  ]
+ },
+ "s4-champ.part0.wav": {
+  "key": "3142b3e8a2d8184bdcea8b541ab2da203baa1a01",
+  "words": [
+   {
+    "text": "Relegated",
+    "start": 0,
+    "end": 0.687
+   },
+   {
+    "text": "Championship,",
+    "start": 0.687,
+    "end": 1.678
+   },
+   {
+    "text": "Xerxes",
+    "start": 1.678,
+    "end": 2.136
+   },
+   {
+    "text": "finds",
+    "start": 2.136,
+    "end": 2.517
+   },
+   {
+    "text": "an",
+    "start": 2.517,
+    "end": 2.67
+   },
+   {
+    "text": "empty",
+    "start": 2.67,
+    "end": 3.051
+   },
+   {
+    "text": "goal",
+    "start": 3.051,
+    "end": 3.357
+   },
+   {
+    "text": "and",
+    "start": 3.357,
+    "end": 3.585
+   },
+   {
+    "text": "hits",
+    "start": 3.585,
+    "end": 3.891
+   },
+   {
+    "text": "the",
+    "start": 3.891,
+    "end": 4.119
+   },
+   {
+    "text": "bar",
+    "start": 4.119,
+    "end": 4.348
+   },
+   {
+    "text": "from",
+    "start": 4.348,
+    "end": 4.653
+   },
+   {
+    "text": "one",
+    "start": 4.653,
+    "end": 4.882
+   },
+   {
+    "text": "meter.",
+    "start": 4.882,
+    "end": 5.34
+   }
+  ]
+ },
+ "s5-l1.part0.wav": {
+  "key": "06aa45581ec7d7371ffd3881d38c7ff94c296bfb",
+  "words": [
+   {
+    "text": "League",
+    "start": 0,
+    "end": 0.424
+   },
+   {
+    "text": "one",
+    "start": 0.424,
+    "end": 0.637
+   },
+   {
+    "text": "Bruno",
+    "start": 0.637,
+    "end": 0.99
+   },
+   {
+    "text": "Fernandez",
+    "start": 0.99,
+    "end": 1.627
+   },
+   {
+    "text": "misses",
+    "start": 1.627,
+    "end": 2.051
+   },
+   {
+    "text": "a",
+    "start": 2.051,
+    "end": 2.122
+   },
+   {
+    "text": "penalty",
+    "start": 2.122,
+    "end": 2.617
+   },
+   {
+    "text": "then",
+    "start": 2.617,
+    "end": 2.9
+   },
+   {
+    "text": "complains",
+    "start": 2.9,
+    "end": 3.536
+   },
+   {
+    "text": "to",
+    "start": 3.536,
+    "end": 3.678
+   },
+   {
+    "text": "the",
+    "start": 3.678,
+    "end": 3.89
+   },
+   {
+    "text": "referee",
+    "start": 3.89,
+    "end": 4.385
+   },
+   {
+    "text": "about",
+    "start": 4.385,
+    "end": 4.739
+   },
+   {
+    "text": "it",
+    "start": 4.739,
+    "end": 4.88
+   }
+  ]
+ },
+ "s6-follow.part0.wav": {
+  "key": "53d2147695a356bc20f1edd982b54c6f2f38e938",
+  "words": [
+   {
+    "text": "Like",
+    "start": 0,
+    "end": 0.277
+   },
+   {
+    "text": "and",
+    "start": 0.277,
+    "end": 0.485
+   },
+   {
+    "text": "follow,",
+    "start": 0.485,
+    "end": 0.969
+   },
+   {
+    "text": "it",
+    "start": 0.969,
+    "end": 1.108
+   },
+   {
+    "text": "goes",
+    "start": 1.108,
+    "end": 1.385
+   },
+   {
+    "text": "lower.",
+    "start": 1.385,
+    "end": 1.8
+   }
+  ]
+ },
+ "s7-l2.part0.wav": {
+  "key": "7bdaf2324b18f190f129416eea5105d1605b0ae9",
+  "words": [
+   {
+    "text": "League",
+    "start": 0,
+    "end": 0.458
+   },
+   {
+    "text": "two,",
+    "start": 0.458,
+    "end": 0.763
+   },
+   {
+    "text": "Minoo",
+    "start": 0.763,
+    "end": 1.144
+   },
+   {
+    "text": "and",
+    "start": 1.144,
+    "end": 1.373
+   },
+   {
+    "text": "Tealemans",
+    "start": 1.373,
+    "end": 2.06
+   },
+   {
+    "text": "pass",
+    "start": 2.06,
+    "end": 2.365
+   },
+   {
+    "text": "it",
+    "start": 2.365,
+    "end": 2.518
+   },
+   {
+    "text": "sideways",
+    "start": 2.518,
+    "end": 3.128
+   },
+   {
+    "text": "for",
+    "start": 3.128,
+    "end": 3.357
+   },
+   {
+    "text": "90",
+    "start": 3.357,
+    "end": 3.51
+   },
+   {
+    "text": "minutes.",
+    "start": 3.51,
+    "end": 4.12
+   },
+   {
+    "text": "Possession",
+    "start": 4.12,
+    "end": 5.37
+   },
+   {
+    "text": "81%,",
+    "start": 5.37,
+    "end": 5.87
+   },
+   {
+    "text": "shots",
+    "start": 5.87,
+    "end": 6.495
+   },
+   {
+    "text": "zero.",
+    "start": 6.495,
+    "end": 7.12
+   }
+  ]
+ },
+ "s8-nl.part0.wav": {
+  "key": "a8357a790db6b31f4649c1d228d0be0ab9f69b23",
+  "words": [
+   {
+    "text": "National",
+    "start": 0,
+    "end": 0.548
+   },
+   {
+    "text": "League",
+    "start": 0.548,
+    "end": 0.958
+   },
+   {
+    "text": "Pochettino",
+    "start": 0.958,
+    "end": 1.643
+   },
+   {
+    "text": "now",
+    "start": 1.643,
+    "end": 1.848
+   },
+   {
+    "text": "also",
+    "start": 1.848,
+    "end": 2.122
+   },
+   {
+    "text": "washes",
+    "start": 2.122,
+    "end": 2.532
+   },
+   {
+    "text": "the",
+    "start": 2.532,
+    "end": 2.738
+   },
+   {
+    "text": "kids.",
+    "start": 2.738,
+    "end": 3.08
+   }
+  ]
+ },
+ "s9-sunday.part0.wav": {
+  "key": "d50e961426e398070a1d2236cbca388d43e30dc6",
+  "words": [
+   {
+    "text": "Eight",
+    "start": 0,
+    "end": 0.337
+   },
+   {
+    "text": "relegations",
+    "start": 0.337,
+    "end": 1.079
+   },
+   {
+    "text": "later,",
+    "start": 1.079,
+    "end": 1.483
+   },
+   {
+    "text": "Sunday",
+    "start": 1.483,
+    "end": 1.888
+   },
+   {
+    "text": "League.",
+    "start": 1.888,
+    "end": 2.36
+   },
+   {
+    "text": "The",
+    "start": 2.36,
+    "end": 2.696
+   },
+   {
+    "text": "opponents,",
+    "start": 2.696,
+    "end": 3.816
+   },
+   {
+    "text": "11",
+    "start": 3.816,
+    "end": 4.04
+   },
+   {
+    "text": "dads.",
+    "start": 4.04,
+    "end": 4.6
+   },
+   {
+    "text": "Their",
+    "start": 4.6,
+    "end": 4.984
+   },
+   {
+    "text": "warmup",
+    "start": 4.984,
+    "end": 5.445
+   },
+   {
+    "text": "is",
+    "start": 5.445,
+    "end": 5.599
+   },
+   {
+    "text": "a",
+    "start": 5.599,
+    "end": 5.676
+   },
+   {
+    "text": "pint.",
+    "start": 5.676,
+    "end": 6.06
+   }
+  ]
+ },
+ "s10-beer.part0.wav": {
+  "key": "aee80f90782627d3a1e7225e7ef6b2cf386342c8",
+  "words": [
+   {
+    "text": "The",
+    "start": 0,
+    "end": 0.174
+   },
+   {
+    "text": "dads",
+    "start": 0.174,
+    "end": 0.406
+   },
+   {
+    "text": "score",
+    "start": 0.406,
+    "end": 0.696
+   },
+   {
+    "text": "without",
+    "start": 0.696,
+    "end": 1.102
+   },
+   {
+    "text": "putting",
+    "start": 1.102,
+    "end": 1.508
+   },
+   {
+    "text": "their",
+    "start": 1.508,
+    "end": 1.798
+   },
+   {
+    "text": "beer",
+    "start": 1.798,
+    "end": 2.03
+   },
+   {
+    "text": "down.",
+    "start": 2.03,
+    "end": 2.32
+   },
+   {
+    "text": "Not",
+    "start": 2.32,
+    "end": 2.617
+   },
+   {
+    "text": "one",
+    "start": 2.617,
+    "end": 2.913
+   },
+   {
+    "text": "drop",
+    "start": 2.913,
+    "end": 3.309
+   },
+   {
+    "text": "spilled.",
+    "start": 3.309,
+    "end": 4.1
+   }
+  ]
+ },
+ "s11-five.part0.wav": {
+  "key": "e3bbfa9c1a81d4a4ac2ce4ca70de0302906cad51",
+  "words": [
+   {
+    "text": "Then",
+    "start": 0,
+    "end": 0.327
+   },
+   {
+    "text": "Delict",
+    "start": 0.327,
+    "end": 0.819
+   },
+   {
+    "text": "makes",
+    "start": 0.819,
+    "end": 1.228
+   },
+   {
+    "text": "it",
+    "start": 1.228,
+    "end": 1.392
+   },
+   {
+    "text": "five",
+    "start": 1.392,
+    "end": 1.719
+   },
+   {
+    "text": "nil",
+    "start": 1.719,
+    "end": 1.965
+   },
+   {
+    "text": "for",
+    "start": 1.965,
+    "end": 2.21
+   },
+   {
+    "text": "the",
+    "start": 2.21,
+    "end": 2.456
+   },
+   {
+    "text": "dads",
+    "start": 2.456,
+    "end": 2.783
+   },
+   {
+    "text": "full",
+    "start": 2.783,
+    "end": 3.111
+   },
+   {
+    "text": "time.",
+    "start": 3.111,
+    "end": 3.52
+   },
+   {
+    "text": "They",
+    "start": 3.52,
+    "end": 3.77
+   },
+   {
+    "text": "go",
+    "start": 3.77,
+    "end": 3.895
+   },
+   {
+    "text": "straight",
+    "start": 3.895,
+    "end": 4.395
+   },
+   {
+    "text": "back",
+    "start": 4.395,
+    "end": 4.645
+   },
+   {
+    "text": "to",
+    "start": 4.645,
+    "end": 4.77
+   },
+   {
+    "text": "the",
+    "start": 4.77,
+    "end": 4.958
+   },
+   {
+    "text": "barbecue.",
+    "start": 4.958,
+    "end": 5.52
+   }
+  ]
+ },
+ "s12-end.part0.wav": {
+  "key": "826361e5c98c73c90298b7f50eee88608b1de214",
+  "words": [
+   {
+    "text": "Comment,",
+    "start": 0,
+    "end": 0.55
+   },
+   {
+    "text": "in",
+    "start": 0.55,
+    "end": 0.687
+   },
+   {
+    "text": "which",
+    "start": 0.687,
+    "end": 1.031
+   },
+   {
+    "text": "league",
+    "start": 1.031,
+    "end": 1.444
+   },
+   {
+    "text": "would",
+    "start": 1.444,
+    "end": 1.787
+   },
+   {
+    "text": "United",
+    "start": 1.787,
+    "end": 2.2
+   },
+   {
+    "text": "finally",
+    "start": 2.2,
+    "end": 2.681
+   },
+   {
+    "text": "win",
+    "start": 2.681,
+    "end": 2.887
+   },
+   {
+    "text": "a",
+    "start": 2.887,
+    "end": 2.956
+   },
+   {
+    "text": "game?",
+    "start": 2.956,
+    "end": 3.3
+   }
+  ]
+ }
+}

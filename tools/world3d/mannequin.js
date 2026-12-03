@@ -46,7 +46,14 @@ export function makeMannequin(THREE, o = {}) {
   const torso = cap(0.17 * s, 0.32 * s, shirt, 12); torso.scale.set(1.22 * b, 1, 0.78 * b); torso.position.y = 0.3 * s; chest.add(torso);
   const neck = cap(0.05 * s, 0.06 * s, skin); neck.position.y = 0.6 * s; chest.add(neck);
   const head = new THREE.Mesh(new THREE.SphereGeometry(0.125 * s, 20, 16), mat(THREE, skin)); head.scale.set(0.92, 1.05, 1); head.position.y = 0.73 * s; chest.add(head);
-  if (o.hairStyle !== "none") {
+  if (o.belly) {   // dad belly: a shirt-coloured sphere pushing the torso forward
+    const bl = new THREE.Mesh(new THREE.SphereGeometry(0.2 * s, 18, 14), mat(THREE, shirt)); bl.scale.set(1.05 * o.belly, 0.95, 0.95 * o.belly); bl.position.set(0, 0.18 * s, 0.08 * s * o.belly); chest.add(bl);
+  }
+  if (o.hat === "cap") {   // flat cap (bus driver / pensioner)
+    const c1 = new THREE.Mesh(new THREE.CylinderGeometry(0.135 * s, 0.14 * s, 0.07 * s, 16), mat(THREE, o.hatColor ?? 0x2b2f36)); c1.position.y = 0.83 * s; chest.add(c1);
+    const peak = new THREE.Mesh(new THREE.BoxGeometry(0.2 * s, 0.02 * s, 0.11 * s), mat(THREE, o.hatColor ?? 0x2b2f36)); peak.position.set(0, 0.8 * s, 0.14 * s); chest.add(peak);
+  }
+  if (o.hairStyle !== "none" && o.hairStyle !== "bald") {
     const hm = new THREE.Mesh(new THREE.SphereGeometry(0.13 * s, 20, 12, 0, Math.PI * 2, 0, Math.PI * (o.hairStyle === "long" ? 0.62 : 0.5)), mat(THREE, hair));
     hm.scale.set(0.95, 1.05, 1.03); hm.position.y = 0.745 * s; hm.position.z = -0.006 * s; hm.rotation.x = -0.25; chest.add(hm);
   }
@@ -61,6 +68,13 @@ export function makeMannequin(THREE, o = {}) {
     const elb = new THREE.Group(); elb.position.y = -0.28 * s; sho.add(elb);
     const fore = cap(0.046 * s, 0.17 * s, skin); fore.position.y = -0.12 * s; elb.add(fore);
     const hand = new THREE.Mesh(new THREE.SphereGeometry(0.055 * s, 10, 8), mat(THREE, o.gloves ?? skin)); hand.position.y = -0.27 * s; elb.add(hand);
+    if (side === 1 && o.hold === "beer") {   // a full pint, held upright in the right hand
+      const glass = new THREE.Group(); glass.position.set(0, -0.3 * s, 0.07 * s); elb.add(glass);
+      const beer = new THREE.Mesh(new THREE.CylinderGeometry(0.05 * s, 0.042 * s, 0.15 * s, 14), new THREE.MeshLambertMaterial({ color: 0xe0a020, transparent: true, opacity: 0.92 }));
+      const foam = new THREE.Mesh(new THREE.CylinderGeometry(0.052 * s, 0.05 * s, 0.035 * s, 14), mat(THREE, 0xfff6e0)); foam.position.y = 0.09 * s;
+      glass.add(beer, foam); glass.userData.upright = true;
+      return { sho, elb, glass };
+    }
     return { sho, elb };
   };
   const armL = arm(-1), armR = arm(1);
@@ -95,6 +109,7 @@ export function poseMannequin(m, p) {
   m.armL.sho.rotation.set(aL != null ? 0 : thR * 0.9, 0, aL != null ? -aL * D : -0.12);
   m.armR.sho.rotation.set(aR != null ? 0 : thL * 0.9, 0, aR != null ? aR * D : 0.12);
   m.armL.elb.rotation.x = aL != null ? 0 : -0.5 - run * 0.5; m.armR.elb.rotation.x = aR != null ? 0 : -0.5 - run * 0.5;
+  if (m.armR.glass) { m.armR.glass.rotation.x = -(m.armR.sho.rotation.x + m.armR.elb.rotation.x + m.chest.rotation.x); m.armR.glass.rotation.z = -m.armR.sho.rotation.z; }   // the pint stays upright
   // whole-body tilt (falls, dives, slides): rot in degrees, + = forward onto the face, - = backward
   const rot = (p.rot || 0) * D;
   m.body.rotation.x = rot; m.body.position.y = (p.y || 0) + Math.abs(Math.sin(ph)) * 0.05 * run + Math.abs(Math.sin(rot)) * 0.12;
