@@ -270,7 +270,7 @@ def caption_groups(words, max_words=4, max_chars=22):
     return groups
 
 
-def captions_html(groups, total):
+def captions_html(groups, total, style=None):
     rows = []
     for g, grp in enumerate(groups):
         spans = "".join(f'<span class="cw" id="cw-{g}-{i}">{html.escape(w["text"])}</span>'
@@ -278,7 +278,7 @@ def captions_html(groups, total):
         rows.append(f'      <div class="cg" id="cg-{g}"><div class="cl">{spans}</div></div>')
     data = [[round(grp[0]["start"], 3), round(grp[-1]["end"], 3), [round(w["start"], 3) for w in grp]]
             for grp in groups]
-    tpl = (KIT / "captions-template.html").read_text()
+    tpl = (KIT / ("captions-game-template.html" if style == "game" else "captions-template.html")).read_text()
     return (tpl.replace("__DURATION__", f"{total:.3f}")
                .replace("__GROUPS_HTML__", "\n".join(rows))
                .replace("__GROUPS_JSON__", json.dumps(data)))
@@ -332,7 +332,7 @@ def main():
                                                 "scenes": scenes}, indent=1))
 
     # captions
-    cap = captions_html(caption_groups(all_words), total)
+    cap = captions_html(caption_groups(all_words, *((3, 18) if cfg.get("captions") == "game" else ())), total, cfg.get("captions"))
     if cfg.get("world"):
         # 3D episodes: captions lower (close-ups put the ball and feet around y 1200), still above TikTok's bottom UI (~1600)
         cap = cap.replace("top: 1196px", f"top: {cfg.get('caption_top', 1460)}px")
