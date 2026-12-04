@@ -1,0 +1,1205 @@
+{
+ "duration": 72.078,
+ "voice": "prerecorded:elevenlabs:Ed - Sarcastic Comedy Narrator (3IwIPyXc0WRkgKBE8KXP)",
+ "scenes": [
+  {
+   "id": "s1-hook",
+   "start": 0.0,
+   "duration": 5.755,
+   "voice": "assets/voice/s1-hook.wav",
+   "voiceStart": 0.02,
+   "speech": 5.335,
+   "cues": {
+    "q": 0.02,
+    "fin": 2.633,
+    "sack": 3.78,
+    "did": 4.538
+   },
+   "words": [
+    {
+     "text": "How",
+     "start": 0.02,
+     "end": 0.211
+    },
+    {
+     "text": "many",
+     "start": 0.211,
+     "end": 0.466
+    },
+    {
+     "text": "new",
+     "start": 0.466,
+     "end": 0.657
+    },
+    {
+     "text": "coaches",
+     "start": 0.657,
+     "end": 1.103
+    },
+    {
+     "text": "does",
+     "start": 1.103,
+     "end": 1.358
+    },
+    {
+     "text": "Manchester",
+     "start": 1.358,
+     "end": 1.996
+    },
+    {
+     "text": "United",
+     "start": 1.996,
+     "end": 2.378
+    },
+    {
+     "text": "need",
+     "start": 2.378,
+     "end": 2.633
+    },
+    {
+     "text": "to",
+     "start": 2.633,
+     "end": 2.76
+    },
+    {
+     "text": "finally",
+     "start": 2.76,
+     "end": 3.206
+    },
+    {
+     "text": "win",
+     "start": 3.206,
+     "end": 3.398
+    },
+    {
+     "text": "a",
+     "start": 3.398,
+     "end": 3.461
+    },
+    {
+     "text": "game?",
+     "start": 3.461,
+     "end": 3.78
+    },
+    {
+     "text": "We",
+     "start": 3.78,
+     "end": 3.906
+    },
+    {
+     "text": "sacked",
+     "start": 3.906,
+     "end": 4.286
+    },
+    {
+     "text": "them",
+     "start": 4.286,
+     "end": 4.538
+    },
+    {
+     "text": "until",
+     "start": 4.538,
+     "end": 4.854
+    },
+    {
+     "text": "they",
+     "start": 4.854,
+     "end": 5.107
+    },
+    {
+     "text": "did.",
+     "start": 5.107,
+     "end": 5.36
+    }
+   ],
+   "sfx": [
+    {
+     "name": "stomp",
+     "at": 0.35,
+     "volume": 0.3
+    },
+    {
+     "name": "stomp",
+     "cue": "sack",
+     "offset": 0.3,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s2-real",
+   "start": 5.755,
+   "duration": 10.559,
+   "voice": "assets/voice/s2-real.wav",
+   "voiceStart": 0.15,
+   "speech": 10.009,
+   "cues": {
+    "real": 0.15,
+    "poch": 1.464,
+    "three": 2.497,
+    "one": 4.75,
+    "ten": 6.094,
+    "dof": 7.15,
+    "dsk": 9.512
+   },
+   "words": [
+    {
+     "text": "Real",
+     "start": 0.15,
+     "end": 0.526
+    },
+    {
+     "text": "life",
+     "start": 0.526,
+     "end": 0.901
+    },
+    {
+     "text": "first.",
+     "start": 0.901,
+     "end": 1.464
+    },
+    {
+     "text": "Pochettino:",
+     "start": 1.464,
+     "end": 2.497
+    },
+    {
+     "text": "three",
+     "start": 2.497,
+     "end": 2.966
+    },
+    {
+     "text": "games,",
+     "start": 2.966,
+     "end": 3.53
+    },
+    {
+     "text": "three",
+     "start": 3.53,
+     "end": 3.999
+    },
+    {
+     "text": "defeats.",
+     "start": 3.999,
+     "end": 4.75
+    },
+    {
+     "text": "One",
+     "start": 4.75,
+     "end": 5.038
+    },
+    {
+     "text": "goal",
+     "start": 5.038,
+     "end": 5.422
+    },
+    {
+     "text": "scored,",
+     "start": 5.422,
+     "end": 6.094
+    },
+    {
+     "text": "ten",
+     "start": 6.094,
+     "end": 6.286
+    },
+    {
+     "text": "conceded.",
+     "start": 6.286,
+     "end": 7.15
+    },
+    {
+     "text": "And",
+     "start": 7.15,
+     "end": 7.341
+    },
+    {
+     "text": "this",
+     "start": 7.341,
+     "end": 7.597
+    },
+    {
+     "text": "week,",
+     "start": 7.597,
+     "end": 7.916
+    },
+    {
+     "text": "even",
+     "start": 7.916,
+     "end": 8.171
+    },
+    {
+     "text": "the",
+     "start": 8.171,
+     "end": 8.363
+    },
+    {
+     "text": "director",
+     "start": 8.363,
+     "end": 8.873
+    },
+    {
+     "text": "of",
+     "start": 8.873,
+     "end": 9.001
+    },
+    {
+     "text": "football",
+     "start": 9.001,
+     "end": 9.512
+    },
+    {
+     "text": "got",
+     "start": 9.512,
+     "end": 9.703
+    },
+    {
+     "text": "sacked.",
+     "start": 9.703,
+     "end": 10.15
+    }
+   ],
+   "sfx": [
+    {
+     "name": "stomp",
+     "cue": "dsk",
+     "offset": 0.35,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s3-data",
+   "start": 16.314,
+   "duration": 8.729,
+   "voice": "assets/voice/s3-data.wav",
+   "voiceStart": 0.15,
+   "speech": 8.179,
+   "cues": {
+    "c13": 0.15,
+    "xg": 2.91,
+    "act": 5.41,
+    "sk": 7.181
+   },
+   "words": [
+    {
+     "text": "Coach",
+     "start": 0.15,
+     "end": 0.75
+    },
+    {
+     "text": "thirteen:",
+     "start": 0.75,
+     "end": 1.11
+    },
+    {
+     "text": "a",
+     "start": 1.11,
+     "end": 1.23
+    },
+    {
+     "text": "data",
+     "start": 1.23,
+     "end": 1.71
+    },
+    {
+     "text": "scientist.",
+     "start": 1.71,
+     "end": 2.91
+    },
+    {
+     "text": "Zirkzee's",
+     "start": 2.91,
+     "end": 3.535
+    },
+    {
+     "text": "expected",
+     "start": 3.535,
+     "end": 4.368
+    },
+    {
+     "text": "goals:",
+     "start": 4.368,
+     "end": 4.993
+    },
+    {
+     "text": "four",
+     "start": 4.993,
+     "end": 5.112
+    },
+    {
+     "text": "point",
+     "start": 5.112,
+     "end": 5.251
+    },
+    {
+     "text": "seven.",
+     "start": 5.251,
+     "end": 5.41
+    },
+    {
+     "text": "Actual",
+     "start": 5.41,
+     "end": 6.035
+    },
+    {
+     "text": "goals:",
+     "start": 6.035,
+     "end": 6.66
+    },
+    {
+     "text": "zero.",
+     "start": 6.66,
+     "end": 7.181
+    },
+    {
+     "text": "Sacked.",
+     "start": 7.181,
+     "end": 7.91
+    }
+   ],
+   "sfx": [
+    {
+     "name": "kick",
+     "cue": "xg",
+     "offset": 0.3,
+     "volume": 0.22
+    },
+    {
+     "name": "swoosh",
+     "cue": "xg",
+     "offset": 0.55,
+     "volume": 0.18
+    },
+    {
+     "name": "stomp",
+     "cue": "sk",
+     "offset": 0.1,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s4-motiv",
+   "start": 25.043,
+   "duration": 7.734,
+   "voice": "assets/voice/s4-motiv.wav",
+   "voiceStart": 0.15,
+   "speech": 7.184,
+   "cues": {
+    "c14": 0.15,
+    "bel": 2.75,
+    "shoot": 3.95,
+    "fan": 5.59,
+    "sk": 6.79
+   },
+   "words": [
+    {
+     "text": "Coach",
+     "start": 0.15,
+     "end": 0.598
+    },
+    {
+     "text": "fourteen:",
+     "start": 0.598,
+     "end": 0.867
+    },
+    {
+     "text": "a",
+     "start": 0.867,
+     "end": 0.957
+    },
+    {
+     "text": "motivational",
+     "start": 0.957,
+     "end": 2.033
+    },
+    {
+     "text": "speaker.",
+     "start": 2.033,
+     "end": 2.75
+    },
+    {
+     "text": "Bruno",
+     "start": 2.75,
+     "end": 3.179
+    },
+    {
+     "text": "believes.",
+     "start": 3.179,
+     "end": 3.95
+    },
+    {
+     "text": "Bruno",
+     "start": 3.95,
+     "end": 4.307
+    },
+    {
+     "text": "shoots",
+     "start": 4.307,
+     "end": 4.734
+    },
+    {
+     "text": "from",
+     "start": 4.734,
+     "end": 5.02
+    },
+    {
+     "text": "halfway.",
+     "start": 5.02,
+     "end": 5.59
+    },
+    {
+     "text": "Bruno",
+     "start": 5.59,
+     "end": 6.019
+    },
+    {
+     "text": "hits",
+     "start": 6.019,
+     "end": 6.361
+    },
+    {
+     "text": "a",
+     "start": 6.361,
+     "end": 6.447
+    },
+    {
+     "text": "fan.",
+     "start": 6.447,
+     "end": 6.79
+    },
+    {
+     "text": "Sacked.",
+     "start": 6.79,
+     "end": 7.63
+    }
+   ],
+   "sfx": [
+    {
+     "name": "kick",
+     "cue": "shoot",
+     "offset": 0.3,
+     "volume": 0.22
+    },
+    {
+     "name": "boing",
+     "cue": "fan",
+     "offset": 0.15,
+     "volume": 0.25
+    },
+    {
+     "name": "stomp",
+     "cue": "sk",
+     "offset": 0.1,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s5-drill",
+   "start": 32.777,
+   "duration": 7.111,
+   "voice": "assets/voice/s5-drill.wav",
+   "voiceStart": 0.15,
+   "speech": 6.561,
+   "cues": {
+    "c15": 0.15,
+    "push": 2.768,
+    "og": 3.89,
+    "dur": 5.767
+   },
+   "words": [
+    {
+     "text": "Coach",
+     "start": 0.15,
+     "end": 0.618
+    },
+    {
+     "text": "fifteen:",
+     "start": 0.618,
+     "end": 0.898
+    },
+    {
+     "text": "an",
+     "start": 0.898,
+     "end": 1.085
+    },
+    {
+     "text": "army",
+     "start": 1.085,
+     "end": 1.459
+    },
+    {
+     "text": "drill",
+     "start": 1.459,
+     "end": 1.927
+    },
+    {
+     "text": "sergeant.",
+     "start": 1.927,
+     "end": 2.768
+    },
+    {
+     "text": "Two",
+     "start": 2.768,
+     "end": 2.868
+    },
+    {
+     "text": "hundred",
+     "start": 2.868,
+     "end": 3.049
+    },
+    {
+     "text": "push-ups.",
+     "start": 3.049,
+     "end": 3.89
+    },
+    {
+     "text": "De",
+     "start": 3.89,
+     "end": 4.063
+    },
+    {
+     "text": "Ligt",
+     "start": 4.063,
+     "end": 4.323
+    },
+    {
+     "text": "still",
+     "start": 4.323,
+     "end": 4.684
+    },
+    {
+     "text": "scores",
+     "start": 4.684,
+     "end": 5.117
+    },
+    {
+     "text": "an",
+     "start": 5.117,
+     "end": 5.262
+    },
+    {
+     "text": "own",
+     "start": 5.262,
+     "end": 5.478
+    },
+    {
+     "text": "goal.",
+     "start": 5.478,
+     "end": 5.767
+    },
+    {
+     "text": "During",
+     "start": 5.767,
+     "end": 6.2
+    },
+    {
+     "text": "a",
+     "start": 6.2,
+     "end": 6.272
+    },
+    {
+     "text": "push-up.",
+     "start": 6.272,
+     "end": 6.85
+    }
+   ],
+   "sfx": [
+    {
+     "name": "net",
+     "cue": "og",
+     "offset": 0.75,
+     "volume": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s6-follow",
+   "start": 39.888,
+   "duration": 2.64,
+   "voice": "assets/voice/s6-follow.wav",
+   "voiceStart": 0.15,
+   "speech": 2.09,
+   "cues": {
+    "follow": 0.15,
+    "out": 0.531
+   },
+   "words": [
+    {
+     "text": "Follow.",
+     "start": 0.15,
+     "end": 0.531
+    },
+    {
+     "text": "Before",
+     "start": 0.531,
+     "end": 0.912
+    },
+    {
+     "text": "United",
+     "start": 0.912,
+     "end": 1.294
+    },
+    {
+     "text": "run",
+     "start": 1.294,
+     "end": 1.484
+    },
+    {
+     "text": "out",
+     "start": 1.484,
+     "end": 1.675
+    },
+    {
+     "text": "of",
+     "start": 1.675,
+     "end": 1.802
+    },
+    {
+     "text": "coaches.",
+     "start": 1.802,
+     "end": 2.31
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "s7-montage",
+   "start": 42.528,
+   "duration": 8.152,
+   "voice": "assets/voice/s7-montage.wav",
+   "voiceStart": 0.15,
+   "speech": 7.602,
+   "cues": {
+    "range": 0.15,
+    "kit": 1.461,
+    "goat": 2.397,
+    "card": 2.959,
+    "mow": 4.55,
+    "zero": 6.958
+   },
+   "words": [
+    {
+     "text": "Coaches",
+     "start": 0.15,
+     "end": 0.805
+    },
+    {
+     "text": "sixteen",
+     "start": 0.805,
+     "end": 0.993
+    },
+    {
+     "text": "to",
+     "start": 0.993,
+     "end": 1.18
+    },
+    {
+     "text": "forty:",
+     "start": 1.18,
+     "end": 1.461
+    },
+    {
+     "text": "the",
+     "start": 1.461,
+     "end": 1.741
+    },
+    {
+     "text": "kit",
+     "start": 1.741,
+     "end": 2.022
+    },
+    {
+     "text": "man.",
+     "start": 2.022,
+     "end": 2.397
+    },
+    {
+     "text": "A",
+     "start": 2.397,
+     "end": 2.49
+    },
+    {
+     "text": "goat.",
+     "start": 2.49,
+     "end": 2.959
+    },
+    {
+     "text": "A",
+     "start": 2.959,
+     "end": 3.052
+    },
+    {
+     "text": "cardboard",
+     "start": 3.052,
+     "end": 3.895
+    },
+    {
+     "text": "cutout.",
+     "start": 3.895,
+     "end": 4.55
+    },
+    {
+     "text": "The",
+     "start": 4.55,
+     "end": 4.894
+    },
+    {
+     "text": "guy",
+     "start": 4.894,
+     "end": 5.238
+    },
+    {
+     "text": "who",
+     "start": 5.238,
+     "end": 5.582
+    },
+    {
+     "text": "mows",
+     "start": 5.582,
+     "end": 6.041
+    },
+    {
+     "text": "the",
+     "start": 6.041,
+     "end": 6.385
+    },
+    {
+     "text": "pitch.",
+     "start": 6.385,
+     "end": 6.958
+    },
+    {
+     "text": "Wins:",
+     "start": 6.958,
+     "end": 7.417
+    },
+    {
+     "text": "zero.",
+     "start": 7.417,
+     "end": 7.99
+    }
+   ],
+   "sfx": [
+    {
+     "name": "stomp",
+     "cue": "kit",
+     "offset": 0.5,
+     "volume": 0.22
+    },
+    {
+     "name": "stomp",
+     "cue": "goat",
+     "offset": 0.45,
+     "volume": 0.22
+    },
+    {
+     "name": "stomp",
+     "cue": "card",
+     "offset": 0.9,
+     "volume": 0.22
+    },
+    {
+     "name": "stomp",
+     "cue": "mow",
+     "offset": 1.2,
+     "volume": 0.22
+    }
+   ]
+  },
+  {
+   "id": "s8-dave",
+   "start": 50.68,
+   "duration": 6.841,
+   "voice": "assets/voice/s8-dave.wav",
+   "voiceStart": 0.15,
+   "speech": 6.291,
+   "cues": {
+    "c41": 0.15,
+    "sun": 1.45,
+    "lion": 2.75,
+    "tac": 3.85,
+    "just": 4.691
+   },
+   "words": [
+    {
+     "text": "Coach",
+     "start": 0.15,
+     "end": 0.65
+    },
+    {
+     "text": "forty-one:",
+     "start": 0.65,
+     "end": 0.95
+    },
+    {
+     "text": "Dave.",
+     "start": 0.95,
+     "end": 1.45
+    },
+    {
+     "text": "Sunday",
+     "start": 1.45,
+     "end": 2.05
+    },
+    {
+     "text": "League.",
+     "start": 2.05,
+     "end": 2.75
+    },
+    {
+     "text": "The",
+     "start": 2.75,
+     "end": 3.05
+    },
+    {
+     "text": "Red",
+     "start": 3.05,
+     "end": 3.35
+    },
+    {
+     "text": "Lion.",
+     "start": 3.35,
+     "end": 3.85
+    },
+    {
+     "text": "His",
+     "start": 3.85,
+     "end": 4.079
+    },
+    {
+     "text": "tactics:",
+     "start": 4.079,
+     "end": 4.691
+    },
+    {
+     "text": "just",
+     "start": 4.691,
+     "end": 4.997
+    },
+    {
+     "text": "kick",
+     "start": 4.997,
+     "end": 5.303
+    },
+    {
+     "text": "it",
+     "start": 5.303,
+     "end": 5.456
+    },
+    {
+     "text": "forward,",
+     "start": 5.456,
+     "end": 6.068
+    },
+    {
+     "text": "lads.",
+     "start": 6.068,
+     "end": 6.45
+    }
+   ],
+   "sfx": [
+    {
+     "name": "gulp",
+     "cue": "lion",
+     "offset": 0.3,
+     "volume": 0.22
+    }
+   ]
+  },
+  {
+   "id": "s9-win",
+   "start": 57.521,
+   "duration": 8.415,
+   "voice": "assets/voice/s9-win.wav",
+   "voiceStart": 0.15,
+   "speech": 7.865,
+   "cues": {
+    "long": 0.15,
+    "miss": 0.908,
+    "bounce": 2.003,
+    "other": 3.518,
+    "win": 4.95,
+    "first": 5.682
+   },
+   "words": [
+    {
+     "text": "Long",
+     "start": 0.15,
+     "end": 0.487
+    },
+    {
+     "text": "ball.",
+     "start": 0.487,
+     "end": 0.908
+    },
+    {
+     "text": "Zirkzee",
+     "start": 0.908,
+     "end": 1.413
+    },
+    {
+     "text": "misses.",
+     "start": 1.413,
+     "end": 2.003
+    },
+    {
+     "text": "It",
+     "start": 2.003,
+     "end": 2.171
+    },
+    {
+     "text": "bounces",
+     "start": 2.171,
+     "end": 2.761
+    },
+    {
+     "text": "off",
+     "start": 2.761,
+     "end": 3.013
+    },
+    {
+     "text": "De",
+     "start": 3.013,
+     "end": 3.168
+    },
+    {
+     "text": "Ligt...",
+     "start": 3.168,
+     "end": 3.518
+    },
+    {
+     "text": "into",
+     "start": 3.518,
+     "end": 3.855
+    },
+    {
+     "text": "the",
+     "start": 3.855,
+     "end": 4.108
+    },
+    {
+     "text": "other",
+     "start": 4.108,
+     "end": 4.529
+    },
+    {
+     "text": "goal.",
+     "start": 4.529,
+     "end": 4.95
+    },
+    {
+     "text": "United",
+     "start": 4.95,
+     "end": 5.389
+    },
+    {
+     "text": "win!",
+     "start": 5.389,
+     "end": 5.682
+    },
+    {
+     "text": "De",
+     "start": 5.682,
+     "end": 5.877
+    },
+    {
+     "text": "Ligt's",
+     "start": 5.877,
+     "end": 6.267
+    },
+    {
+     "text": "first",
+     "start": 6.267,
+     "end": 6.633
+    },
+    {
+     "text": "goal",
+     "start": 6.633,
+     "end": 6.926
+    },
+    {
+     "text": "in",
+     "start": 6.926,
+     "end": 7.072
+    },
+    {
+     "text": "the",
+     "start": 7.072,
+     "end": 7.291
+    },
+    {
+     "text": "right",
+     "start": 7.291,
+     "end": 7.657
+    },
+    {
+     "text": "net.",
+     "start": 7.657,
+     "end": 7.95
+    }
+   ],
+   "sfx": [
+    {
+     "name": "kick",
+     "cue": "long",
+     "offset": 0.1,
+     "volume": 0.22
+    },
+    {
+     "name": "clang",
+     "cue": "bounce",
+     "offset": 0.6,
+     "volume": 0.15
+    },
+    {
+     "name": "net",
+     "cue": "other",
+     "offset": 0.4,
+     "volume": 0.28
+    },
+    {
+     "name": "fanfare",
+     "cue": "win",
+     "offset": 0.0,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s10-end",
+   "start": 65.936,
+   "duration": 6.142,
+   "voice": "assets/voice/s10-end.wav",
+   "voiceStart": 0.15,
+   "speech": 5.692,
+   "cues": {
+    "board": 0.15,
+    "pint": 1.77,
+    "cm": 3.41
+   },
+   "words": [
+    {
+     "text": "The",
+     "start": 0.15,
+     "end": 0.344
+    },
+    {
+     "text": "board",
+     "start": 0.344,
+     "end": 0.668
+    },
+    {
+     "text": "sacked",
+     "start": 0.668,
+     "end": 1.057
+    },
+    {
+     "text": "Dave",
+     "start": 1.057,
+     "end": 1.316
+    },
+    {
+     "text": "anyway.",
+     "start": 1.316,
+     "end": 1.77
+    },
+    {
+     "text": "He",
+     "start": 1.77,
+     "end": 1.907
+    },
+    {
+     "text": "wanted",
+     "start": 1.907,
+     "end": 2.317
+    },
+    {
+     "text": "a",
+     "start": 2.317,
+     "end": 2.385
+    },
+    {
+     "text": "pint",
+     "start": 2.385,
+     "end": 2.658
+    },
+    {
+     "text": "at",
+     "start": 2.658,
+     "end": 2.795
+    },
+    {
+     "text": "half",
+     "start": 2.795,
+     "end": 3.079
+    },
+    {
+     "text": "time.",
+     "start": 3.079,
+     "end": 3.41
+    },
+    {
+     "text": "How",
+     "start": 3.41,
+     "end": 3.563
+    },
+    {
+     "text": "many",
+     "start": 3.563,
+     "end": 3.767
+    },
+    {
+     "text": "coaches",
+     "start": 3.767,
+     "end": 4.124
+    },
+    {
+     "text": "would",
+     "start": 4.124,
+     "end": 4.378
+    },
+    {
+     "text": "you",
+     "start": 4.378,
+     "end": 4.531
+    },
+    {
+     "text": "give",
+     "start": 4.531,
+     "end": 4.735
+    },
+    {
+     "text": "them?",
+     "start": 4.735,
+     "end": 4.99
+    },
+    {
+     "text": "Comment",
+     "start": 4.99,
+     "end": 5.382
+    },
+    {
+     "text": "a",
+     "start": 5.382,
+     "end": 5.438
+    },
+    {
+     "text": "number.",
+     "start": 5.438,
+     "end": 5.83
+    }
+   ],
+   "sfx": [
+    {
+     "name": "stomp",
+     "cue": "board",
+     "offset": 0.75,
+     "volume": 0.3
+    }
+   ]
+  }
+ ]
+}

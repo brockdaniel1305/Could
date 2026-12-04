@@ -1,0 +1,917 @@
+{
+ "s1-hook.part0.wav": {
+  "key": "21c706499ca1193a4bfe5ba234491b5bd8905ea6",
+  "words": [
+   {
+    "text": "How",
+    "start": 0,
+    "end": 0.191
+   },
+   {
+    "text": "many",
+    "start": 0.191,
+    "end": 0.446
+   },
+   {
+    "text": "new",
+    "start": 0.446,
+    "end": 0.637
+   },
+   {
+    "text": "coaches",
+    "start": 0.637,
+    "end": 1.083
+   },
+   {
+    "text": "does",
+    "start": 1.083,
+    "end": 1.338
+   },
+   {
+    "text": "Manchester",
+    "start": 1.338,
+    "end": 1.976
+   },
+   {
+    "text": "United",
+    "start": 1.976,
+    "end": 2.358
+   },
+   {
+    "text": "need",
+    "start": 2.358,
+    "end": 2.613
+   },
+   {
+    "text": "to",
+    "start": 2.613,
+    "end": 2.74
+   },
+   {
+    "text": "finally",
+    "start": 2.74,
+    "end": 3.186
+   },
+   {
+    "text": "win",
+    "start": 3.186,
+    "end": 3.378
+   },
+   {
+    "text": "a",
+    "start": 3.378,
+    "end": 3.441
+   },
+   {
+    "text": "game?",
+    "start": 3.441,
+    "end": 3.76
+   },
+   {
+    "text": "We",
+    "start": 3.76,
+    "end": 3.886
+   },
+   {
+    "text": "sacked",
+    "start": 3.886,
+    "end": 4.266
+   },
+   {
+    "text": "them",
+    "start": 4.266,
+    "end": 4.518
+   },
+   {
+    "text": "until",
+    "start": 4.518,
+    "end": 4.834
+   },
+   {
+    "text": "they",
+    "start": 4.834,
+    "end": 5.087
+   },
+   {
+    "text": "did.",
+    "start": 5.087,
+    "end": 5.34
+   }
+  ]
+ },
+ "s2-real.part0.wav": {
+  "key": "2cc77c3f0b7d0d9b57dd50b9bb2203628b88bc53",
+  "words": [
+   {
+    "text": "real",
+    "start": 0,
+    "end": 0.376
+   },
+   {
+    "text": "life",
+    "start": 0.376,
+    "end": 0.751
+   },
+   {
+    "text": "first,",
+    "start": 0.751,
+    "end": 1.314
+   },
+   {
+    "text": "Pochettino,",
+    "start": 1.314,
+    "end": 2.347
+   },
+   {
+    "text": "three",
+    "start": 2.347,
+    "end": 2.816
+   },
+   {
+    "text": "games,",
+    "start": 2.816,
+    "end": 3.38
+   },
+   {
+    "text": "three",
+    "start": 3.38,
+    "end": 3.849
+   },
+   {
+    "text": "defeats.",
+    "start": 3.849,
+    "end": 4.6
+   },
+   {
+    "text": "One",
+    "start": 4.6,
+    "end": 4.888
+   },
+   {
+    "text": "goal",
+    "start": 4.888,
+    "end": 5.272
+   },
+   {
+    "text": "scored,",
+    "start": 5.272,
+    "end": 5.944
+   },
+   {
+    "text": "10",
+    "start": 5.944,
+    "end": 6.136
+   },
+   {
+    "text": "conceded.",
+    "start": 6.136,
+    "end": 7
+   },
+   {
+    "text": "And",
+    "start": 7,
+    "end": 7.191
+   },
+   {
+    "text": "this",
+    "start": 7.191,
+    "end": 7.447
+   },
+   {
+    "text": "week,",
+    "start": 7.447,
+    "end": 7.766
+   },
+   {
+    "text": "even",
+    "start": 7.766,
+    "end": 8.021
+   },
+   {
+    "text": "the",
+    "start": 8.021,
+    "end": 8.213
+   },
+   {
+    "text": "director",
+    "start": 8.213,
+    "end": 8.723
+   },
+   {
+    "text": "of",
+    "start": 8.723,
+    "end": 8.851
+   },
+   {
+    "text": "football",
+    "start": 8.851,
+    "end": 9.362
+   },
+   {
+    "text": "got",
+    "start": 9.362,
+    "end": 9.553
+   },
+   {
+    "text": "sacked.",
+    "start": 9.553,
+    "end": 10
+   }
+  ]
+ },
+ "s3-data.part0.wav": {
+  "key": "74d05e5844969b8fb0170310b1a435a240afcad2",
+  "words": [
+   {
+    "text": "Coach",
+    "start": 0,
+    "end": 0.6
+   },
+   {
+    "text": "13,",
+    "start": 0.6,
+    "end": 0.96
+   },
+   {
+    "text": "a",
+    "start": 0.96,
+    "end": 1.08
+   },
+   {
+    "text": "data",
+    "start": 1.08,
+    "end": 1.56
+   },
+   {
+    "text": "scientist.",
+    "start": 1.56,
+    "end": 2.76
+   },
+   {
+    "text": "Xerxes",
+    "start": 2.76,
+    "end": 3.385
+   },
+   {
+    "text": "expected",
+    "start": 3.385,
+    "end": 4.218
+   },
+   {
+    "text": "goals,",
+    "start": 4.218,
+    "end": 4.843
+   },
+   {
+    "text": "4.7,",
+    "start": 4.843,
+    "end": 5.26
+   },
+   {
+    "text": "actual",
+    "start": 5.26,
+    "end": 5.885
+   },
+   {
+    "text": "goals,",
+    "start": 5.885,
+    "end": 6.51
+   },
+   {
+    "text": "zero,",
+    "start": 6.51,
+    "end": 7.031
+   },
+   {
+    "text": "sacked.",
+    "start": 7.031,
+    "end": 7.76
+   }
+  ]
+ },
+ "s4-motiv.part0.wav": {
+  "key": "1fc8d6a1455191c7159c731454888d4735604eaa",
+  "words": [
+   {
+    "text": "Coach",
+    "start": 0,
+    "end": 0.448
+   },
+   {
+    "text": "14,",
+    "start": 0.448,
+    "end": 0.717
+   },
+   {
+    "text": "a",
+    "start": 0.717,
+    "end": 0.807
+   },
+   {
+    "text": "motivational",
+    "start": 0.807,
+    "end": 1.883
+   },
+   {
+    "text": "speaker.",
+    "start": 1.883,
+    "end": 2.6
+   },
+   {
+    "text": "Bruno",
+    "start": 2.6,
+    "end": 3.029
+   },
+   {
+    "text": "believes.",
+    "start": 3.029,
+    "end": 3.8
+   },
+   {
+    "text": "Bruno",
+    "start": 3.8,
+    "end": 4.157
+   },
+   {
+    "text": "shoots",
+    "start": 4.157,
+    "end": 4.584
+   },
+   {
+    "text": "from",
+    "start": 4.584,
+    "end": 4.87
+   },
+   {
+    "text": "halfway.",
+    "start": 4.87,
+    "end": 5.44
+   },
+   {
+    "text": "Bruno",
+    "start": 5.44,
+    "end": 5.869
+   },
+   {
+    "text": "hits",
+    "start": 5.869,
+    "end": 6.211
+   },
+   {
+    "text": "a",
+    "start": 6.211,
+    "end": 6.297
+   },
+   {
+    "text": "fan.",
+    "start": 6.297,
+    "end": 6.64
+   },
+   {
+    "text": "Sacked.",
+    "start": 6.64,
+    "end": 7.48
+   }
+  ]
+ },
+ "s5-drill.part0.wav": {
+  "key": "5b50b9e2a21721d8d2e18ee0334792dc8035fed0",
+  "words": [
+   {
+    "text": "Coach",
+    "start": 0,
+    "end": 0.468
+   },
+   {
+    "text": "15,",
+    "start": 0.468,
+    "end": 0.748
+   },
+   {
+    "text": "an",
+    "start": 0.748,
+    "end": 0.935
+   },
+   {
+    "text": "Army",
+    "start": 0.935,
+    "end": 1.309
+   },
+   {
+    "text": "drill",
+    "start": 1.309,
+    "end": 1.777
+   },
+   {
+    "text": "sergeant,",
+    "start": 1.777,
+    "end": 2.618
+   },
+   {
+    "text": "200",
+    "start": 2.618,
+    "end": 2.899
+   },
+   {
+    "text": "push-ups.",
+    "start": 2.899,
+    "end": 3.74
+   },
+   {
+    "text": "Delict",
+    "start": 3.74,
+    "end": 4.173
+   },
+   {
+    "text": "still",
+    "start": 4.173,
+    "end": 4.534
+   },
+   {
+    "text": "scores",
+    "start": 4.534,
+    "end": 4.967
+   },
+   {
+    "text": "an",
+    "start": 4.967,
+    "end": 5.112
+   },
+   {
+    "text": "own",
+    "start": 5.112,
+    "end": 5.328
+   },
+   {
+    "text": "goal",
+    "start": 5.328,
+    "end": 5.617
+   },
+   {
+    "text": "during",
+    "start": 5.617,
+    "end": 6.05
+   },
+   {
+    "text": "a",
+    "start": 6.05,
+    "end": 6.122
+   },
+   {
+    "text": "push-up.",
+    "start": 6.122,
+    "end": 6.7
+   }
+  ]
+ },
+ "s6-follow.part0.wav": {
+  "key": "bcb429fbdabaf4c5ea3e61ac4b05b3eab69002f1",
+  "words": [
+   {
+    "text": "Follow",
+    "start": 0,
+    "end": 0.381
+   },
+   {
+    "text": "before",
+    "start": 0.381,
+    "end": 0.762
+   },
+   {
+    "text": "United",
+    "start": 0.762,
+    "end": 1.144
+   },
+   {
+    "text": "run",
+    "start": 1.144,
+    "end": 1.334
+   },
+   {
+    "text": "out",
+    "start": 1.334,
+    "end": 1.525
+   },
+   {
+    "text": "of",
+    "start": 1.525,
+    "end": 1.652
+   },
+   {
+    "text": "coaches.",
+    "start": 1.652,
+    "end": 2.16
+   }
+  ]
+ },
+ "s7-montage.part0.wav": {
+  "key": "1ef3d1672967d08d955f0fdddfeef7dcbce4948d",
+  "words": [
+   {
+    "text": "Coaches",
+    "start": 0,
+    "end": 0.655
+   },
+   {
+    "text": "16",
+    "start": 0.655,
+    "end": 0.843
+   },
+   {
+    "text": "to",
+    "start": 0.843,
+    "end": 1.03
+   },
+   {
+    "text": "40,",
+    "start": 1.03,
+    "end": 1.311
+   },
+   {
+    "text": "the",
+    "start": 1.311,
+    "end": 1.591
+   },
+   {
+    "text": "kit",
+    "start": 1.591,
+    "end": 1.872
+   },
+   {
+    "text": "man,",
+    "start": 1.872,
+    "end": 2.247
+   },
+   {
+    "text": "a",
+    "start": 2.247,
+    "end": 2.34
+   },
+   {
+    "text": "goat,",
+    "start": 2.34,
+    "end": 2.809
+   },
+   {
+    "text": "a",
+    "start": 2.809,
+    "end": 2.902
+   },
+   {
+    "text": "cardboard",
+    "start": 2.902,
+    "end": 3.745
+   },
+   {
+    "text": "cut",
+    "start": 3.745,
+    "end": 4.026
+   },
+   {
+    "text": "out,",
+    "start": 4.026,
+    "end": 4.4
+   },
+   {
+    "text": "the",
+    "start": 4.4,
+    "end": 4.744
+   },
+   {
+    "text": "guy",
+    "start": 4.744,
+    "end": 5.088
+   },
+   {
+    "text": "who",
+    "start": 5.088,
+    "end": 5.432
+   },
+   {
+    "text": "mows",
+    "start": 5.432,
+    "end": 5.891
+   },
+   {
+    "text": "the",
+    "start": 5.891,
+    "end": 6.235
+   },
+   {
+    "text": "pitch",
+    "start": 6.235,
+    "end": 6.808
+   },
+   {
+    "text": "wins",
+    "start": 6.808,
+    "end": 7.267
+   },
+   {
+    "text": "zero.",
+    "start": 7.267,
+    "end": 7.84
+   }
+  ]
+ },
+ "s8-dave.part0.wav": {
+  "key": "ebd2e0d27392c4cd074d359587b6a934d579bf40",
+  "words": [
+   {
+    "text": "Coach",
+    "start": 0,
+    "end": 0.5
+   },
+   {
+    "text": "41,",
+    "start": 0.5,
+    "end": 0.8
+   },
+   {
+    "text": "Dave,",
+    "start": 0.8,
+    "end": 1.3
+   },
+   {
+    "text": "Sunday",
+    "start": 1.3,
+    "end": 1.9
+   },
+   {
+    "text": "League,",
+    "start": 1.9,
+    "end": 2.6
+   },
+   {
+    "text": "the",
+    "start": 2.6,
+    "end": 2.9
+   },
+   {
+    "text": "Red",
+    "start": 2.9,
+    "end": 3.2
+   },
+   {
+    "text": "Lion.",
+    "start": 3.2,
+    "end": 3.7
+   },
+   {
+    "text": "His",
+    "start": 3.7,
+    "end": 3.929
+   },
+   {
+    "text": "tactics,",
+    "start": 3.929,
+    "end": 4.541
+   },
+   {
+    "text": "just",
+    "start": 4.541,
+    "end": 4.847
+   },
+   {
+    "text": "kick",
+    "start": 4.847,
+    "end": 5.153
+   },
+   {
+    "text": "it",
+    "start": 5.153,
+    "end": 5.306
+   },
+   {
+    "text": "forward,",
+    "start": 5.306,
+    "end": 5.918
+   },
+   {
+    "text": "lads.",
+    "start": 5.918,
+    "end": 6.3
+   }
+  ]
+ },
+ "s9-win.part0.wav": {
+  "key": "960c9b7dbe26a89267cdc9cf77eba70fd71cf7c3",
+  "words": [
+   {
+    "text": "Long",
+    "start": 0,
+    "end": 0.337
+   },
+   {
+    "text": "ball,",
+    "start": 0.337,
+    "end": 0.758
+   },
+   {
+    "text": "Xerxes",
+    "start": 0.758,
+    "end": 1.263
+   },
+   {
+    "text": "misses,",
+    "start": 1.263,
+    "end": 1.853
+   },
+   {
+    "text": "it",
+    "start": 1.853,
+    "end": 2.021
+   },
+   {
+    "text": "bounces",
+    "start": 2.021,
+    "end": 2.611
+   },
+   {
+    "text": "off",
+    "start": 2.611,
+    "end": 2.863
+   },
+   {
+    "text": "Delict",
+    "start": 2.863,
+    "end": 3.368
+   },
+   {
+    "text": "into",
+    "start": 3.368,
+    "end": 3.705
+   },
+   {
+    "text": "the",
+    "start": 3.705,
+    "end": 3.958
+   },
+   {
+    "text": "other",
+    "start": 3.958,
+    "end": 4.379
+   },
+   {
+    "text": "goal.",
+    "start": 4.379,
+    "end": 4.8
+   },
+   {
+    "text": "United",
+    "start": 4.8,
+    "end": 5.239
+   },
+   {
+    "text": "win,",
+    "start": 5.239,
+    "end": 5.532
+   },
+   {
+    "text": "Delict's",
+    "start": 5.532,
+    "end": 6.117
+   },
+   {
+    "text": "first",
+    "start": 6.117,
+    "end": 6.483
+   },
+   {
+    "text": "goal",
+    "start": 6.483,
+    "end": 6.776
+   },
+   {
+    "text": "in",
+    "start": 6.776,
+    "end": 6.922
+   },
+   {
+    "text": "the",
+    "start": 6.922,
+    "end": 7.141
+   },
+   {
+    "text": "right",
+    "start": 7.141,
+    "end": 7.507
+   },
+   {
+    "text": "net.",
+    "start": 7.507,
+    "end": 7.8
+   }
+  ]
+ },
+ "s10-end.part0.wav": {
+  "key": "d5cec94085dd8d9906ff0408315bfdde946e4ce8",
+  "words": [
+   {
+    "text": "The",
+    "start": 0,
+    "end": 0.194
+   },
+   {
+    "text": "board",
+    "start": 0.194,
+    "end": 0.518
+   },
+   {
+    "text": "sacked",
+    "start": 0.518,
+    "end": 0.907
+   },
+   {
+    "text": "Dave",
+    "start": 0.907,
+    "end": 1.166
+   },
+   {
+    "text": "anyway.",
+    "start": 1.166,
+    "end": 1.62
+   },
+   {
+    "text": "He",
+    "start": 1.62,
+    "end": 1.757
+   },
+   {
+    "text": "wanted",
+    "start": 1.757,
+    "end": 2.167
+   },
+   {
+    "text": "a",
+    "start": 2.167,
+    "end": 2.235
+   },
+   {
+    "text": "pint",
+    "start": 2.235,
+    "end": 2.508
+   },
+   {
+    "text": "at",
+    "start": 2.508,
+    "end": 2.645
+   },
+   {
+    "text": "halftime.",
+    "start": 2.645,
+    "end": 3.26
+   },
+   {
+    "text": "How",
+    "start": 3.26,
+    "end": 3.413
+   },
+   {
+    "text": "many",
+    "start": 3.413,
+    "end": 3.617
+   },
+   {
+    "text": "coaches",
+    "start": 3.617,
+    "end": 3.974
+   },
+   {
+    "text": "would",
+    "start": 3.974,
+    "end": 4.228
+   },
+   {
+    "text": "you",
+    "start": 4.228,
+    "end": 4.381
+   },
+   {
+    "text": "give",
+    "start": 4.381,
+    "end": 4.585
+   },
+   {
+    "text": "them?",
+    "start": 4.585,
+    "end": 4.84
+   },
+   {
+    "text": "Comment",
+    "start": 4.84,
+    "end": 5.232
+   },
+   {
+    "text": "a",
+    "start": 5.232,
+    "end": 5.288
+   },
+   {
+    "text": "number.",
+    "start": 5.288,
+    "end": 5.68
+   }
+  ]
+ }
+}

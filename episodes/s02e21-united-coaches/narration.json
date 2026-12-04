@@ -1,0 +1,202 @@
+{
+ "id": "S2E21",
+ "title": "How many new coaches does Man United need to finally win a game?",
+ "season": 2,
+ "episode": 21,
+ "format": "short",
+ "loop": true,
+ "world": true,
+ "provider": "prerecorded",
+ "captions": "game",
+ "voice": "elevenlabs:Ed - Sarcastic Comedy Narrator (3IwIPyXc0WRkgKBE8KXP)",
+ "preview_voice": "am_adam",
+ "speed": 1.0,
+ "caption": "How many new coaches does Man United need to finally win a game? 🔄⚽ Comment a number 👇 #manutd #manchesterunited #mufc #pochettino #premierleague #football #deligt #brunofernandes #could #shorts | Music: \"Fusion - Dark Epic Trailer\" by E. Erkut (CC BY 3.0)",
+ "music": {
+  "src": "assets/music/fusion.wav",
+  "volume": 0.1,
+  "duck": true,
+  "credit": "Music: \"Fusion - Dark Epic Trailer\" by E. Erkut (CC BY 3.0) jamendo.com/track/1308697"
+ },
+ "scenes": [
+  {
+   "id": "s1-hook",
+   "lead": 0.02,
+   "text": "{{q}}How many new coaches does Manchester United need {{fin}}to finally win a game? {{sack}}We sacked them {{did}}until they did.",
+   "sfx": [
+    {
+     "name": "stomp",
+     "at": 0.35,
+     "volume": 0.3
+    },
+    {
+     "name": "stomp",
+     "cue": "sack",
+     "offset": 0.3,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s2-real",
+   "text": "{{real}}Real life first. {{poch}}Pochettino: {{three}}three games, three defeats. {{one}}One goal scored, {{ten}}ten conceded. {{dof}}And this week, even the director of football {{dsk}}got sacked.",
+   "sfx": [
+    {
+     "name": "stomp",
+     "cue": "dsk",
+     "offset": 0.35,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s3-data",
+   "text": "{{c13}}Coach thirteen: a data scientist. {{xg}}Zirkzee's expected goals: four point seven. {{act}}Actual goals: zero. {{sk}}Sacked.",
+   "sfx": [
+    {
+     "name": "kick",
+     "cue": "xg",
+     "offset": 0.3,
+     "volume": 0.22
+    },
+    {
+     "name": "swoosh",
+     "cue": "xg",
+     "offset": 0.55,
+     "volume": 0.18
+    },
+    {
+     "name": "stomp",
+     "cue": "sk",
+     "offset": 0.1,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s4-motiv",
+   "text": "{{c14}}Coach fourteen: a motivational speaker. {{bel}}Bruno believes. {{shoot}}Bruno shoots from halfway. {{fan}}Bruno hits a fan. {{sk}}Sacked.",
+   "sfx": [
+    {
+     "name": "kick",
+     "cue": "shoot",
+     "offset": 0.3,
+     "volume": 0.22
+    },
+    {
+     "name": "boing",
+     "cue": "fan",
+     "offset": 0.15,
+     "volume": 0.25
+    },
+    {
+     "name": "stomp",
+     "cue": "sk",
+     "offset": 0.1,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s5-drill",
+   "text": "{{c15}}Coach fifteen: an army drill sergeant. {{push}}Two hundred push-ups. {{og}}De Ligt still scores an own goal. {{dur}}During a push-up.",
+   "sfx": [
+    {
+     "name": "net",
+     "cue": "og",
+     "offset": 0.75,
+     "volume": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s6-follow",
+   "text": "{{follow}}Follow. {{out}}Before United run out of coaches.",
+   "sfx": []
+  },
+  {
+   "id": "s7-montage",
+   "text": "{{range}}Coaches sixteen to forty: {{kit}}the kit man. {{goat}}A goat. {{card}}A cardboard cutout. {{mow}}The guy who mows the pitch. {{zero}}Wins: zero.",
+   "sfx": [
+    {
+     "name": "stomp",
+     "cue": "kit",
+     "offset": 0.5,
+     "volume": 0.22
+    },
+    {
+     "name": "stomp",
+     "cue": "goat",
+     "offset": 0.45,
+     "volume": 0.22
+    },
+    {
+     "name": "stomp",
+     "cue": "card",
+     "offset": 0.9,
+     "volume": 0.22
+    },
+    {
+     "name": "stomp",
+     "cue": "mow",
+     "offset": 1.2,
+     "volume": 0.22
+    }
+   ]
+  },
+  {
+   "id": "s8-dave",
+   "text": "{{c41}}Coach forty-one: Dave. {{sun}}Sunday League. {{lion}}The Red Lion. {{tac}}His tactics: {{just}}just kick it forward, lads.",
+   "sfx": [
+    {
+     "name": "gulp",
+     "cue": "lion",
+     "offset": 0.3,
+     "volume": 0.22
+    }
+   ]
+  },
+  {
+   "id": "s9-win",
+   "text": "{{long}}Long ball. {{miss}}Zirkzee misses. {{bounce}}It bounces off De Ligt... {{other}}into the other goal. {{win}}United win! {{first}}De Ligt's first goal in the right net.",
+   "sfx": [
+    {
+     "name": "kick",
+     "cue": "long",
+     "offset": 0.1,
+     "volume": 0.22
+    },
+    {
+     "name": "clang",
+     "cue": "bounce",
+     "offset": 0.6,
+     "volume": 0.15
+    },
+    {
+     "name": "net",
+     "cue": "other",
+     "offset": 0.4,
+     "volume": 0.28
+    },
+    {
+     "name": "fanfare",
+     "cue": "win",
+     "offset": 0.0,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s10-end",
+   "text": "{{board}}The board sacked Dave anyway. {{pint}}He wanted a pint at half time. {{cm}}How many coaches would you give them? Comment a number.",
+   "sfx": [
+    {
+     "name": "stomp",
+     "cue": "board",
+     "offset": 0.75,
+     "volume": 0.3
+    }
+   ]
+  }
+ ]
+}
