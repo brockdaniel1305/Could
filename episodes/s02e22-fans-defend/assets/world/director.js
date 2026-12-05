@@ -6,7 +6,7 @@ import { path, sstep, clamp, lerp } from "./engine.js";
 import { buildStadium } from "./stadium3d.js";
 
 const RX = 600;                 // road / bus scene origin; the fan wall stands at x = RX, the bus comes from -x
-const SCORE = null;             // real full-time score, e.g. "2–0" (filled in after the final whistle)
+const SCORE = "3–1";             // real full-time score, e.g. "2–0" (filled in after the final whistle)
 const PROPS = {};
 function canvasTex(THREE, w, h, draw) {
   const cv = document.createElement("canvas"); cv.width = w; cv.height = h; draw(cv.getContext("2d"), w, h);
@@ -208,7 +208,7 @@ export default function plot(T) {
   cam(PEN + 0.02, [[-35.2, 1.75, 0.8], [-36.0, 1.7, 0.6]], [[-52, 1.2, 0], [-52, 1.2, 0]], [54, 52]);
   cam(REFT, [[-39.0, 1.7, 8.8], [-39.8, 1.6, 7.8]], [[-47.5, 1.3, 1.6], [-48, 1.3, 1.4]], [56, 54], { blend: 0.35 });
   if (HAS6) {
-    cam(s("s6") + 0.02, [[-6, 1.8, 10.5], [-6, 1.7, 9.2]], [[-6, 1.4, 2.2], [-6, 1.4, 2.2]], [54, 52], { whip: true });
+    cam(s("s6") + 0.02, [[-6, 1.9, 12.5], [-6, 1.8, 11.2]], [[-6, 1.4, 2.2], [-6, 1.4, 2.2]], [54, 52], { whip: true });
     cam(c("s6.learn"), [[-29.5, 1.7, 4.0], [-30.3, 1.65, 3.4]], [[-36, 1.3, -0.4], [-36, 1.3, -0.4]], [54, 50]);
   }
   cam(s("s7") + 0.02, [[0, 1.8, 13.5], [0, 1.75, 12.2]], [[0, 1.2, 0], [0, 1.2, 0]], [58, 56], { whip: true });
@@ -236,7 +236,8 @@ export default function plot(T) {
     chip("c-who", c("s7.who"), LOOPJ, "COMMENT 👇", "Who would YOU<br>rather have?", "dark", 60, 560),
     { ...BIG, id: "big-end", t0: END - 0.3, t1: END + 1 },
   ];
-  if (HAS6) overlays.push(chip("c-ft", c("s6.ft") + 0.2, c("s6.learn") - 0.05, "REAL LIFE · FULL TIME", "UNITED " + (SCORE || "?–?") + " COVENTRY", "red"),
+  if (HAS6) overlays.push(chip("c-ft", c("s6.ft") + 0.2, c("s6.first") - 0.05, "REAL LIFE · FULL TIME", "UNITED " + (SCORE || "?–?") + " COVENTRY", "red"),
+    chip("c-first", c("s6.first"), c("s6.learn") - 0.05, "REAL LIFE · PREMIER LEAGUE", "1ST LEAGUE WIN IN 12 ✅", "red"),
     chip("c-learn", c("s6.learn") + 0.2, s7 - 0.05, "UNITED DEFENDERS", "TRAINED BY THE FANS?", "gold"));
   const bubbles = [
     { who: "POC", t0: c("s2.poch") + 0.5, t1: c("s2.no") - 0.05, text: "LADS… PLEASE?", cls: "small" },

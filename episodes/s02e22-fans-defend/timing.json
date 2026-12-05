@@ -1,5 +1,5 @@
 {
- "duration": 36.257,
+ "duration": 45.431,
  "voice": "prerecorded:elevenlabs:Ed - Sarcastic Comedy Narrator (3IwIPyXc0WRkgKBE8KXP)",
  "scenes": [
   {
@@ -521,8 +521,138 @@
    ]
   },
   {
-   "id": "s7-end",
+   "id": "s6-score",
    "start": 31.995,
+   "duration": 9.174,
+   "voice": "assets/voice/s6-score.wav",
+   "voiceStart": 0.15,
+   "speech": 8.624,
+   "cues": {
+    "ft": 0.15,
+    "cov": 2.506,
+    "first": 3.531,
+    "learn": 5.99,
+    "fans": 8.066
+   },
+   "words": [
+    {
+     "text": "Real",
+     "start": 0.15,
+     "end": 0.56
+    },
+    {
+     "text": "final",
+     "start": 0.56,
+     "end": 1.072
+    },
+    {
+     "text": "score:",
+     "start": 1.072,
+     "end": 1.687
+    },
+    {
+     "text": "United",
+     "start": 1.687,
+     "end": 2.302
+    },
+    {
+     "text": "three,",
+     "start": 2.302,
+     "end": 2.506
+    },
+    {
+     "text": "Coventry",
+     "start": 2.506,
+     "end": 3.326
+    },
+    {
+     "text": "one.",
+     "start": 3.326,
+     "end": 3.531
+    },
+    {
+     "text": "First",
+     "start": 3.531,
+     "end": 4.043
+    },
+    {
+     "text": "league",
+     "start": 4.043,
+     "end": 4.658
+    },
+    {
+     "text": "win",
+     "start": 4.658,
+     "end": 4.965
+    },
+    {
+     "text": "in",
+     "start": 4.965,
+     "end": 5.17
+    },
+    {
+     "text": "twelve",
+     "start": 5.17,
+     "end": 5.375
+    },
+    {
+     "text": "games.",
+     "start": 5.375,
+     "end": 5.99
+    },
+    {
+     "text": "Maybe",
+     "start": 5.99,
+     "end": 6.325
+    },
+    {
+     "text": "the",
+     "start": 6.325,
+     "end": 6.526
+    },
+    {
+     "text": "defenders",
+     "start": 6.526,
+     "end": 7.129
+    },
+    {
+     "text": "finally",
+     "start": 7.129,
+     "end": 7.597
+    },
+    {
+     "text": "learned",
+     "start": 7.597,
+     "end": 8.066
+    },
+    {
+     "text": "from",
+     "start": 8.066,
+     "end": 8.334
+    },
+    {
+     "text": "the",
+     "start": 8.334,
+     "end": 8.535
+    },
+    {
+     "text": "fans.",
+     "start": 8.535,
+     "end": 8.87
+    }
+   ],
+   "sfx": [
+    {
+     "name": "fanfare",
+     "cue": "ft",
+     "offset": 0.0,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s7-end",
+   "start": 41.169,
    "duration": 4.262,
    "voice": "assets/voice/s7-end.wav",
    "voiceStart": 0.15,

@@ -438,5 +438,115 @@
     "end": 4
    }
   ]
+ },
+ "s6-score.part0.wav": {
+  "key": "8afc9fdabf4717caefe2598559f6943f6ee0c123",
+  "words": [
+   {
+    "text": "Real",
+    "start": 0,
+    "end": 0.41
+   },
+   {
+    "text": "final",
+    "start": 0.41,
+    "end": 0.922
+   },
+   {
+    "text": "score.",
+    "start": 0.922,
+    "end": 1.537
+   },
+   {
+    "text": "United",
+    "start": 1.537,
+    "end": 2.152
+   },
+   {
+    "text": "3.",
+    "start": 2.152,
+    "end": 2.356
+   },
+   {
+    "text": "Coventry",
+    "start": 2.356,
+    "end": 3.176
+   },
+   {
+    "text": "1.",
+    "start": 3.176,
+    "end": 3.381
+   },
+   {
+    "text": "First",
+    "start": 3.381,
+    "end": 3.893
+   },
+   {
+    "text": "league",
+    "start": 3.893,
+    "end": 4.508
+   },
+   {
+    "text": "win",
+    "start": 4.508,
+    "end": 4.815
+   },
+   {
+    "text": "in",
+    "start": 4.815,
+    "end": 5.02
+   },
+   {
+    "text": "12",
+    "start": 5.02,
+    "end": 5.225
+   },
+   {
+    "text": "games.",
+    "start": 5.225,
+    "end": 5.84
+   },
+   {
+    "text": "Maybe",
+    "start": 5.84,
+    "end": 6.175
+   },
+   {
+    "text": "the",
+    "start": 6.175,
+    "end": 6.376
+   },
+   {
+    "text": "defenders",
+    "start": 6.376,
+    "end": 6.979
+   },
+   {
+    "text": "finally",
+    "start": 6.979,
+    "end": 7.447
+   },
+   {
+    "text": "learned",
+    "start": 7.447,
+    "end": 7.916
+   },
+   {
+    "text": "from",
+    "start": 7.916,
+    "end": 8.184
+   },
+   {
+    "text": "the",
+    "start": 8.184,
+    "end": 8.385
+   },
+   {
+    "text": "fans.",
+    "start": 8.385,
+    "end": 8.72
+   }
+  ]
  }
 }

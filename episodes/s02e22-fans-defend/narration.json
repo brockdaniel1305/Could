@@ -19,24 +19,98 @@
   "credit": "Music: \"Fusion - Dark Epic Trailer\" by E. Erkut (CC BY 3.0) jamendo.com/track/1308697"
  },
  "scenes": [
-  {"id": "s1-hook", "lead": 0.02,
+  {
+   "id": "s1-hook",
+   "lead": 0.02,
    "text": "{{today}}Today, Man United's fans {{stop}}stopped their own team bus. {{so}}So... could they {{rep}}replace the defenders?",
-   "sfx": [{"name": "clang", "at": 0.3, "volume": 0.3}, {"name": "stomp", "at": 0.32, "volume": 0.28}]},
-  {"id": "s2-real",
+   "sfx": [
+    {
+     "name": "clang",
+     "at": 0.3,
+     "volume": 0.3
+    },
+    {
+     "name": "stomp",
+     "at": 0.32,
+     "volume": 0.28
+    }
+   ]
+  },
+  {
+   "id": "s2-real",
    "text": "{{real}}Real life: a hundred fans {{hood}}in black hoods. {{poch}}Pochettino negotiated. {{no}}Nothing. {{ko}}Kick-off: delayed over ninety minutes. {{yoro}}Then Yoro went off injured {{four}}after four.",
-   "sfx": [{"name": "tick", "cue": "ko", "offset": 0.1, "volume": 0.2}]},
-  {"id": "s3-test",
+   "sfx": [
+    {
+     "name": "tick",
+     "cue": "ko",
+     "offset": 0.1,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s3-test",
    "text": "{{def}}So the fans defend. {{bus}}They just stopped a twenty-tonne bus. {{cov}}Coventry's striker {{kg}}weighs seventy-five kilos.",
-   "sfx": [{"name": "boing", "cue": "kg", "offset": 0.55, "volume": 0.28}]},
-  {"id": "s4-follow",
+   "sfx": [
+    {
+     "name": "boing",
+     "cue": "kg",
+     "offset": 0.55,
+     "volume": 0.28
+    }
+   ]
+  },
+  {
+   "id": "s4-follow",
    "text": "{{follow}}Follow. {{blk}}Before they block this video too.",
-   "sfx": []},
-  {"id": "s5-block",
+   "sfx": []
+  },
+  {
+   "id": "s5-block",
    "text": "{{cross}}Cross? {{b1}}Blocked. {{pen}}Penalty? {{goal}}They block the whole goal. {{ref}}The referee counts {{num}}a hundred and ten players.",
-   "sfx": [{"name": "kick", "cue": "cross", "offset": -0.05, "volume": 0.22}, {"name": "boing", "cue": "b1", "offset": 0.25, "volume": 0.25},
-           {"name": "kick", "cue": "goal", "offset": 0.05, "volume": 0.22}, {"name": "boing", "cue": "goal", "offset": 0.45, "volume": 0.25}]},
-  {"id": "s7-end",
+   "sfx": [
+    {
+     "name": "kick",
+     "cue": "cross",
+     "offset": -0.05,
+     "volume": 0.22
+    },
+    {
+     "name": "boing",
+     "cue": "b1",
+     "offset": 0.25,
+     "volume": 0.25
+    },
+    {
+     "name": "kick",
+     "cue": "goal",
+     "offset": 0.05,
+     "volume": 0.22
+    },
+    {
+     "name": "boing",
+     "cue": "goal",
+     "offset": 0.45,
+     "volume": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s6-score",
+   "text": "{{ft}}Real final score: United three, {{cov}}Coventry one. {{first}}First league win in twelve games. {{learn}}Maybe the defenders finally learned {{fans}}from the fans.",
+   "sfx": [
+    {
+     "name": "fanfare",
+     "cue": "ft",
+     "offset": 0.0,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s7-end",
    "text": "{{fans}}Fans or United's defenders: {{who}}who would you rather have? {{cm}}Comment.",
-   "sfx": []}
+   "sfx": []
+  }
  ]
 }
