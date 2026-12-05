@@ -1,0 +1,590 @@
+{
+ "duration": 36.257,
+ "voice": "prerecorded:elevenlabs:Ed - Sarcastic Comedy Narrator (3IwIPyXc0WRkgKBE8KXP)",
+ "scenes": [
+  {
+   "id": "s1-hook",
+   "start": 0.0,
+   "duration": 5.478,
+   "voice": "assets/voice/s1-hook.wav",
+   "voiceStart": 0.02,
+   "speech": 5.058,
+   "cues": {
+    "today": 0.215,
+    "stop": 1.583,
+    "so": 3.081,
+    "rep": 3.797
+   },
+   "words": [
+    {
+     "text": "Today,",
+     "start": 0.215,
+     "end": 0.606
+    },
+    {
+     "text": "Man",
+     "start": 0.606,
+     "end": 0.802
+    },
+    {
+     "text": "United's",
+     "start": 0.802,
+     "end": 1.323
+    },
+    {
+     "text": "fans",
+     "start": 1.323,
+     "end": 1.583
+    },
+    {
+     "text": "stopped",
+     "start": 1.583,
+     "end": 2.039
+    },
+    {
+     "text": "their",
+     "start": 2.039,
+     "end": 2.365
+    },
+    {
+     "text": "own",
+     "start": 2.365,
+     "end": 2.56
+    },
+    {
+     "text": "team",
+     "start": 2.56,
+     "end": 2.821
+    },
+    {
+     "text": "bus.",
+     "start": 2.821,
+     "end": 3.081
+    },
+    {
+     "text": "So...",
+     "start": 3.081,
+     "end": 3.211
+    },
+    {
+     "text": "could",
+     "start": 3.211,
+     "end": 3.537
+    },
+    {
+     "text": "they",
+     "start": 3.537,
+     "end": 3.797
+    },
+    {
+     "text": "replace",
+     "start": 3.797,
+     "end": 4.253
+    },
+    {
+     "text": "the",
+     "start": 4.253,
+     "end": 4.449
+    },
+    {
+     "text": "defenders?",
+     "start": 4.449,
+     "end": 5.1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "clang",
+     "at": 0.3,
+     "volume": 0.3
+    },
+    {
+     "name": "stomp",
+     "at": 0.32,
+     "volume": 0.28
+    }
+   ]
+  },
+  {
+   "id": "s2-real",
+   "start": 5.478,
+   "duration": 10.24,
+   "voice": "assets/voice/s2-real.wav",
+   "voiceStart": 0.15,
+   "speech": 9.69,
+   "cues": {
+    "real": 0.15,
+    "hood": 1.508,
+    "poch": 2.611,
+    "no": 4.392,
+    "ko": 5.071,
+    "yoro": 7.396,
+    "four": 9.121
+   },
+   "words": [
+    {
+     "text": "Real",
+     "start": 0.15,
+     "end": 0.489
+    },
+    {
+     "text": "life:",
+     "start": 0.489,
+     "end": 0.914
+    },
+    {
+     "text": "a",
+     "start": 0.914,
+     "end": 0.978
+    },
+    {
+     "text": "hundred",
+     "start": 0.978,
+     "end": 1.168
+    },
+    {
+     "text": "fans",
+     "start": 1.168,
+     "end": 1.508
+    },
+    {
+     "text": "in",
+     "start": 1.508,
+     "end": 1.677
+    },
+    {
+     "text": "black",
+     "start": 1.677,
+     "end": 2.102
+    },
+    {
+     "text": "hoods.",
+     "start": 2.102,
+     "end": 2.611
+    },
+    {
+     "text": "Pochettino",
+     "start": 2.611,
+     "end": 3.459
+    },
+    {
+     "text": "negotiated.",
+     "start": 3.459,
+     "end": 4.392
+    },
+    {
+     "text": "Nothing.",
+     "start": 4.392,
+     "end": 5.071
+    },
+    {
+     "text": "Kick-off:",
+     "start": 5.071,
+     "end": 5.75
+    },
+    {
+     "text": "delayed",
+     "start": 5.75,
+     "end": 6.299
+    },
+    {
+     "text": "over",
+     "start": 6.299,
+     "end": 6.612
+    },
+    {
+     "text": "ninety",
+     "start": 6.612,
+     "end": 6.769
+    },
+    {
+     "text": "minutes.",
+     "start": 6.769,
+     "end": 7.396
+    },
+    {
+     "text": "Then",
+     "start": 7.396,
+     "end": 7.71
+    },
+    {
+     "text": "Yoro",
+     "start": 7.71,
+     "end": 8.024
+    },
+    {
+     "text": "went",
+     "start": 8.024,
+     "end": 8.337
+    },
+    {
+     "text": "off",
+     "start": 8.337,
+     "end": 8.572
+    },
+    {
+     "text": "injured",
+     "start": 8.572,
+     "end": 9.121
+    },
+    {
+     "text": "after",
+     "start": 9.121,
+     "end": 9.513
+    },
+    {
+     "text": "four.",
+     "start": 9.513,
+     "end": 9.84
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "cue": "ko",
+     "offset": 0.1,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s3-test",
+   "start": 15.718,
+   "duration": 6.788,
+   "voice": "assets/voice/s3-test.wav",
+   "voiceStart": 0.15,
+   "speech": 6.238,
+   "cues": {
+    "def": 0.15,
+    "bus": 1.55,
+    "cov": 3.57,
+    "kg": 5.142
+   },
+   "words": [
+    {
+     "text": "So",
+     "start": 0.15,
+     "end": 0.325
+    },
+    {
+     "text": "the",
+     "start": 0.325,
+     "end": 0.587
+    },
+    {
+     "text": "fans",
+     "start": 0.587,
+     "end": 0.937
+    },
+    {
+     "text": "defend.",
+     "start": 0.937,
+     "end": 1.55
+    },
+    {
+     "text": "They",
+     "start": 1.55,
+     "end": 1.861
+    },
+    {
+     "text": "just",
+     "start": 1.861,
+     "end": 2.172
+    },
+    {
+     "text": "stopped",
+     "start": 2.172,
+     "end": 2.715
+    },
+    {
+     "text": "a",
+     "start": 2.715,
+     "end": 2.793
+    },
+    {
+     "text": "twenty-tonne",
+     "start": 2.793,
+     "end": 3.259
+    },
+    {
+     "text": "bus.",
+     "start": 3.259,
+     "end": 3.57
+    },
+    {
+     "text": "Coventry's",
+     "start": 3.57,
+     "end": 4.409
+    },
+    {
+     "text": "striker",
+     "start": 4.409,
+     "end": 5.142
+    },
+    {
+     "text": "weighs",
+     "start": 5.142,
+     "end": 5.771
+    },
+    {
+     "text": "seventy-five",
+     "start": 5.771,
+     "end": 5.981
+    },
+    {
+     "text": "kilos.",
+     "start": 5.981,
+     "end": 6.61
+    }
+   ],
+   "sfx": [
+    {
+     "name": "boing",
+     "cue": "kg",
+     "offset": 0.55,
+     "volume": 0.28
+    }
+   ]
+  },
+  {
+   "id": "s4-follow",
+   "start": 22.506,
+   "duration": 2.852,
+   "voice": "assets/voice/s4-follow.wav",
+   "voiceStart": 0.15,
+   "speech": 2.302,
+   "cues": {
+    "follow": 0.15,
+    "blk": 0.545
+   },
+   "words": [
+    {
+     "text": "Follow.",
+     "start": 0.15,
+     "end": 0.545
+    },
+    {
+     "text": "Before",
+     "start": 0.545,
+     "end": 0.941
+    },
+    {
+     "text": "they",
+     "start": 0.941,
+     "end": 1.204
+    },
+    {
+     "text": "block",
+     "start": 1.204,
+     "end": 1.534
+    },
+    {
+     "text": "this",
+     "start": 1.534,
+     "end": 1.797
+    },
+    {
+     "text": "video",
+     "start": 1.797,
+     "end": 2.126
+    },
+    {
+     "text": "too.",
+     "start": 2.126,
+     "end": 2.39
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "s5-block",
+   "start": 25.358,
+   "duration": 6.637,
+   "voice": "assets/voice/s5-block.wav",
+   "voiceStart": 0.15,
+   "speech": 6.087,
+   "cues": {
+    "cross": 0.15,
+    "b1": 0.633,
+    "pen": 1.276,
+    "goal": 1.92,
+    "ref": 3.85,
+    "num": 5.391
+   },
+   "words": [
+    {
+     "text": "Cross?",
+     "start": 0.15,
+     "end": 0.633
+    },
+    {
+     "text": "Blocked.",
+     "start": 0.633,
+     "end": 1.276
+    },
+    {
+     "text": "Penalty?",
+     "start": 1.276,
+     "end": 1.92
+    },
+    {
+     "text": "They",
+     "start": 1.92,
+     "end": 2.241
+    },
+    {
+     "text": "block",
+     "start": 2.241,
+     "end": 2.804
+    },
+    {
+     "text": "the",
+     "start": 2.804,
+     "end": 3.046
+    },
+    {
+     "text": "whole",
+     "start": 3.046,
+     "end": 3.448
+    },
+    {
+     "text": "goal.",
+     "start": 3.448,
+     "end": 3.85
+    },
+    {
+     "text": "The",
+     "start": 3.85,
+     "end": 4.139
+    },
+    {
+     "text": "referee",
+     "start": 4.139,
+     "end": 4.813
+    },
+    {
+     "text": "counts",
+     "start": 4.813,
+     "end": 5.391
+    },
+    {
+     "text": "a",
+     "start": 5.391,
+     "end": 5.43
+    },
+    {
+     "text": "hundred",
+     "start": 5.43,
+     "end": 5.549
+    },
+    {
+     "text": "and",
+     "start": 5.549,
+     "end": 5.614
+    },
+    {
+     "text": "ten",
+     "start": 5.614,
+     "end": 5.68
+    },
+    {
+     "text": "players.",
+     "start": 5.68,
+     "end": 6.45
+    }
+   ],
+   "sfx": [
+    {
+     "name": "kick",
+     "cue": "cross",
+     "offset": -0.05,
+     "volume": 0.22
+    },
+    {
+     "name": "boing",
+     "cue": "b1",
+     "offset": 0.25,
+     "volume": 0.25
+    },
+    {
+     "name": "kick",
+     "cue": "goal",
+     "offset": 0.05,
+     "volume": 0.22
+    },
+    {
+     "name": "boing",
+     "cue": "goal",
+     "offset": 0.45,
+     "volume": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s7-end",
+   "start": 31.995,
+   "duration": 4.262,
+   "voice": "assets/voice/s7-end.wav",
+   "voiceStart": 0.15,
+   "speech": 3.812,
+   "cues": {
+    "fans": 0.15,
+    "who": 1.579,
+    "cm": 3.15
+   },
+   "words": [
+    {
+     "text": "Fans",
+     "start": 0.15,
+     "end": 0.15
+    },
+    {
+     "text": "or",
+     "start": 0.15,
+     "end": 0.293
+    },
+    {
+     "text": "United's",
+     "start": 0.293,
+     "end": 0.864
+    },
+    {
+     "text": "defenders:",
+     "start": 0.864,
+     "end": 1.579
+    },
+    {
+     "text": "who",
+     "start": 1.579,
+     "end": 1.793
+    },
+    {
+     "text": "would",
+     "start": 1.793,
+     "end": 2.15
+    },
+    {
+     "text": "you",
+     "start": 2.15,
+     "end": 2.364
+    },
+    {
+     "text": "rather",
+     "start": 2.364,
+     "end": 2.793
+    },
+    {
+     "text": "have?",
+     "start": 2.793,
+     "end": 3.15
+    },
+    {
+     "text": "Comment.",
+     "start": 3.15,
+     "end": 4.15
+    }
+   ],
+   "sfx": []
+  }
+ ]
+}

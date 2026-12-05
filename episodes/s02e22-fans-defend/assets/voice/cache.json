@@ -1,0 +1,442 @@
+{
+ "s1-hook.part0.wav": {
+  "key": "52e74a0b082c61e12e725d0c63bfb4a771304732",
+  "words": [
+   {
+    "text": "And",
+    "start": 0,
+    "end": 0.195
+   },
+   {
+    "text": "today,",
+    "start": 0.195,
+    "end": 0.586
+   },
+   {
+    "text": "Man",
+    "start": 0.586,
+    "end": 0.782
+   },
+   {
+    "text": "United's",
+    "start": 0.782,
+    "end": 1.303
+   },
+   {
+    "text": "fans",
+    "start": 1.303,
+    "end": 1.563
+   },
+   {
+    "text": "stopped",
+    "start": 1.563,
+    "end": 2.019
+   },
+   {
+    "text": "their",
+    "start": 2.019,
+    "end": 2.345
+   },
+   {
+    "text": "own",
+    "start": 2.345,
+    "end": 2.54
+   },
+   {
+    "text": "team",
+    "start": 2.54,
+    "end": 2.801
+   },
+   {
+    "text": "bus,",
+    "start": 2.801,
+    "end": 3.061
+   },
+   {
+    "text": "so",
+    "start": 3.061,
+    "end": 3.191
+   },
+   {
+    "text": "could",
+    "start": 3.191,
+    "end": 3.517
+   },
+   {
+    "text": "they",
+    "start": 3.517,
+    "end": 3.777
+   },
+   {
+    "text": "replace",
+    "start": 3.777,
+    "end": 4.233
+   },
+   {
+    "text": "the",
+    "start": 4.233,
+    "end": 4.429
+   },
+   {
+    "text": "defenders?",
+    "start": 4.429,
+    "end": 5.08
+   }
+  ]
+ },
+ "s2-real.part0.wav": {
+  "key": "ae2cfad2928fcb259d71c4692e4c3fab49322282",
+  "words": [
+   {
+    "text": "Real",
+    "start": 0,
+    "end": 0.339
+   },
+   {
+    "text": "life.",
+    "start": 0.339,
+    "end": 0.764
+   },
+   {
+    "text": "100",
+    "start": 0.764,
+    "end": 1.018
+   },
+   {
+    "text": "fans",
+    "start": 1.018,
+    "end": 1.358
+   },
+   {
+    "text": "in",
+    "start": 1.358,
+    "end": 1.527
+   },
+   {
+    "text": "black",
+    "start": 1.527,
+    "end": 1.952
+   },
+   {
+    "text": "hoods.",
+    "start": 1.952,
+    "end": 2.461
+   },
+   {
+    "text": "Pochettino",
+    "start": 2.461,
+    "end": 3.309
+   },
+   {
+    "text": "negotiated.",
+    "start": 3.309,
+    "end": 4.242
+   },
+   {
+    "text": "Nothing.",
+    "start": 4.242,
+    "end": 4.921
+   },
+   {
+    "text": "Kickoff.",
+    "start": 4.921,
+    "end": 5.6
+   },
+   {
+    "text": "Delayed",
+    "start": 5.6,
+    "end": 6.149
+   },
+   {
+    "text": "over",
+    "start": 6.149,
+    "end": 6.462
+   },
+   {
+    "text": "90",
+    "start": 6.462,
+    "end": 6.619
+   },
+   {
+    "text": "minutes.",
+    "start": 6.619,
+    "end": 7.246
+   },
+   {
+    "text": "Then",
+    "start": 7.246,
+    "end": 7.56
+   },
+   {
+    "text": "Yoro",
+    "start": 7.56,
+    "end": 7.874
+   },
+   {
+    "text": "went",
+    "start": 7.874,
+    "end": 8.187
+   },
+   {
+    "text": "off",
+    "start": 8.187,
+    "end": 8.422
+   },
+   {
+    "text": "injured",
+    "start": 8.422,
+    "end": 8.971
+   },
+   {
+    "text": "after",
+    "start": 8.971,
+    "end": 9.363
+   },
+   {
+    "text": "4.",
+    "start": 9.363,
+    "end": 9.52
+   }
+  ]
+ },
+ "s3-test.part0.wav": {
+  "key": "d5bf355ff57fef97151fa4361faea28f13eea40e",
+  "words": [
+   {
+    "text": "so",
+    "start": 0,
+    "end": 0.175
+   },
+   {
+    "text": "the",
+    "start": 0.175,
+    "end": 0.437
+   },
+   {
+    "text": "fans",
+    "start": 0.437,
+    "end": 0.787
+   },
+   {
+    "text": "defend.",
+    "start": 0.787,
+    "end": 1.4
+   },
+   {
+    "text": "They",
+    "start": 1.4,
+    "end": 1.711
+   },
+   {
+    "text": "just",
+    "start": 1.711,
+    "end": 2.022
+   },
+   {
+    "text": "stopped",
+    "start": 2.022,
+    "end": 2.565
+   },
+   {
+    "text": "a",
+    "start": 2.565,
+    "end": 2.643
+   },
+   {
+    "text": "20-ton",
+    "start": 2.643,
+    "end": 3.109
+   },
+   {
+    "text": "bus.",
+    "start": 3.109,
+    "end": 3.42
+   },
+   {
+    "text": "Coventry",
+    "start": 3.42,
+    "end": 4.259
+   },
+   {
+    "text": "striker",
+    "start": 4.259,
+    "end": 4.992
+   },
+   {
+    "text": "weighs",
+    "start": 4.992,
+    "end": 5.621
+   },
+   {
+    "text": "75",
+    "start": 5.621,
+    "end": 5.831
+   },
+   {
+    "text": "kilos.",
+    "start": 5.831,
+    "end": 6.46
+   }
+  ]
+ },
+ "s4-follow.part0.wav": {
+  "key": "69fda585ed6604d4bfe8b57ff1d947804580da23",
+  "words": [
+   {
+    "text": "Follow",
+    "start": 0,
+    "end": 0.395
+   },
+   {
+    "text": "before",
+    "start": 0.395,
+    "end": 0.791
+   },
+   {
+    "text": "they",
+    "start": 0.791,
+    "end": 1.054
+   },
+   {
+    "text": "block",
+    "start": 1.054,
+    "end": 1.384
+   },
+   {
+    "text": "this",
+    "start": 1.384,
+    "end": 1.647
+   },
+   {
+    "text": "video",
+    "start": 1.647,
+    "end": 1.976
+   },
+   {
+    "text": "too.",
+    "start": 1.976,
+    "end": 2.24
+   }
+  ]
+ },
+ "s5-block.part0.wav": {
+  "key": "af49a9ff02d1016d703e73040b006bd35f71f02b",
+  "words": [
+   {
+    "text": "Cross,",
+    "start": 0,
+    "end": 0.483
+   },
+   {
+    "text": "blocked,",
+    "start": 0.483,
+    "end": 1.126
+   },
+   {
+    "text": "penalty,",
+    "start": 1.126,
+    "end": 1.77
+   },
+   {
+    "text": "they",
+    "start": 1.77,
+    "end": 2.091
+   },
+   {
+    "text": "blocked",
+    "start": 2.091,
+    "end": 2.654
+   },
+   {
+    "text": "the",
+    "start": 2.654,
+    "end": 2.896
+   },
+   {
+    "text": "whole",
+    "start": 2.896,
+    "end": 3.298
+   },
+   {
+    "text": "goal.",
+    "start": 3.298,
+    "end": 3.7
+   },
+   {
+    "text": "The",
+    "start": 3.7,
+    "end": 3.989
+   },
+   {
+    "text": "referee",
+    "start": 3.989,
+    "end": 4.663
+   },
+   {
+    "text": "counts",
+    "start": 4.663,
+    "end": 5.241
+   },
+   {
+    "text": "110",
+    "start": 5.241,
+    "end": 5.53
+   },
+   {
+    "text": "players.",
+    "start": 5.53,
+    "end": 6.3
+   }
+  ]
+ },
+ "s7-end.part0.wav": {
+  "key": "58fc7a5343b546a704581405ffdb302c894f105a",
+  "words": [
+   {
+    "text": "or",
+    "start": 0,
+    "end": 0.143
+   },
+   {
+    "text": "United's",
+    "start": 0.143,
+    "end": 0.714
+   },
+   {
+    "text": "defenders,",
+    "start": 0.714,
+    "end": 1.429
+   },
+   {
+    "text": "who",
+    "start": 1.429,
+    "end": 1.643
+   },
+   {
+    "text": "would",
+    "start": 1.643,
+    "end": 2
+   },
+   {
+    "text": "you",
+    "start": 2,
+    "end": 2.214
+   },
+   {
+    "text": "rather",
+    "start": 2.214,
+    "end": 2.643
+   },
+   {
+    "text": "have?",
+    "start": 2.643,
+    "end": 3
+   },
+   {
+    "text": "Comment.",
+    "start": 3,
+    "end": 4
+   }
+  ]
+ }
+}

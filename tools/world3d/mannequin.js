@@ -53,7 +53,12 @@ export function makeMannequin(THREE, o = {}) {
     const c1 = new THREE.Mesh(new THREE.CylinderGeometry(0.135 * s, 0.14 * s, 0.07 * s, 16), mat(THREE, o.hatColor ?? 0x2b2f36)); c1.position.y = 0.83 * s; chest.add(c1);
     const peak = new THREE.Mesh(new THREE.BoxGeometry(0.2 * s, 0.02 * s, 0.11 * s), mat(THREE, o.hatColor ?? 0x2b2f36)); peak.position.set(0, 0.8 * s, 0.14 * s); chest.add(peak);
   }
-  if (o.hairStyle !== "none" && o.hairStyle !== "bald") {
+  if (o.hood) {   // pulled-up hoodie hood: a shell over the back/top of the head, open at the front, face shadowed
+    const hd = new THREE.Mesh(new THREE.SphereGeometry(0.15 * s, 20, 14, Math.PI * 0.68, Math.PI * 1.64, 0, Math.PI * 0.72), new THREE.MeshLambertMaterial({ color: o.hood, side: THREE.DoubleSide }));
+    hd.scale.set(1.0, 1.08, 1.05); hd.position.set(0, 0.74 * s, -0.01 * s); chest.add(hd);
+    const shade = new THREE.Mesh(new THREE.CircleGeometry(0.1 * s, 16), mat(THREE, 0x0b0b10)); shade.position.set(0, 0.73 * s, 0.118 * s); chest.add(shade);   // anonymous face
+  }
+  if (o.hairStyle !== "none" && o.hairStyle !== "bald" && !o.hood) {
     const hm = new THREE.Mesh(new THREE.SphereGeometry(0.13 * s, 20, 12, 0, Math.PI * 2, 0, Math.PI * (o.hairStyle === "long" ? 0.62 : 0.5)), mat(THREE, hair));
     hm.scale.set(0.95, 1.05, 1.03); hm.position.y = 0.745 * s; hm.position.z = -0.006 * s; hm.rotation.x = -0.25; chest.add(hm);
   }
