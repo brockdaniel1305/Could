@@ -121,10 +121,15 @@ export function createWorld(plot) {
     else if (a.faceX) { const fx = typeof a.faceX === "function" ? a.faceX(t) : a.faceX; heading = fx > 0 ? Math.PI / 2 : -Math.PI / 2; }
     else { const b = ballPos(t); heading = Math.atan2(b[0] - s.x, b[2] - s.z); }
     let kick = 0;
-    for (const e of a.ev) if (e[0] === "kick" && t >= e[1] && t < e[1] + (e[2] || 0.5)) kick = (t - e[1]) / (e[2] || 0.5);
+    let swing = null, six7 = null;
+    for (const e of a.ev) {
+      if (e[0] === "kick" && t >= e[1] && t < e[1] + (e[2] || 0.5)) kick = (t - e[1]) / (e[2] || 0.5);
+      if (e[0] === "swing" && t >= e[1] && t < e[1] + (e[2] || 0.6)) swing = (t - e[1]) / (e[2] || 0.6);   // bat swing (pro / tung rigs)
+      if (e[0] === "six7" && t >= e[1] && t < e[1] + (e[2] || 1)) six7 = t - e[1];                        // "6-7" see-saw hands
+    }
     const run = clamp(s.speed / 3.0, 0, 1);
     poseMannequin(a.m3, { x: s.x, z: s.z, y: s.dy, heading, run, phase: (s.d / (a.stride || 1.7)) * Math.PI * 2, arms: s.arms, armR: s.armR,
-      rot: s.rot, kick, legs: s.legs, t, seed: a.name.length * 1.7 });
+      rot: s.rot, kick, legs: s.legs, t, seed: a.name.length * 1.7 + (a.seed || 0), swing, six7, yawn: s.yawn });
     return { ...s, pr: project(s.x, s.dy, s.z, a.h) };
   }
   function drawActor(a, t) {

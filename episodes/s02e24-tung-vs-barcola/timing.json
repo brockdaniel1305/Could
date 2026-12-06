@@ -1,0 +1,1002 @@
+{
+ "duration": 47.979,
+ "voice": "prerecorded:elevenlabs:Ed - Sarcastic Comedy Narrator (3IwIPyXc0WRkgKBE8KXP)",
+ "scenes": [
+  {
+   "id": "s1-hook",
+   "start": 0.0,
+   "duration": 3.881,
+   "voice": "assets/voice/s1-hook.wav",
+   "voiceStart": 0.02,
+   "speech": 3.461,
+   "cues": {
+    "we": 0.02,
+    "tung": 0.812,
+    "vs": 2.318,
+    "bar": 3.074
+   },
+   "words": [
+    {
+     "text": "We",
+     "start": 0.02,
+     "end": 0.151
+    },
+    {
+     "text": "put",
+     "start": 0.151,
+     "end": 0.348
+    },
+    {
+     "text": "eleven",
+     "start": 0.348,
+     "end": 0.812
+    },
+    {
+     "text": "Tung",
+     "start": 0.812,
+     "end": 1.159
+    },
+    {
+     "text": "Tung",
+     "start": 1.159,
+     "end": 1.507
+    },
+    {
+     "text": "Tung",
+     "start": 1.507,
+     "end": 1.854
+    },
+    {
+     "text": "Sahurs",
+     "start": 1.854,
+     "end": 2.318
+    },
+    {
+     "text": "against",
+     "start": 2.318,
+     "end": 2.778
+    },
+    {
+     "text": "eleven",
+     "start": 2.778,
+     "end": 3.074
+    },
+    {
+     "text": "Barcolas.",
+     "start": 3.074,
+     "end": 3.481
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tung",
+     "at": 0.05,
+     "volume": 0.35
+    },
+    {
+     "name": "tung",
+     "cue": "vs",
+     "offset": 0.0,
+     "volume": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s2-kickoff",
+   "start": 3.881,
+   "duration": 4.94,
+   "voice": "assets/voice/s2-kickoff.wav",
+   "voiceStart": 0.15,
+   "speech": 4.39,
+   "cues": {
+    "ko": 0.15,
+    "every": 0.805,
+    "ball": 2.195,
+    "wing": 2.85
+   },
+   "words": [
+    {
+     "text": "Kick-off.",
+     "start": 0.15,
+     "end": 0.805
+    },
+    {
+     "text": "Every",
+     "start": 0.805,
+     "end": 1.214
+    },
+    {
+     "text": "Barcola",
+     "start": 1.214,
+     "end": 1.786
+    },
+    {
+     "text": "wants",
+     "start": 1.786,
+     "end": 2.195
+    },
+    {
+     "text": "the",
+     "start": 2.195,
+     "end": 2.441
+    },
+    {
+     "text": "ball.",
+     "start": 2.441,
+     "end": 2.85
+    },
+    {
+     "text": "Every",
+     "start": 2.85,
+     "end": 3.286
+    },
+    {
+     "text": "Barcola",
+     "start": 3.286,
+     "end": 3.897
+    },
+    {
+     "text": "is",
+     "start": 3.897,
+     "end": 4.072
+    },
+    {
+     "text": "a",
+     "start": 4.072,
+     "end": 4.159
+    },
+    {
+     "text": "winger.",
+     "start": 4.159,
+     "end": 4.77
+    }
+   ],
+   "sfx": [
+    {
+     "name": "kick",
+     "cue": "ko",
+     "offset": 0.2,
+     "volume": 0.25
+    },
+    {
+     "name": "bonk",
+     "cue": "ball",
+     "offset": 0.25,
+     "volume": 0.35
+    },
+    {
+     "name": "stomp",
+     "cue": "ball",
+     "offset": 0.35,
+     "volume": 0.25
+    },
+    {
+     "name": "swoosh",
+     "cue": "wing",
+     "offset": 0.0,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s3-bat",
+   "start": 8.821,
+   "duration": 6.022,
+   "voice": "assets/voice/s3-bat.wav",
+   "voiceStart": 0.15,
+   "speech": 5.472,
+   "cues": {
+    "tung": 0.15,
+    "bat": 1.227,
+    "legal": 1.85,
+    "ref": 3.01,
+    "not": 4.61
+   },
+   "words": [
+    {
+     "text": "Tung",
+     "start": 0.15,
+     "end": 0.518
+    },
+    {
+     "text": "Tung",
+     "start": 0.518,
+     "end": 0.887
+    },
+    {
+     "text": "hits",
+     "start": 0.887,
+     "end": 1.113
+    },
+    {
+     "text": "it",
+     "start": 1.113,
+     "end": 1.227
+    },
+    {
+     "text": "with",
+     "start": 1.227,
+     "end": 1.453
+    },
+    {
+     "text": "the",
+     "start": 1.453,
+     "end": 1.623
+    },
+    {
+     "text": "bat.",
+     "start": 1.623,
+     "end": 1.85
+    },
+    {
+     "text": "Is",
+     "start": 1.85,
+     "end": 2.043
+    },
+    {
+     "text": "that",
+     "start": 2.043,
+     "end": 2.43
+    },
+    {
+     "text": "legal?",
+     "start": 2.43,
+     "end": 3.01
+    },
+    {
+     "text": "The",
+     "start": 3.01,
+     "end": 3.21
+    },
+    {
+     "text": "ref",
+     "start": 3.21,
+     "end": 3.41
+    },
+    {
+     "text": "checks",
+     "start": 3.41,
+     "end": 3.81
+    },
+    {
+     "text": "the",
+     "start": 3.81,
+     "end": 4.01
+    },
+    {
+     "text": "rulebook.",
+     "start": 4.01,
+     "end": 4.61
+    },
+    {
+     "text": "It's",
+     "start": 4.61,
+     "end": 4.941
+    },
+    {
+     "text": "not",
+     "start": 4.941,
+     "end": 5.189
+    },
+    {
+     "text": "in",
+     "start": 5.189,
+     "end": 5.354
+    },
+    {
+     "text": "there.",
+     "start": 5.354,
+     "end": 5.85
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tung",
+     "cue": "tung",
+     "offset": 0.0,
+     "volume": 0.3
+    },
+    {
+     "name": "bonk",
+     "cue": "bat",
+     "offset": 0.2,
+     "volume": 0.45
+    },
+    {
+     "name": "swoosh",
+     "cue": "bat",
+     "offset": 0.3,
+     "volume": 0.25
+    },
+    {
+     "name": "page",
+     "cue": "ref",
+     "offset": 0.3,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s4-pass",
+   "start": 14.843,
+   "duration": 6.112,
+   "voice": "assets/voice/s4-pass.wav",
+   "voiceStart": 0.15,
+   "speech": 5.562,
+   "cues": {
+    "twenty": 0.15,
+    "ball": 1.18,
+    "pass": 2.43,
+    "who": 4.35
+   },
+   "words": [
+    {
+     "text": "Twenty",
+     "start": 0.15,
+     "end": 0.297
+    },
+    {
+     "text": "minutes",
+     "start": 0.297,
+     "end": 0.812
+    },
+    {
+     "text": "later,",
+     "start": 0.812,
+     "end": 1.18
+    },
+    {
+     "text": "the",
+     "start": 1.18,
+     "end": 1.4
+    },
+    {
+     "text": "ball",
+     "start": 1.4,
+     "end": 1.695
+    },
+    {
+     "text": "comes",
+     "start": 1.695,
+     "end": 2.062
+    },
+    {
+     "text": "back.",
+     "start": 2.062,
+     "end": 2.43
+    },
+    {
+     "text": "Barcola",
+     "start": 2.43,
+     "end": 3.014
+    },
+    {
+     "text": "passes",
+     "start": 3.014,
+     "end": 3.515
+    },
+    {
+     "text": "to",
+     "start": 3.515,
+     "end": 3.682
+    },
+    {
+     "text": "Barcola.",
+     "start": 3.682,
+     "end": 4.35
+    },
+    {
+     "text": "Who",
+     "start": 4.35,
+     "end": 4.596
+    },
+    {
+     "text": "passes",
+     "start": 4.596,
+     "end": 5.089
+    },
+    {
+     "text": "to",
+     "start": 5.089,
+     "end": 5.253
+    },
+    {
+     "text": "Barcola.",
+     "start": 5.253,
+     "end": 5.91
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh",
+     "cue": "ball",
+     "offset": 0.2,
+     "volume": 0.2
+    },
+    {
+     "name": "kick",
+     "cue": "pass",
+     "offset": 0.1,
+     "volume": 0.2
+    },
+    {
+     "name": "kick",
+     "cue": "pass",
+     "offset": 0.6,
+     "volume": 0.2
+    },
+    {
+     "name": "kick",
+     "cue": "who",
+     "offset": 0.1,
+     "volume": 0.2
+    },
+    {
+     "name": "kick",
+     "cue": "who",
+     "offset": 0.6,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s5-keeper",
+   "start": 20.955,
+   "duration": 3.126,
+   "voice": "assets/voice/s5-keeper.wav",
+   "voiceStart": 0.15,
+   "speech": 2.576,
+   "cues": {
+    "fin": 0.15,
+    "shot": 0.689,
+    "but": 1.151,
+    "tree": 2.229
+   },
+   "words": [
+    {
+     "text": "Finally,",
+     "start": 0.15,
+     "end": 0.689
+    },
+    {
+     "text": "a",
+     "start": 0.689,
+     "end": 0.766
+    },
+    {
+     "text": "shot.",
+     "start": 0.766,
+     "end": 1.151
+    },
+    {
+     "text": "But",
+     "start": 1.151,
+     "end": 1.382
+    },
+    {
+     "text": "their",
+     "start": 1.382,
+     "end": 1.767
+    },
+    {
+     "text": "keeper",
+     "start": 1.767,
+     "end": 2.229
+    },
+    {
+     "text": "is",
+     "start": 2.229,
+     "end": 2.383
+    },
+    {
+     "text": "a",
+     "start": 2.383,
+     "end": 2.46
+    },
+    {
+     "text": "tree",
+     "start": 2.46,
+     "end": 2.768
+    },
+    {
+     "text": "trunk.",
+     "start": 2.768,
+     "end": 3.23
+    }
+   ],
+   "sfx": [
+    {
+     "name": "kick",
+     "cue": "shot",
+     "offset": 0.1,
+     "volume": 0.3
+    },
+    {
+     "name": "bonk",
+     "cue": "but",
+     "offset": 0.1,
+     "volume": 0.5
+    },
+    {
+     "name": "tung",
+     "cue": "tree",
+     "offset": 0.1,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s6-shark",
+   "start": 24.081,
+   "duration": 4.937,
+   "voice": "assets/voice/s6-shark.wav",
+   "voiceStart": 0.15,
+   "speech": 4.387,
+   "cues": {
+    "then": 0.15,
+    "runs": 1.74,
+    "croc": 2.27,
+    "second": 4.32
+   },
+   "words": [
+    {
+     "text": "Then",
+     "start": 0.15,
+     "end": 0.453
+    },
+    {
+     "text": "a",
+     "start": 0.453,
+     "end": 0.529
+    },
+    {
+     "text": "shark",
+     "start": 0.529,
+     "end": 0.907
+    },
+    {
+     "text": "in",
+     "start": 0.907,
+     "end": 1.134
+    },
+    {
+     "text": "sneakers",
+     "start": 1.134,
+     "end": 1.74
+    },
+    {
+     "text": "runs",
+     "start": 1.74,
+     "end": 2.043
+    },
+    {
+     "text": "on.",
+     "start": 2.043,
+     "end": 2.27
+    },
+    {
+     "text": "A",
+     "start": 2.27,
+     "end": 2.373
+    },
+    {
+     "text": "crocodile",
+     "start": 2.373,
+     "end": 3.295
+    },
+    {
+     "text": "plane",
+     "start": 3.295,
+     "end": 3.808
+    },
+    {
+     "text": "drops",
+     "start": 3.808,
+     "end": 4.32
+    },
+    {
+     "text": "a",
+     "start": 4.32,
+     "end": 4.423
+    },
+    {
+     "text": "second",
+     "start": 4.423,
+     "end": 5.038
+    },
+    {
+     "text": "ball.",
+     "start": 5.038,
+     "end": 5.55
+    }
+   ],
+   "sfx": [
+    {
+     "name": "boing",
+     "cue": "then",
+     "offset": 0.3,
+     "volume": 0.2
+    },
+    {
+     "name": "rumble",
+     "cue": "croc",
+     "offset": 0.0,
+     "volume": 0.3
+    },
+    {
+     "name": "swoosh",
+     "cue": "second",
+     "offset": 0.1,
+     "volume": 0.25
+    },
+    {
+     "name": "bonk",
+     "cue": "second",
+     "offset": 0.7,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s7-ht",
+   "start": 29.018,
+   "duration": 2.99,
+   "voice": "assets/voice/s7-ht.wav",
+   "voiceStart": 0.15,
+   "speech": 2.44,
+   "cues": {
+    "ht": 0.15,
+    "six": 0.849,
+    "seven": 1.159,
+    "nobody": 1.625
+   },
+   "words": [
+    {
+     "text": "Half-time.",
+     "start": 0.15,
+     "end": 0.849
+    },
+    {
+     "text": "Six.",
+     "start": 0.849,
+     "end": 1.159
+    },
+    {
+     "text": "Seven.",
+     "start": 1.159,
+     "end": 1.625
+    },
+    {
+     "text": "Nobody",
+     "start": 1.625,
+     "end": 2.091
+    },
+    {
+     "text": "knows",
+     "start": 2.091,
+     "end": 2.479
+    },
+    {
+     "text": "how.",
+     "start": 2.479,
+     "end": 2.79
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "cue": "six",
+     "offset": 0.0,
+     "volume": 0.3
+    },
+    {
+     "name": "ding",
+     "cue": "seven",
+     "offset": 0.0,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s8-boss",
+   "start": 32.008,
+   "duration": 4.118,
+   "voice": "assets/voice/s8-boss.wav",
+   "voiceStart": 0.15,
+   "speech": 3.568,
+   "cues": {
+    "second": 0.15,
+    "bar": 0.883,
+    "tung": 2.15,
+    "forest": 3.217
+   },
+   "words": [
+    {
+     "text": "Second",
+     "start": 0.15,
+     "end": 0.55
+    },
+    {
+     "text": "half.",
+     "start": 0.55,
+     "end": 0.883
+    },
+    {
+     "text": "The",
+     "start": 0.883,
+     "end": 1.083
+    },
+    {
+     "text": "Barcolas",
+     "start": 1.083,
+     "end": 1.617
+    },
+    {
+     "text": "combine.",
+     "start": 1.617,
+     "end": 2.15
+    },
+    {
+     "text": "The",
+     "start": 2.15,
+     "end": 2.35
+    },
+    {
+     "text": "Tungs",
+     "start": 2.35,
+     "end": 2.817
+    },
+    {
+     "text": "become",
+     "start": 2.817,
+     "end": 3.217
+    },
+    {
+     "text": "a",
+     "start": 3.217,
+     "end": 3.283
+    },
+    {
+     "text": "forest.",
+     "start": 3.283,
+     "end": 3.75
+    }
+   ],
+   "sfx": [
+    {
+     "name": "stomp",
+     "cue": "bar",
+     "offset": 0.3,
+     "volume": 0.3
+    },
+    {
+     "name": "boom",
+     "cue": "tung",
+     "offset": 0.0,
+     "volume": 0.3
+    },
+    {
+     "name": "rustle",
+     "cue": "forest",
+     "offset": 0.0,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s9-moon",
+   "start": 36.126,
+   "duration": 5.205,
+   "voice": "assets/voice/s9-moon.wav",
+   "voiceStart": 0.15,
+   "speech": 4.655,
+   "cues": {
+    "min": 0.15,
+    "shoots": 0.702,
+    "hits": 1.697,
+    "goes": 3.243
+   },
+   "words": [
+    {
+     "text": "Eighty-nine",
+     "start": 0.15,
+     "end": 0.426
+    },
+    {
+     "text": "fifty-nine.",
+     "start": 0.426,
+     "end": 0.702
+    },
+    {
+     "text": "He",
+     "start": 0.702,
+     "end": 0.923
+    },
+    {
+     "text": "shoots.",
+     "start": 0.923,
+     "end": 1.697
+    },
+    {
+     "text": "He",
+     "start": 1.697,
+     "end": 1.918
+    },
+    {
+     "text": "hits",
+     "start": 1.918,
+     "end": 2.36
+    },
+    {
+     "text": "the",
+     "start": 2.36,
+     "end": 2.691
+    },
+    {
+     "text": "moon.",
+     "start": 2.691,
+     "end": 3.243
+    },
+    {
+     "text": "The",
+     "start": 3.243,
+     "end": 3.575
+    },
+    {
+     "text": "moon",
+     "start": 3.575,
+     "end": 4.017
+    },
+    {
+     "text": "goes",
+     "start": 4.017,
+     "end": 4.459
+    },
+    {
+     "text": "in.",
+     "start": 4.459,
+     "end": 4.79
+    }
+   ],
+   "sfx": [
+    {
+     "name": "kick",
+     "cue": "shoots",
+     "offset": 0.2,
+     "volume": 0.4
+    },
+    {
+     "name": "clang",
+     "cue": "hits",
+     "offset": 0.4,
+     "volume": 0.3
+    },
+    {
+     "name": "boom",
+     "cue": "goes",
+     "offset": 0.5,
+     "volume": 0.5
+    },
+    {
+     "name": "net",
+     "cue": "goes",
+     "offset": 0.55,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s10-end",
+   "start": 41.331,
+   "duration": 6.648,
+   "voice": "assets/voice/s10-end.wav",
+   "voiceStart": 0.15,
+   "speech": 6.198,
+   "cues": {
+    "var": 0.15,
+    "tt": 1.095,
+    "any": 2.608,
+    "bar": 3.27,
+    "seven": 4.674,
+    "zero": 5.747
+   },
+   "words": [
+    {
+     "text": "VAR",
+     "start": 0.15,
+     "end": 0.434
+    },
+    {
+     "text": "says",
+     "start": 0.434,
+     "end": 0.812
+    },
+    {
+     "text": "no.",
+     "start": 0.812,
+     "end": 1.095
+    },
+    {
+     "text": "Tung",
+     "start": 1.095,
+     "end": 1.663
+    },
+    {
+     "text": "Tung",
+     "start": 1.663,
+     "end": 2.23
+    },
+    {
+     "text": "wins",
+     "start": 2.23,
+     "end": 2.608
+    },
+    {
+     "text": "anyway.",
+     "start": 2.608,
+     "end": 3.27
+    },
+    {
+     "text": "Barcola",
+     "start": 3.27,
+     "end": 3.848
+    },
+    {
+     "text": "leaves",
+     "start": 3.848,
+     "end": 4.343
+    },
+    {
+     "text": "with",
+     "start": 4.343,
+     "end": 4.674
+    },
+    {
+     "text": "seven",
+     "start": 4.674,
+     "end": 5.086
+    },
+    {
+     "text": "goals",
+     "start": 5.086,
+     "end": 5.499
+    },
+    {
+     "text": "and",
+     "start": 5.499,
+     "end": 5.747
+    },
+    {
+     "text": "zero",
+     "start": 5.747,
+     "end": 6.077
+    },
+    {
+     "text": "wins.",
+     "start": 6.077,
+     "end": 6.49
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sting",
+     "cue": "var",
+     "offset": 0.6,
+     "volume": 0.25
+    },
+    {
+     "name": "tung",
+     "cue": "tt",
+     "offset": 0.0,
+     "volume": 0.3
+    },
+    {
+     "name": "fanfare",
+     "cue": "any",
+     "offset": 0.0,
+     "volume": 0.15
+    }
+   ]
+  }
+ ]
+}
