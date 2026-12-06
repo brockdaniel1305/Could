@@ -1,0 +1,600 @@
+{
+ "duration": 30.999,
+ "voice": "prerecorded:elevenlabs:Ed - Sarcastic Comedy Narrator (3IwIPyXc0WRkgKBE8KXP)",
+ "scenes": [
+  {
+   "id": "s1-hook",
+   "start": 0.0,
+   "duration": 4.809,
+   "voice": "assets/voice/s1-hook.wav",
+   "voiceStart": 0.02,
+   "speech": 4.389,
+   "cues": {
+    "bar": 0.02,
+    "che": 1.12,
+    "so": 2.091,
+    "rep": 3.126
+   },
+   "words": [
+    {
+     "text": "Barcola",
+     "start": 0.02,
+     "end": 0.473
+    },
+    {
+     "text": "got",
+     "start": 0.473,
+     "end": 0.667
+    },
+    {
+     "text": "sent",
+     "start": 0.667,
+     "end": 0.926
+    },
+    {
+     "text": "off",
+     "start": 0.926,
+     "end": 1.12
+    },
+    {
+     "text": "against",
+     "start": 1.12,
+     "end": 1.573
+    },
+    {
+     "text": "Chelsea.",
+     "start": 1.573,
+     "end": 2.091
+    },
+    {
+     "text": "So...",
+     "start": 2.091,
+     "end": 2.22
+    },
+    {
+     "text": "could",
+     "start": 2.22,
+     "end": 2.544
+    },
+    {
+     "text": "Liverpool",
+     "start": 2.544,
+     "end": 3.126
+    },
+    {
+     "text": "replace",
+     "start": 3.126,
+     "end": 3.579
+    },
+    {
+     "text": "him",
+     "start": 3.579,
+     "end": 3.773
+    },
+    {
+     "text": "with",
+     "start": 3.773,
+     "end": 4.032
+    },
+    {
+     "text": "a",
+     "start": 4.032,
+     "end": 4.096
+    },
+    {
+     "text": "baby?",
+     "start": 4.096,
+     "end": 4.42
+    }
+   ],
+   "sfx": [
+    {
+     "name": "boing",
+     "at": 0.3,
+     "volume": 0.22
+    }
+   ]
+  },
+  {
+   "id": "s2-real",
+   "start": 4.809,
+   "duration": 4.045,
+   "voice": "assets/voice/s2-real.wav",
+   "voiceStart": 0.15,
+   "speech": 3.495,
+   "cues": {
+    "real": 0.15,
+    "two": 0.918,
+    "liv": 2.199,
+    "three": 3.309
+   },
+   "words": [
+    {
+     "text": "Real",
+     "start": 0.15,
+     "end": 0.491
+    },
+    {
+     "text": "life:",
+     "start": 0.491,
+     "end": 0.918
+    },
+    {
+     "text": "two",
+     "start": 0.918,
+     "end": 1.174
+    },
+    {
+     "text": "yellow",
+     "start": 1.174,
+     "end": 1.687
+    },
+    {
+     "text": "cards.",
+     "start": 1.687,
+     "end": 2.199
+    },
+    {
+     "text": "Liverpool",
+     "start": 2.199,
+     "end": 2.967
+    },
+    {
+     "text": "lost",
+     "start": 2.967,
+     "end": 3.309
+    },
+    {
+     "text": "three-nil.",
+     "start": 3.309,
+     "end": 3.645
+    }
+   ],
+   "sfx": [
+    {
+     "name": "stomp",
+     "cue": "two",
+     "offset": 0.25,
+     "volume": 0.25
+    },
+    {
+     "name": "stomp",
+     "cue": "two",
+     "offset": 0.75,
+     "volume": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s3-book",
+   "start": 8.854,
+   "duration": 2.75,
+   "voice": "assets/voice/s3-book.wav",
+   "voiceStart": 0.15,
+   "speech": 2.2,
+   "cues": {
+    "adv": 0.15,
+    "cant": 1.165,
+    "baby": 2.102
+   },
+   "words": [
+    {
+     "text": "Advantage",
+     "start": 0.15,
+     "end": 0.853
+    },
+    {
+     "text": "one:",
+     "start": 0.853,
+     "end": 1.165
+    },
+    {
+     "text": "you",
+     "start": 1.165,
+     "end": 1.399
+    },
+    {
+     "text": "can't",
+     "start": 1.399,
+     "end": 1.789
+    },
+    {
+     "text": "book",
+     "start": 1.789,
+     "end": 2.102
+    },
+    {
+     "text": "a",
+     "start": 2.102,
+     "end": 2.18
+    },
+    {
+     "text": "baby.",
+     "start": 2.18,
+     "end": 2.57
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "s4-tackle",
+   "start": 11.604,
+   "duration": 3.359,
+   "voice": "assets/voice/s4-tackle.wav",
+   "voiceStart": 0.15,
+   "speech": 2.809,
+   "cues": {
+    "cai": 0.15,
+    "cant": 1.75,
+    "its": 2.283
+   },
+   "words": [
+    {
+     "text": "Caicedo",
+     "start": 0.15,
+     "end": 0.683
+    },
+    {
+     "text": "tries",
+     "start": 0.683,
+     "end": 1.017
+    },
+    {
+     "text": "to",
+     "start": 1.017,
+     "end": 1.15
+    },
+    {
+     "text": "tackle",
+     "start": 1.15,
+     "end": 1.55
+    },
+    {
+     "text": "it.",
+     "start": 1.55,
+     "end": 1.75
+    },
+    {
+     "text": "He",
+     "start": 1.75,
+     "end": 1.883
+    },
+    {
+     "text": "can't.",
+     "start": 1.883,
+     "end": 2.283
+    },
+    {
+     "text": "It's",
+     "start": 2.283,
+     "end": 2.55
+    },
+    {
+     "text": "a",
+     "start": 2.55,
+     "end": 2.617
+    },
+    {
+     "text": "baby.",
+     "start": 2.617,
+     "end": 2.95
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh",
+     "cue": "cai",
+     "offset": 0.5,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s5-follow",
+   "start": 14.963,
+   "duration": 2.068,
+   "voice": "assets/voice/s5-follow.wav",
+   "voiceStart": 0.15,
+   "speech": 1.518,
+   "cues": {
+    "follow": 0.15,
+    "did": 0.536
+   },
+   "words": [
+    {
+     "text": "Follow.",
+     "start": 0.15,
+     "end": 0.536
+    },
+    {
+     "text": "The",
+     "start": 0.536,
+     "end": 0.702
+    },
+    {
+     "text": "baby",
+     "start": 0.702,
+     "end": 0.923
+    },
+    {
+     "text": "already",
+     "start": 0.923,
+     "end": 1.309
+    },
+    {
+     "text": "did.",
+     "start": 1.309,
+     "end": 1.53
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "s6-goal",
+   "start": 17.031,
+   "duration": 5.466,
+   "voice": "assets/voice/s6-goal.wav",
+   "voiceStart": 0.15,
+   "speech": 4.916,
+   "cues": {
+    "shoot": 0.15,
+    "throw": 1.186,
+    "hand": 2.43,
+    "cry": 3.158,
+    "goal": 4.21
+   },
+   "words": [
+    {
+     "text": "It",
+     "start": 0.15,
+     "end": 0.288
+    },
+    {
+     "text": "doesn't",
+     "start": 0.288,
+     "end": 0.772
+    },
+    {
+     "text": "shoot.",
+     "start": 0.772,
+     "end": 1.186
+    },
+    {
+     "text": "It",
+     "start": 1.186,
+     "end": 1.325
+    },
+    {
+     "text": "throws",
+     "start": 1.325,
+     "end": 1.739
+    },
+    {
+     "text": "the",
+     "start": 1.739,
+     "end": 1.946
+    },
+    {
+     "text": "ball",
+     "start": 1.946,
+     "end": 2.223
+    },
+    {
+     "text": "in.",
+     "start": 2.223,
+     "end": 2.43
+    },
+    {
+     "text": "Handball?",
+     "start": 2.43,
+     "end": 3.158
+    },
+    {
+     "text": "The",
+     "start": 3.158,
+     "end": 3.401
+    },
+    {
+     "text": "baby",
+     "start": 3.401,
+     "end": 3.725
+    },
+    {
+     "text": "cries.",
+     "start": 3.725,
+     "end": 4.21
+    },
+    {
+     "text": "Goal",
+     "start": 4.21,
+     "end": 4.546
+    },
+    {
+     "text": "given.",
+     "start": 4.546,
+     "end": 5.05
+    }
+   ],
+   "sfx": [
+    {
+     "name": "swoosh",
+     "cue": "throw",
+     "offset": 0.3,
+     "volume": 0.2
+    },
+    {
+     "name": "net",
+     "cue": "throw",
+     "offset": 1.0,
+     "volume": 0.25
+    },
+    {
+     "name": "fanfare",
+     "cue": "goal",
+     "offset": 0.1,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s7-sleep",
+   "start": 22.497,
+   "duration": 5.507,
+   "voice": "assets/voice/s7-sleep.wav",
+   "voiceStart": 0.15,
+   "speech": 4.957,
+   "cues": {
+    "then": 0.15,
+    "ball": 1.409,
+    "nobody": 2.15,
+    "ft": 3.55,
+    "one": 4.338
+   },
+   "words": [
+    {
+     "text": "Then",
+     "start": 0.15,
+     "end": 0.446
+    },
+    {
+     "text": "it",
+     "start": 0.446,
+     "end": 0.594
+    },
+    {
+     "text": "falls",
+     "start": 0.594,
+     "end": 0.965
+    },
+    {
+     "text": "asleep.",
+     "start": 0.965,
+     "end": 1.409
+    },
+    {
+     "text": "On",
+     "start": 1.409,
+     "end": 1.557
+    },
+    {
+     "text": "the",
+     "start": 1.557,
+     "end": 1.78
+    },
+    {
+     "text": "ball.",
+     "start": 1.78,
+     "end": 2.15
+    },
+    {
+     "text": "Nobody",
+     "start": 2.15,
+     "end": 2.57
+    },
+    {
+     "text": "dares",
+     "start": 2.57,
+     "end": 2.92
+    },
+    {
+     "text": "to",
+     "start": 2.92,
+     "end": 3.06
+    },
+    {
+     "text": "take",
+     "start": 3.06,
+     "end": 3.34
+    },
+    {
+     "text": "it.",
+     "start": 3.34,
+     "end": 3.55
+    },
+    {
+     "text": "Full",
+     "start": 3.55,
+     "end": 3.9
+    },
+    {
+     "text": "time:",
+     "start": 3.9,
+     "end": 4.338
+    },
+    {
+     "text": "one-nil.",
+     "start": 4.338,
+     "end": 5.107
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "cue": "nobody",
+     "offset": 0.2,
+     "volume": 0.15
+    }
+   ]
+  },
+  {
+   "id": "s8-end",
+   "start": 28.004,
+   "duration": 2.995,
+   "voice": "assets/voice/s8-end.wav",
+   "voiceStart": 0.15,
+   "speech": 2.545,
+   "cues": {
+    "a": 0.15,
+    "better": 1.859
+   },
+   "words": [
+    {
+     "text": "A",
+     "start": 0.15,
+     "end": 0.216
+    },
+    {
+     "text": "baby",
+     "start": 0.216,
+     "end": 0.479
+    },
+    {
+     "text": "might",
+     "start": 0.479,
+     "end": 0.807
+    },
+    {
+     "text": "have",
+     "start": 0.807,
+     "end": 1.07
+    },
+    {
+     "text": "actually",
+     "start": 1.07,
+     "end": 1.596
+    },
+    {
+     "text": "been",
+     "start": 1.596,
+     "end": 1.859
+    },
+    {
+     "text": "the",
+     "start": 1.859,
+     "end": 2.056
+    },
+    {
+     "text": "better",
+     "start": 2.056,
+     "end": 2.45
+    },
+    {
+     "text": "option.",
+     "start": 2.45,
+     "end": 2.91
+    }
+   ],
+   "sfx": []
+  }
+ ]
+}

@@ -1,0 +1,457 @@
+{
+ "s1-hook.part0.wav": {
+  "key": "cea0cb0c99f090f4da7816407ac62a6ed5975afe",
+  "words": [
+   {
+    "text": "Barcola",
+    "start": 0,
+    "end": 0.453
+   },
+   {
+    "text": "got",
+    "start": 0.453,
+    "end": 0.647
+   },
+   {
+    "text": "sent",
+    "start": 0.647,
+    "end": 0.906
+   },
+   {
+    "text": "off",
+    "start": 0.906,
+    "end": 1.1
+   },
+   {
+    "text": "against",
+    "start": 1.1,
+    "end": 1.553
+   },
+   {
+    "text": "Chelsea,",
+    "start": 1.553,
+    "end": 2.071
+   },
+   {
+    "text": "so",
+    "start": 2.071,
+    "end": 2.2
+   },
+   {
+    "text": "could",
+    "start": 2.2,
+    "end": 2.524
+   },
+   {
+    "text": "Liverpool",
+    "start": 2.524,
+    "end": 3.106
+   },
+   {
+    "text": "replace",
+    "start": 3.106,
+    "end": 3.559
+   },
+   {
+    "text": "him",
+    "start": 3.559,
+    "end": 3.753
+   },
+   {
+    "text": "with",
+    "start": 3.753,
+    "end": 4.012
+   },
+   {
+    "text": "a",
+    "start": 4.012,
+    "end": 4.076
+   },
+   {
+    "text": "baby?",
+    "start": 4.076,
+    "end": 4.4
+   }
+  ]
+ },
+ "s2-real.part0.wav": {
+  "key": "1599a8578ea6d64846309228d5d9968224f0b5b0",
+  "words": [
+   {
+    "text": "Real",
+    "start": 0,
+    "end": 0.341
+   },
+   {
+    "text": "life,",
+    "start": 0.341,
+    "end": 0.768
+   },
+   {
+    "text": "two",
+    "start": 0.768,
+    "end": 1.024
+   },
+   {
+    "text": "yellow",
+    "start": 1.024,
+    "end": 1.537
+   },
+   {
+    "text": "cards,",
+    "start": 1.537,
+    "end": 2.049
+   },
+   {
+    "text": "Liverpool",
+    "start": 2.049,
+    "end": 2.817
+   },
+   {
+    "text": "lost",
+    "start": 2.817,
+    "end": 3.159
+   },
+   {
+    "text": "3-0.",
+    "start": 3.159,
+    "end": 3.5
+   }
+  ]
+ },
+ "s3-book.part0.wav": {
+  "key": "d2238c3df28321c0590537bd10414792ca53eb29",
+  "words": [
+   {
+    "text": "Advantage",
+    "start": 0,
+    "end": 0.703
+   },
+   {
+    "text": "One,",
+    "start": 0.703,
+    "end": 1.015
+   },
+   {
+    "text": "you",
+    "start": 1.015,
+    "end": 1.249
+   },
+   {
+    "text": "can't",
+    "start": 1.249,
+    "end": 1.639
+   },
+   {
+    "text": "book",
+    "start": 1.639,
+    "end": 1.952
+   },
+   {
+    "text": "a",
+    "start": 1.952,
+    "end": 2.03
+   },
+   {
+    "text": "baby.",
+    "start": 2.03,
+    "end": 2.42
+   }
+  ]
+ },
+ "s4-tackle.part0.wav": {
+  "key": "fd7a698aba259007429e866d48e9aa09a346dfbd",
+  "words": [
+   {
+    "text": "Kaiseido",
+    "start": 0,
+    "end": 0.533
+   },
+   {
+    "text": "tries",
+    "start": 0.533,
+    "end": 0.867
+   },
+   {
+    "text": "to",
+    "start": 0.867,
+    "end": 1
+   },
+   {
+    "text": "tackle",
+    "start": 1,
+    "end": 1.4
+   },
+   {
+    "text": "it.",
+    "start": 1.4,
+    "end": 1.6
+   },
+   {
+    "text": "He",
+    "start": 1.6,
+    "end": 1.733
+   },
+   {
+    "text": "can't.",
+    "start": 1.733,
+    "end": 2.133
+   },
+   {
+    "text": "It's",
+    "start": 2.133,
+    "end": 2.4
+   },
+   {
+    "text": "a",
+    "start": 2.4,
+    "end": 2.467
+   },
+   {
+    "text": "baby.",
+    "start": 2.467,
+    "end": 2.8
+   }
+  ]
+ },
+ "s5-follow.part0.wav": {
+  "key": "4a90f1cf080ba2a459df132d8abbbcd045edf2e0",
+  "words": [
+   {
+    "text": "Follow,",
+    "start": 0,
+    "end": 0.386
+   },
+   {
+    "text": "the",
+    "start": 0.386,
+    "end": 0.552
+   },
+   {
+    "text": "baby",
+    "start": 0.552,
+    "end": 0.773
+   },
+   {
+    "text": "already",
+    "start": 0.773,
+    "end": 1.159
+   },
+   {
+    "text": "did.",
+    "start": 1.159,
+    "end": 1.38
+   }
+  ]
+ },
+ "s6-goal.part0.wav": {
+  "key": "da54361fb89c5dab2b68140d153bf25b0d03a057",
+  "words": [
+   {
+    "text": "It",
+    "start": 0,
+    "end": 0.138
+   },
+   {
+    "text": "doesn't",
+    "start": 0.138,
+    "end": 0.622
+   },
+   {
+    "text": "shoot,",
+    "start": 0.622,
+    "end": 1.036
+   },
+   {
+    "text": "it",
+    "start": 1.036,
+    "end": 1.175
+   },
+   {
+    "text": "throws",
+    "start": 1.175,
+    "end": 1.589
+   },
+   {
+    "text": "the",
+    "start": 1.589,
+    "end": 1.796
+   },
+   {
+    "text": "ball",
+    "start": 1.796,
+    "end": 2.073
+   },
+   {
+    "text": "in.",
+    "start": 2.073,
+    "end": 2.28
+   },
+   {
+    "text": "Handball,",
+    "start": 2.28,
+    "end": 3.008
+   },
+   {
+    "text": "the",
+    "start": 3.008,
+    "end": 3.251
+   },
+   {
+    "text": "baby",
+    "start": 3.251,
+    "end": 3.575
+   },
+   {
+    "text": "cries.",
+    "start": 3.575,
+    "end": 4.06
+   },
+   {
+    "text": "Goal",
+    "start": 4.06,
+    "end": 4.396
+   },
+   {
+    "text": "given.",
+    "start": 4.396,
+    "end": 4.9
+   }
+  ]
+ },
+ "s7-sleep.part0.wav": {
+  "key": "df9ec1486088a6c2d0722805d23543978166d891",
+  "words": [
+   {
+    "text": "Then",
+    "start": 0,
+    "end": 0.296
+   },
+   {
+    "text": "it",
+    "start": 0.296,
+    "end": 0.444
+   },
+   {
+    "text": "falls",
+    "start": 0.444,
+    "end": 0.815
+   },
+   {
+    "text": "asleep",
+    "start": 0.815,
+    "end": 1.259
+   },
+   {
+    "text": "on",
+    "start": 1.259,
+    "end": 1.407
+   },
+   {
+    "text": "the",
+    "start": 1.407,
+    "end": 1.63
+   },
+   {
+    "text": "ball.",
+    "start": 1.63,
+    "end": 2
+   },
+   {
+    "text": "Nobody",
+    "start": 2,
+    "end": 2.42
+   },
+   {
+    "text": "dares",
+    "start": 2.42,
+    "end": 2.77
+   },
+   {
+    "text": "to",
+    "start": 2.77,
+    "end": 2.91
+   },
+   {
+    "text": "take",
+    "start": 2.91,
+    "end": 3.19
+   },
+   {
+    "text": "it.",
+    "start": 3.19,
+    "end": 3.4
+   },
+   {
+    "text": "Full",
+    "start": 3.4,
+    "end": 3.75
+   },
+   {
+    "text": "time,",
+    "start": 3.75,
+    "end": 4.188
+   },
+   {
+    "text": "one",
+    "start": 4.188,
+    "end": 4.45
+   },
+   {
+    "text": "nil.",
+    "start": 4.45,
+    "end": 4.8
+   }
+  ]
+ },
+ "s8-end.part0.wav": {
+  "key": "1488e520d6cd4fcdb7ecd599b1cb653a2e66ba9c",
+  "words": [
+   {
+    "text": "a",
+    "start": 0,
+    "end": 0.066
+   },
+   {
+    "text": "baby",
+    "start": 0.066,
+    "end": 0.329
+   },
+   {
+    "text": "might",
+    "start": 0.329,
+    "end": 0.657
+   },
+   {
+    "text": "have",
+    "start": 0.657,
+    "end": 0.92
+   },
+   {
+    "text": "actually",
+    "start": 0.92,
+    "end": 1.446
+   },
+   {
+    "text": "been",
+    "start": 1.446,
+    "end": 1.709
+   },
+   {
+    "text": "the",
+    "start": 1.709,
+    "end": 1.906
+   },
+   {
+    "text": "better",
+    "start": 1.906,
+    "end": 2.3
+   },
+   {
+    "text": "option.",
+    "start": 2.3,
+    "end": 2.76
+   }
+  ]
+ }
+}

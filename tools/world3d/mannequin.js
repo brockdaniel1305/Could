@@ -46,6 +46,12 @@ export function makeMannequin(THREE, o = {}) {
   const torso = cap(0.17 * s, 0.32 * s, shirt, 12); torso.scale.set(1.22 * b, 1, 0.78 * b); torso.position.y = 0.3 * s; chest.add(torso);
   const neck = cap(0.05 * s, 0.06 * s, skin); neck.position.y = 0.6 * s; chest.add(neck);
   const head = new THREE.Mesh(new THREE.SphereGeometry(0.125 * s, 20, 16), mat(THREE, skin)); head.scale.set(0.92, 1.05, 1); head.position.y = 0.73 * s; chest.add(head);
+  if (o.baby) {   // toddler: big head, dummy (pacifier), nappy bulge; use with height ~0.8
+    head.scale.set(1.55, 1.6, 1.55); head.position.y = 0.8 * s;
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(0.045 * s, 0.012 * s, 8, 16), mat(THREE, o.paci ?? 0x3aa0ff)); ring.position.set(0, 0.74 * s, 0.215 * s); chest.add(ring);
+    const shield = new THREE.Mesh(new THREE.CylinderGeometry(0.055 * s, 0.055 * s, 0.02 * s, 16), mat(THREE, 0xf4f4f2)); shield.rotation.x = Math.PI / 2; shield.position.set(0, 0.74 * s, 0.195 * s); chest.add(shield);
+    const nap = new THREE.Mesh(new THREE.SphereGeometry(0.17 * s, 14, 10), mat(THREE, 0xf4f4f2)); nap.scale.set(1.25 * b, 0.8, 1.05); nap.position.set(0, -0.08 * s, -0.02 * s); hips.add(nap);
+  }
   if (o.belly) {   // dad belly: a shirt-coloured sphere pushing the torso forward
     const bl = new THREE.Mesh(new THREE.SphereGeometry(0.2 * s, 18, 14), mat(THREE, shirt)); bl.scale.set(1.05 * o.belly, 0.95, 0.95 * o.belly); bl.position.set(0, 0.18 * s, 0.08 * s * o.belly); chest.add(bl);
   }
