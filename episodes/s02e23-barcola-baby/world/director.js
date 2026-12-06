@@ -137,7 +137,6 @@ export default function plot(T) {
   const BIG = { id: "big", t0: -1, t1: c("s1.so") - 0.05, cls: "bigtext", style: "left:40px;top:330px", html: "BARCOLA<br><b>vs BABY?</b>" };
   const overlays = [
     BIG,
-    chip("pin", 3.0, LOOPJ, "COMMENT 👇", "Which player should<br>a baby replace next?", "pin", 60, 1460),
     chip("c-red", Y2 + 0.2, c("s2.liv") - 0.05, "REAL LIFE · BARCOLA", "🟨 + 🟨 = 🟥", "dark"),
     chip("c-res", c("s2.liv"), s("s3") - 0.05, "REAL LIFE · 05.12.", "CHELSEA 3–0 LIVERPOOL", "red"),
     SIM("c-tk", c("s4.cant"), s("s5") - 0.05, "CAICEDO", "TACKLES ON A BABY: 0"),
