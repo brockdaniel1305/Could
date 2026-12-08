@@ -44,14 +44,15 @@ export function buildStadium(THREE, scene, opts = {}) {
 
       // ---------- goals ----------
       const white = new THREE.MeshLambertMaterial({ color: 0xffffff });
+      const goals = {};   // each goal (posts + net) in its own group, so a director can move it (a goal that runs away)
       for (const sx of [-1, 1]) {
-        const gx = sx * HL;
+        const gx = sx * HL, gg = new THREE.Group(); scene.add(gg); goals[sx < 0 ? "left" : "right"] = gg;
         const post = (x, y, z, h, rx) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, h, 10), white);
-          m.position.set(x, y, z); if (rx) m.rotation.x = Math.PI / 2; scene.add(m); };
+          m.position.set(x, y, z); if (rx) m.rotation.x = Math.PI / 2; gg.add(m); };
         post(gx, 1.22, -3.66, 2.44); post(gx, 1.22, 3.66, 2.44); post(gx, 2.44, 0, 7.32, true);
         const net = new THREE.Mesh(new THREE.BoxGeometry(2, 2.44, 7.32),
           new THREE.MeshLambertMaterial({ color: 0xffffff, transparent: true, opacity: 0.22, wireframe: true }));
-        net.position.set(gx + sx * 1, 1.22, 0); net.userData.net = sx < 0 ? 'left' : 'right'; scene.add(net);
+        net.position.set(gx + sx * 1, 1.22, 0); net.userData.net = sx < 0 ? 'left' : 'right'; gg.add(net);
       }
 
       // ---------- ad boards ----------
@@ -113,6 +114,7 @@ export function buildStadium(THREE, scene, opts = {}) {
       const g2 = stand(L + 20, 0, HW + 7, 0);            // near long side (behind camera)
       const g3 = stand(W + 14, -HL - 7, 0, -Math.PI / 2); // left end
       const g4 = stand(W + 14, HL + 7, 0, Math.PI / 2);   // right end
+      const standGrps = [g1, g2, g3, g4], standDY = [0, 0, 0, 0];   // standDY[k]: sink a whole stand (collapse gag)
       scene.updateMatrixWorld(true);
 
       // instanced crowd: body box + head box, world matrices baked once
@@ -155,16 +157,18 @@ export function buildStadium(THREE, scene, opts = {}) {
 
       const nets = {};
       scene.traverse((o) => { if (o.userData.net) nets[o.userData.net] = o; });
+      const fanStand = fanBodies.map((f) => standGrps.indexOf(f.grp));
       const crowd = (t, amp) => {
+        standGrps.forEach((g, k) => (g.position.y = standDY[k]));
         for (let i = 0; i < NB; i++) {
           const f = fanBodies[i];
           const hop = Math.abs(Math.sin(t * 5 + f.ph * 6.28)) * amp * (0.6 + f.ph * 0.8);
-          tmp.position.set(base[i * 3], base[i * 3 + 1] + 0.31 + hop, base[i * 3 + 2]); tmp.updateMatrix(); bodies.setMatrixAt(i, tmp.matrix);
+          tmp.position.set(base[i * 3], base[i * 3 + 1] + 0.31 + hop + standDY[fanStand[i]], base[i * 3 + 2]); tmp.updateMatrix(); bodies.setMatrixAt(i, tmp.matrix);
           tmp.position.y += 0.47; tmp.updateMatrix(); heads.setMatrixAt(i, tmp.matrix);
         }
         bodies.instanceMatrix.needsUpdate = true; heads.instanceMatrix.needsUpdate = true;
       };
       const flashAt = (t, rate) => flashes.forEach((s, i) => { s.material.opacity = hash(i, Math.floor(t * 9)) > 1 - rate ? 1 : 0; });
       const boardsAt = (t) => { for (const b of window.__boards) b.offset.x = -t * 0.12; };
-      return { crowd, flashAt, boardsAt, nets, fanPos: (k) => [base[k * 3], base[k * 3 + 1], base[k * 3 + 2]], NB };
+      return { crowd, flashAt, boardsAt, nets, goals, standDY, fanPos: (k) => [base[k * 3], base[k * 3 + 1], base[k * 3 + 2]], NB };
 }

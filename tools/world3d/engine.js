@@ -105,6 +105,7 @@ export function createWorld(plot) {
       if (k === "lean" && t < t0 + d) rot = (e[3] || 20) * Math.sin(clamp((t - t0) / d, 0, 1) * Math.PI);   // forward lean (dip finish), e[3] = degrees            // legs wide (Ronaldo free-kick stance)
       if (k === "leap" && t < t0 + d) dy += Math.sin(clamp((t - t0) / d, 0, 1) * Math.PI) * (e[3] || 1);   // one big jump, e[3] = height (m)
       if (k === "charge" && t < t0 + d) dy += Math.abs(Math.sin((t - t0) * 14)) * 0.12;
+      if (k === "lie" && t < t0 + d) rot = (e[3] || 1) * 90 * sstep(t0, t0 + 0.25, t);   // lie flat (3D logs stacked into a wall)
       if (k === "dive") { const f = sstep(t0, t0 + 0.3, t); rot = (e[3] || 1) * 85 * f; dy += Math.sin(Math.min(1, (t - t0) / 0.4) * Math.PI) * 0.6; }
     }
     if (a.only && !(t >= a.only[0] && t < a.only[1])) show = false;
@@ -120,6 +121,7 @@ export function createWorld(plot) {
     else if (a.faceAt) { const f = a.faceAt(t); heading = Math.atan2(f[0] - s.x, f[1] - s.z); }
     else if (a.faceX) { const fx = typeof a.faceX === "function" ? a.faceX(t) : a.faceX; heading = fx > 0 ? Math.PI / 2 : -Math.PI / 2; }
     else { const b = ballPos(t); heading = Math.atan2(b[0] - s.x, b[2] - s.z); }
+    for (const e of a.ev) if (e[0] === "turn" && t >= e[1]) heading += (e[3] ?? Math.PI * 2) * sstep(e[1], e[1] + (e[2] || 0.5), t);   // spin in place (SIUUU), e[3] = angle
     let kick = 0;
     let swing = null, six7 = null;
     for (const e of a.ev) {

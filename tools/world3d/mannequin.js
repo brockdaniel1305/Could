@@ -125,6 +125,13 @@ export function makeMannequin(THREE, o = {}) {
       const c = new THREE.Mesh(new THREE.SphereGeometry((0.03 + rnd() * 0.012) * s, 8, 6), mat(THREE, hair));
       c.position.set(Math.sin(th) * Math.cos(ph) * 0.118 * s, 0.75 * s + Math.cos(th) * 0.128 * s, Math.sin(th) * Math.sin(ph) * 0.12 * s - 0.012 * s); chest.add(c);
     }
+  } else if (o.hairStyle === "quiff" && !tung) {   // short sides (fade) + a styled, raised front (Ronaldo)
+    const fade = new THREE.Color(hair).lerp(new THREE.Color(skin), 0.3).getHex();
+    const hm = new THREE.Mesh(new THREE.SphereGeometry(0.129 * s, 20, 12, 0, Math.PI * 2, 0, Math.PI * 0.46), mat(THREE, fade));
+    hm.scale.set(0.95, 1.05, 1.03); hm.position.set(0, 0.742 * s, -0.01 * s); hm.rotation.x = -0.5; chest.add(hm);
+    const top = new THREE.Mesh(new THREE.SphereGeometry(0.115 * s, 16, 10, 0, Math.PI * 2, 0, Math.PI * 0.5), mat(THREE, hair));
+    top.scale.set(0.9, 0.75, 1.0); top.position.set(0, 0.79 * s, -0.005 * s); top.rotation.x = -0.15; chest.add(top);
+    const fr = new THREE.Mesh(new THREE.SphereGeometry(0.06 * s, 12, 8), mat(THREE, hair)); fr.scale.set(1.5, 0.75, 0.9); fr.position.set(0, 0.855 * s, 0.07 * s); fr.rotation.x = 0.5; chest.add(fr);
   } else if (o.hairStyle !== "none" && o.hairStyle !== "bald" && !o.hood && !tung) {
     const hm = new THREE.Mesh(new THREE.SphereGeometry(0.13 * s, 20, 12, 0, Math.PI * 2, 0, Math.PI * (o.hairStyle === "long" ? 0.62 : 0.5)), mat(THREE, hair));
     hm.scale.set(0.95, 1.05, 1.03); hm.position.y = 0.745 * s; hm.position.z = -0.006 * s; hm.rotation.x = -0.25; chest.add(hm);

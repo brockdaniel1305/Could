@@ -1,0 +1,329 @@
+{
+ "id": "S2E25",
+ "title": "11 Tung Tung Tung Sahurs vs 11 Ronaldos",
+ "season": 2,
+ "episode": 25,
+ "format": "short",
+ "loop": true,
+ "world": true,
+ "provider": "prerecorded",
+ "captions": "game",
+ "voice": "elevenlabs:Ed - Sarcastic Comedy Narrator (3IwIPyXc0WRkgKBE8KXP)",
+ "preview_voice": "am_adam",
+ "speed": 1.0,
+ "caption": "11 Tung Tung Tung Sahurs vs 11 Ronaldos 💀 Tung Tung is still undefeated – who's next? 👇 #tungtungtungsahur #ronaldo #cr7 #siuuu #brainrot #memes #football #could #shorts | Music: \"Fusion - Dark Epic Trailer\" by E. Erkut (CC BY 3.0)",
+ "music": {
+  "src": "assets/music/fusion.wav",
+  "volume": 0.1,
+  "duck": true,
+  "credit": "Music: \"Fusion - Dark Epic Trailer\" by E. Erkut (CC BY 3.0) jamendo.com/track/1308697"
+ },
+ "scenes": [
+  {
+   "id": "s1-hook",
+   "text": "{{tt}}Tung Tung Tung Sahur is {{und}}undefeated. {{next}}Next opponent: {{ron}}eleven Ronaldos.",
+   "sfx": [
+    {
+     "name": "tung",
+     "at": 0.05,
+     "volume": 0.35
+    },
+    {
+     "name": "tung",
+     "cue": "und",
+     "offset": 0,
+     "volume": 0.25
+    },
+    {
+     "name": "swoosh",
+     "cue": "ron",
+     "offset": 0.1,
+     "volume": 0.25
+    }
+   ],
+   "lead": 0.02
+  },
+  {
+   "id": "s2-ko",
+   "text": "{{ko}}Kick-off. {{all}}All eleven want {{fk}}the free kick. {{nobody}}Nobody wants to pass.",
+   "sfx": [
+    {
+     "name": "stomp",
+     "cue": "all",
+     "offset": 0.2,
+     "volume": 0.25
+    },
+    {
+     "name": "stomp",
+     "cue": "all",
+     "offset": 0.45,
+     "volume": 0.2
+    },
+    {
+     "name": "tick",
+     "cue": "nobody",
+     "offset": 0.2,
+     "volume": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s3-bat",
+   "text": "{{so}}So Tung Tung hits it {{bat}}with the bat. {{half}}From his own half. {{one}}One-nil.",
+   "sfx": [
+    {
+     "name": "tung",
+     "cue": "so",
+     "offset": 0.2,
+     "volume": 0.3
+    },
+    {
+     "name": "bonk",
+     "cue": "bat",
+     "offset": 0.0,
+     "volume": 0.45
+    },
+    {
+     "name": "swoosh",
+     "cue": "bat",
+     "offset": 0.1,
+     "volume": 0.3
+    },
+    {
+     "name": "net",
+     "cue": "one",
+     "offset": 0.0,
+     "volume": 0.35
+    },
+    {
+     "name": "roar",
+     "cue": "one",
+     "offset": 0.05,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s4-dive",
+   "text": "{{ron}}Ronaldo falls over. {{pen}}Penalty. {{all}}All eleven take it {{once}}at once.",
+   "sfx": [
+    {
+     "name": "boing",
+     "cue": "ron",
+     "offset": 0.6,
+     "volume": 0.25
+    },
+    {
+     "name": "gallop",
+     "cue": "all",
+     "offset": 0.1,
+     "volume": 0.3
+    },
+    {
+     "name": "bonk",
+     "cue": "once",
+     "offset": 0.3,
+     "volume": 0.5
+    },
+    {
+     "name": "stomp",
+     "cue": "once",
+     "offset": 0.35,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s5-siu",
+   "text": "{{goes}}One goes in. {{eleven}}Eleven siuuus. {{stand}}The stand collapses.",
+   "sfx": [
+    {
+     "name": "net",
+     "cue": "goes",
+     "offset": 0.4,
+     "volume": 0.3
+    },
+    {
+     "name": "swoosh",
+     "cue": "eleven",
+     "offset": 0.1,
+     "volume": 0.3
+    },
+    {
+     "name": "stomp",
+     "cue": "eleven",
+     "offset": 0.75,
+     "volume": 0.4
+    },
+    {
+     "name": "rumble",
+     "cue": "stand",
+     "offset": 0.0,
+     "volume": 0.45
+    },
+    {
+     "name": "boom",
+     "cue": "stand",
+     "offset": 0.4,
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s6-agua",
+   "text": "{{ht}}Half-time. {{soda}}Someone hands them a soda. {{eleven}}Eleven times: {{agua}}agua.",
+   "sfx": [
+    {
+     "name": "box",
+     "cue": "soda",
+     "offset": 0.3,
+     "volume": 0.25
+    },
+    {
+     "name": "swoosh",
+     "cue": "eleven",
+     "offset": 0.0,
+     "volume": 0.25
+    },
+    {
+     "name": "swoosh",
+     "cue": "eleven",
+     "offset": 0.3,
+     "volume": 0.2
+    },
+    {
+     "name": "splash",
+     "cue": "agua",
+     "offset": 0.0,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s7-knock",
+   "text": "{{sec}}Second half. {{tt}}Tung Tung knocks on their goalpost. {{k1}}Tung. {{k2}}Tung. {{k3}}Tung. {{runs}}The goal runs away.",
+   "sfx": [
+    {
+     "name": "tung",
+     "cue": "k1",
+     "offset": 0.0,
+     "volume": 0.45
+    },
+    {
+     "name": "tung",
+     "cue": "k2",
+     "offset": 0.0,
+     "volume": 0.45
+    },
+    {
+     "name": "tung",
+     "cue": "k3",
+     "offset": 0.0,
+     "volume": 0.5
+    },
+    {
+     "name": "gallop",
+     "cue": "runs",
+     "offset": 0.0,
+     "volume": 0.35
+    },
+    {
+     "name": "boing",
+     "cue": "runs",
+     "offset": 0.2,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s8-wall",
+   "text": "{{tungs}}The Tungs build {{wall}}a wall. {{real}}A real one.",
+   "sfx": [
+    {
+     "name": "tung",
+     "cue": "tungs",
+     "offset": 0.3,
+     "volume": 0.3
+    },
+    {
+     "name": "stomp",
+     "cue": "wall",
+     "offset": 0.0,
+     "volume": 0.3
+    },
+    {
+     "name": "kick",
+     "cue": "real",
+     "offset": -0.1,
+     "volume": 0.35
+    },
+    {
+     "name": "bonk",
+     "cue": "real",
+     "offset": 0.2,
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s9-shoot",
+   "text": "{{pen}}Penalty shootout. {{every}}Every Ronaldo scores. {{then}}Then they all celebrate. {{high}}So high, {{never}}they never come down.",
+   "sfx": [
+    {
+     "name": "kick",
+     "cue": "every",
+     "offset": 0.0,
+     "volume": 0.25
+    },
+    {
+     "name": "net",
+     "cue": "every",
+     "offset": 0.3,
+     "volume": 0.25
+    },
+    {
+     "name": "net",
+     "cue": "every",
+     "offset": 0.7,
+     "volume": 0.2
+    },
+    {
+     "name": "swoosh",
+     "cue": "then",
+     "offset": 0.3,
+     "volume": 0.3
+    },
+    {
+     "name": "wind",
+     "cue": "high",
+     "offset": 0.0,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s10-end",
+   "text": "{{no}}No players left. {{tt}}Tung Tung wins. {{still}}Still undefeated.",
+   "sfx": [
+    {
+     "name": "tung",
+     "cue": "tt",
+     "offset": 0.0,
+     "volume": 0.35
+    },
+    {
+     "name": "fanfare",
+     "cue": "tt",
+     "offset": 0.3,
+     "volume": 0.15
+    },
+    {
+     "name": "tung",
+     "cue": "still",
+     "offset": 0.4,
+     "volume": 0.3
+    }
+   ]
+  }
+ ]
+}
