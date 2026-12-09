@@ -27,6 +27,15 @@ function backTex(THREE, name, num, color) {   // name over the number, like a re
   g.font = "900 168px Inter, Arial, sans-serif"; g.lineWidth = 12; g.strokeText(String(num), 128, 160); g.fillText(String(num), 128, 160);
   const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; return tx;
 }
+const stripeCache = new Map();
+function stripeTex(THREE, base, stripe) {   // vertical shirt stripes; u runs round the torso
+  const key = base + "/" + stripe; if (stripeCache.has(key)) return stripeCache.get(key);
+  const c = document.createElement("canvas"); c.width = 256; c.height = 64; const g = c.getContext("2d");
+  const hex = (v) => "#" + v.toString(16).padStart(6, "0");
+  g.fillStyle = hex(base); g.fillRect(0, 0, 256, 64); g.fillStyle = hex(stripe);
+  for (let k = 0; k < 10; k++) g.fillRect(k * 25.6 + 6, 0, 12.8, 64);
+  const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; stripeCache.set(key, tx); return tx;
+}
 // wood: vertical grain for logs (side) and rings (end grain); cached per colour
 const woodCache = new Map();
 export function woodTex(THREE, base = "#a8743f", rings = false) {
@@ -91,10 +100,15 @@ export function makeMannequin(THREE, o = {}) {
     face = addFace(THREE, chest, { s, yc: 0.6 * s, zf: 0.205 * s * b, skin: 0xa8743f, eye: 0.052, gap: 0.08, pupil: 0.016, ears: false, brow: 0x5a3519, mouthW: 0.13 });
     face.mouth.position.y = 0.47 * s;
   } else {
-    const torso = cap(0.17 * s, 0.32 * s, shirt, 12); torso.scale.set(1.22 * b, 1, 0.78 * b); torso.position.y = 0.3 * s; chest.add(torso);
+    const torso = cap(0.17 * s, 0.32 * s, shirt, 12);
+    if (o.stripes != null) torso.material = new THREE.MeshLambertMaterial({ map: stripeTex(THREE, shirt, o.stripes) });   // vertical stripes (e.g. Argentina) torso.scale.set(1.22 * b, 1, 0.78 * b); torso.position.y = 0.3 * s; chest.add(torso);
     const neck = cap(0.05 * s, 0.06 * s, skin); neck.position.y = 0.6 * s; chest.add(neck);
     head = new THREE.Mesh(new THREE.SphereGeometry(0.125 * s, 20, 16), mat(THREE, skin)); head.scale.set(0.92, 1.05, 1); head.position.y = 0.73 * s; chest.add(head);
     if (pro) face = addFace(THREE, chest, { s, yc: 0.73 * s, zf: 0.125 * s, skin, hair: o.brow ?? hair });
+    if (o.beard != null) {   // short full beard round the jaw (below the mouth line)
+      const bd = new THREE.Mesh(new THREE.SphereGeometry(0.131 * s, 20, 12, Math.PI / 2 - 1.35, 2.7, Math.PI * 0.6, Math.PI * 0.3), mat(THREE, o.beard));
+      bd.scale.set(0.92, 1.05, 1); bd.position.y = 0.73 * s; chest.add(bd);
+    }
   }
   if (o.baby) {   // toddler: big head, dummy (pacifier), nappy bulge; use with height ~0.8
     head.scale.set(1.55, 1.6, 1.55); head.position.y = 0.8 * s;

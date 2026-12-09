@@ -1,0 +1,298 @@
+{
+ "id": "S2E26",
+ "title": "11 Tung Tung Tung Sahurs vs 11 Messis",
+ "season": 2,
+ "episode": 26,
+ "format": "short",
+ "loop": true,
+ "world": true,
+ "provider": "prerecorded",
+ "captions": "game",
+ "voice": "elevenlabs:Ed - Sarcastic Comedy Narrator (3IwIPyXc0WRkgKBE8KXP)",
+ "preview_voice": "am_adam",
+ "speed": 1.0,
+ "caption": "11 Tung Tung Tung Sahurs vs 11 Messis 💀 Tung Tung is still undefeated – who's next? 👇 #tungtungtungsahur #messi #goat #brainrot #memes #football #could #shorts | Music: \"Fusion - Dark Epic Trailer\" by E. Erkut (CC BY 3.0)",
+ "music": {
+  "src": "assets/music/fusion.wav",
+  "volume": 0.1,
+  "duck": true,
+  "credit": "Music: \"Fusion - Dark Epic Trailer\" by E. Erkut (CC BY 3.0) jamendo.com/track/1308697"
+ },
+ "scenes": [
+  {
+   "id": "s1-hook",
+   "text": "{{we}}We put eleven {{tung}}Tung Tung Tung Sahurs {{vs}}against eleven {{mes}}Messis.",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "at": 0.05,
+     "volume": 0.3
+    },
+    {
+     "name": "boing",
+     "at": 0.35,
+     "volume": 0.25
+    },
+    {
+     "name": "tung",
+     "cue": "tung",
+     "offset": 0,
+     "volume": 0.3
+    },
+    {
+     "name": "bonk",
+     "cue": "vs",
+     "offset": 0.1,
+     "volume": 0.35
+    }
+   ],
+   "lead": 0.02
+  },
+  {
+   "id": "s2-walk",
+   "text": "{{ko}}Kick-off. {{walk}}The Messis just walk. {{for}}For twenty {{min}}minutes.",
+   "sfx": [
+    {
+     "name": "kick",
+     "cue": "ko",
+     "offset": 0.1,
+     "volume": 0.2
+    },
+    {
+     "name": "tick",
+     "cue": "for",
+     "offset": 0.0,
+     "volume": 0.25
+    },
+    {
+     "name": "tick",
+     "cue": "min",
+     "offset": 0.0,
+     "volume": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s3-dribble",
+   "text": "{{then}}Then one gets {{ball}}the ball. {{drib}}He dribbles past all eleven Tungs. {{twice}}Twice.",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "cue": "drib",
+     "offset": 0.0,
+     "volume": 0.25
+    },
+    {
+     "name": "domino",
+     "cue": "drib",
+     "offset": 0.3,
+     "volume": 0.35
+    },
+    {
+     "name": "swoosh",
+     "cue": "twice",
+     "offset": 0.0,
+     "volume": 0.25
+    },
+    {
+     "name": "net",
+     "cue": "twice",
+     "offset": 0.6,
+     "volume": 0.3
+    },
+    {
+     "name": "roar",
+     "cue": "twice",
+     "offset": 0.6,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s4-keeper",
+   "text": "{{tt}}Tung Tung shoots {{half}}from his own half. {{keep}}Their keeper is a Messi. {{short}}He's too short.",
+   "sfx": [
+    {
+     "name": "tung",
+     "cue": "tt",
+     "offset": 0.0,
+     "volume": 0.3
+    },
+    {
+     "name": "bonk",
+     "cue": "half",
+     "offset": 0.0,
+     "volume": 0.45
+    },
+    {
+     "name": "swoosh",
+     "cue": "half",
+     "offset": 0.1,
+     "volume": 0.3
+    },
+    {
+     "name": "boing",
+     "cue": "short",
+     "offset": -0.2,
+     "volume": 0.3
+    },
+    {
+     "name": "net",
+     "cue": "short",
+     "offset": 0.2,
+     "volume": 0.35
+    }
+   ]
+  },
+  {
+   "id": "s5-wall",
+   "text": "{{fk}}Free kick for the Messis. {{chip}}He chips it over {{wall}}the wall. {{taller}}The wall gets taller.",
+   "sfx": [
+    {
+     "name": "kick",
+     "cue": "chip",
+     "offset": 0.1,
+     "volume": 0.3
+    },
+    {
+     "name": "tung",
+     "cue": "taller",
+     "offset": -0.15,
+     "volume": 0.35
+    },
+    {
+     "name": "stomp",
+     "cue": "taller",
+     "offset": 0.1,
+     "volume": 0.3
+    },
+    {
+     "name": "bonk",
+     "cue": "taller",
+     "offset": 0.45,
+     "volume": 0.45
+    }
+   ]
+  },
+  {
+   "id": "s6-bat",
+   "text": "{{sec}}Second half. {{swing}}Tung Tung swings at the ball. {{hits}}He hits a Messi. {{goes}}The Messi goes in. {{goal}}Goal.",
+   "sfx": [
+    {
+     "name": "swoosh",
+     "cue": "swing",
+     "offset": 0.3,
+     "volume": 0.3
+    },
+    {
+     "name": "bonk",
+     "cue": "hits",
+     "offset": 0.05,
+     "volume": 0.5
+    },
+    {
+     "name": "swoosh",
+     "cue": "hits",
+     "offset": 0.2,
+     "volume": 0.3
+    },
+    {
+     "name": "net",
+     "cue": "goes",
+     "offset": 0.3,
+     "volume": 0.4
+    },
+    {
+     "name": "ding",
+     "cue": "goal",
+     "offset": 0.0,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s7-out",
+   "text": "{{mes}}The Messis dribble {{so}}so much, {{out}}they dribble out of {{stad}}the stadium.",
+   "sfx": [
+    {
+     "name": "spin",
+     "cue": "so",
+     "offset": 0.0,
+     "volume": 0.3
+    },
+    {
+     "name": "swoosh",
+     "cue": "out",
+     "offset": 0.0,
+     "volume": 0.3
+    },
+    {
+     "name": "gallop",
+     "cue": "out",
+     "offset": 0.1,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s8-cups",
+   "text": "{{ninety}}Ninetieth minute. {{back}}They come back. {{with}}With eleven World Cups. {{nobody}}Nobody knows where from.",
+   "sfx": [
+    {
+     "name": "tick",
+     "cue": "ninety",
+     "offset": 0.0,
+     "volume": 0.25
+    },
+    {
+     "name": "fanfare",
+     "cue": "with",
+     "offset": 0.0,
+     "volume": 0.2
+    },
+    {
+     "name": "sting",
+     "cue": "nobody",
+     "offset": 0.1,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s9-end",
+   "text": "{{ref}}The ref decides {{on}}on height. {{tt}}Tung Tung wins. {{still}}Still undefeated.",
+   "sfx": [
+    {
+     "name": "creak",
+     "cue": "ref",
+     "offset": 0.3,
+     "volume": 0.25
+    },
+    {
+     "name": "ding",
+     "cue": "on",
+     "offset": 0.3,
+     "volume": 0.3
+    },
+    {
+     "name": "tung",
+     "cue": "tt",
+     "offset": 0.0,
+     "volume": 0.35
+    },
+    {
+     "name": "fanfare",
+     "cue": "tt",
+     "offset": 0.3,
+     "volume": 0.15
+    },
+    {
+     "name": "tung",
+     "cue": "still",
+     "offset": 0.4,
+     "volume": 0.3
+    }
+   ]
+  }
+ ]
+}
