@@ -101,13 +101,18 @@ export function makeMannequin(THREE, o = {}) {
     face.mouth.position.y = 0.47 * s;
   } else {
     const torso = cap(0.17 * s, 0.32 * s, shirt, 12);
-    if (o.stripes != null) torso.material = new THREE.MeshLambertMaterial({ map: stripeTex(THREE, shirt, o.stripes) });   // vertical stripes (e.g. Argentina) torso.scale.set(1.22 * b, 1, 0.78 * b); torso.position.y = 0.3 * s; chest.add(torso);
+    if (o.stripes != null) torso.material = new THREE.MeshLambertMaterial({ map: stripeTex(THREE, shirt, o.stripes) });   // vertical stripes (e.g. Argentina)
+    torso.scale.set(1.22 * b, 1, 0.78 * b); torso.position.y = 0.3 * s; chest.add(torso);
     const neck = cap(0.05 * s, 0.06 * s, skin); neck.position.y = 0.6 * s; chest.add(neck);
     head = new THREE.Mesh(new THREE.SphereGeometry(0.125 * s, 20, 16), mat(THREE, skin)); head.scale.set(0.92, 1.05, 1); head.position.y = 0.73 * s; chest.add(head);
     if (pro) face = addFace(THREE, chest, { s, yc: 0.73 * s, zf: 0.125 * s, skin, hair: o.brow ?? hair });
     if (o.beard != null) {   // short full beard round the jaw (below the mouth line)
       const bd = new THREE.Mesh(new THREE.SphereGeometry(0.131 * s, 20, 12, Math.PI / 2 - 1.35, 2.7, Math.PI * 0.6, Math.PI * 0.3), mat(THREE, o.beard));
       bd.scale.set(0.92, 1.05, 1); bd.position.y = 0.73 * s; chest.add(bd);
+      if (o.fullBeard) {   // trimmed chin + thin moustache (Messi)
+        const chin = new THREE.Mesh(new THREE.SphereGeometry(0.045 * s, 14, 10), mat(THREE, o.beard)); chin.scale.set(1.25, 0.7, 0.8); chin.position.set(0, 0.64 * s, 0.085 * s); chest.add(chin);
+        const mo = new THREE.Mesh(new THREE.BoxGeometry(0.07 * s, 0.012 * s, 0.014 * s), mat(THREE, o.beard)); mo.position.set(0, 0.7 * s, 0.121 * s); chest.add(mo);
+      }
     }
   }
   if (o.baby) {   // toddler: big head, dummy (pacifier), nappy bulge; use with height ~0.8
@@ -146,6 +151,13 @@ export function makeMannequin(THREE, o = {}) {
     const top = new THREE.Mesh(new THREE.SphereGeometry(0.115 * s, 16, 10, 0, Math.PI * 2, 0, Math.PI * 0.5), mat(THREE, hair));
     top.scale.set(0.9, 0.75, 1.0); top.position.set(0, 0.79 * s, -0.005 * s); top.rotation.x = -0.15; chest.add(top);
     const fr = new THREE.Mesh(new THREE.SphereGeometry(0.06 * s, 12, 8), mat(THREE, hair)); fr.scale.set(1.5, 0.75, 0.9); fr.position.set(0, 0.855 * s, 0.07 * s); fr.rotation.x = 0.5; chest.add(fr);
+  } else if (o.hairStyle === "messi" && !tung) {   // medium-length, swept back + to the side, covers the ears' tops, longer at the nape
+    const hm = new THREE.Mesh(new THREE.SphereGeometry(0.136 * s, 22, 14, 0, Math.PI * 2, 0, Math.PI * 0.58), mat(THREE, hair));
+    hm.scale.set(1.0, 1.08, 1.06); hm.position.set(0, 0.75 * s, -0.012 * s); hm.rotation.x = -0.42; chest.add(hm);
+    const vol = new THREE.Mesh(new THREE.SphereGeometry(0.11 * s, 16, 10, 0, Math.PI * 2, 0, Math.PI * 0.5), mat(THREE, hair));
+    vol.scale.set(1.05, 0.7, 1.1); vol.position.set(0.012 * s, 0.81 * s, 0.0); vol.rotation.z = -0.12; chest.add(vol);
+    const sweep = new THREE.Mesh(new THREE.SphereGeometry(0.06 * s, 12, 8), mat(THREE, hair)); sweep.scale.set(1.7, 0.6, 0.9); sweep.position.set(0.035 * s, 0.835 * s, 0.075 * s); sweep.rotation.set(0.45, 0, -0.35); chest.add(sweep);
+    const nape = new THREE.Mesh(new THREE.SphereGeometry(0.1 * s, 14, 10), mat(THREE, hair)); nape.scale.set(1.15, 0.85, 0.7); nape.position.set(0, 0.68 * s, -0.075 * s); chest.add(nape);
   } else if (o.hairStyle !== "none" && o.hairStyle !== "bald" && !o.hood && !tung) {
     const hm = new THREE.Mesh(new THREE.SphereGeometry(0.13 * s, 20, 12, 0, Math.PI * 2, 0, Math.PI * (o.hairStyle === "long" ? 0.62 : 0.5)), mat(THREE, hair));
     hm.scale.set(0.95, 1.05, 1.03); hm.position.y = 0.745 * s; hm.position.z = -0.006 * s; hm.rotation.x = -0.25; chest.add(hm);
@@ -166,7 +178,7 @@ export function makeMannequin(THREE, o = {}) {
     const sho = new THREE.Group(); sho.position.set(side * (tung ? 0.24 : 0.235) * s * b, (tung ? 0.42 : 0.5) * s, 0); chest.add(sho);
     const up = cap((tung ? 0.035 : 0.058) * s, 0.17 * s, sleeve); up.position.y = -0.13 * s; sho.add(up);
     const elb = new THREE.Group(); elb.position.y = -0.28 * s; sho.add(elb);
-    const fore = cap((tung ? 0.032 : 0.046) * s, 0.17 * s, skin); fore.position.y = -0.12 * s; elb.add(fore);
+    const fore = cap((tung ? 0.032 : 0.046) * s, 0.17 * s, side === 1 && o.tattoo != null ? o.tattoo : skin); fore.position.y = -0.12 * s; elb.add(fore);   // left-arm sleeve tattoo
     if (side === 1 && o.hold === "bat") {   // baseball bat in the right hand, pointing forward-up when the arm hangs
       const bat = new THREE.Group(); bat.position.set(0, -0.28 * s, 0.02 * s); bat.rotation.x = 1.25; elb.add(bat);
       const bm = new THREE.Mesh(new THREE.CylinderGeometry(0.055 * s, 0.022 * s, 0.85 * s, 12), new THREE.MeshLambertMaterial({ map: woodTex(THREE, "#d9b27a") }));

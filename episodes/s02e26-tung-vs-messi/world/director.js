@@ -13,8 +13,8 @@ export default function plot(T) {
   const s = (k) => T.start[k];
   const END = T.duration, LOOPJ = END - 0.12, PI = Math.PI;
 
-  const MES = { pro: true, shirt: 0xffffff, stripes: 0x75aadb, sleeve: 0xffffff, shorts: 0x14141f, socks: 0xffffff, skin: 0xd9a77e, hair: 0x3a2414, brow: 0x2a1a10, beard: 0x3a2414,
-    name: "MESSI", num: 10, numColor: "#14141f", height: 1.7, build: 0.95 };
+  const MES = { pro: true, shirt: 0xffffff, stripes: 0x75aadb, sleeve: 0xffffff, shorts: 0x14141f, socks: 0xffffff, skin: 0xe0b08a, hair: 0x4a2e1a, hairStyle: "messi", brow: 0x2a1a10, beard: 0x3b2516, fullBeard: true, tattoo: 0x3e4550,
+    name: "MESSI", num: 10, numColor: "#14141f", height: 1.62, build: 1.0 };
   const TUNG = { kind: "tung", skin: 0xa8743f, socks: 0xa8743f, sleeve: 0xa8743f, boots: 0x6e4423, hold: "bat", height: 1.9 };
   const A = {}, W = {};
   const P = (n, mesh, extra = {}) => { W[n] = []; A[n] = { mesh, path: W[n], ev: [], stride: 1.8, ...extra }; };
