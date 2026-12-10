@@ -208,8 +208,11 @@ export default function plot(T) {
     const txE = new THREE.CanvasTexture(cvE); txE.colorSpace = THREE.SRGBColorSpace;
     const exS = new THREE.Mesh(new THREE.PlaneGeometry(1.36, 0.42), new THREE.MeshBasicMaterial({ map: txE })); exS.position.set(0, 4.15, 0.25); tn.add(exS);
     // robes + generic gold cups (no marks)
-    PR.robes = MS.map(() => { const g = new THREE.Group(); const rb = cyl(0.21, 0.34, 0.95, 0x0b0b10, 18, true); rb.position.y = 1.02; g.add(rb);
-      const trim = cyl(0.345, 0.345, 0.05, 0xc9a227, 18, true); trim.position.y = 0.56; g.add(trim); const col = cyl(0.215, 0.215, 0.05, 0xc9a227, 18, true); col.position.y = 1.48; g.add(col);
+    // open-front cape (bisht) - parented to each Messi's mannequin root later, so it turns with him; the gap (+z = his front) shows the stripes
+    const GAP = 1.15, arc = (r1, r2, h, col) => new THREE.Mesh(new THREE.CylinderGeometry(r1, r2, h, 24, 1, true, GAP, Math.PI * 2 - 2 * GAP), L(col, { side: THREE.DoubleSide }));
+    PR.robes = MS.map(() => { const g = new THREE.Group(); const rb = arc(0.235, 0.36, 0.9, 0x0b0b10); rb.position.y = 0.92; g.add(rb);
+      const trim = arc(0.365, 0.365, 0.05, 0xc9a227); trim.position.y = 0.48; g.add(trim); const col = arc(0.24, 0.24, 0.05, 0xc9a227); col.position.y = 1.36; g.add(col);
+      for (const sd of [-1, 1]) { const e = box(0.04, 0.9, 0.02, 0xc9a227); const a = sd * GAP; e.position.set(Math.sin(a) * 0.3, 0.92, Math.cos(a) * 0.3); e.rotation.set(-sd * 0.0, a, sd * 0.13 * Math.sign(Math.sin(a))); g.add(e); }   // gold edges down the front
       scene.add(g); return g; });
     const gold = L(0xe3b23c, { emissive: 0x3a2a05 });
     PR.cups = MS.map(() => { const g = new THREE.Group();
@@ -241,7 +244,7 @@ export default function plot(T) {
     const stand = cyl(0.08, 0.08, 1.5, 0x333333, 8); stand.position.y = 0.75; tv.add(stand);
   }
   const showIf = (o, v) => { if (o) o.visible = v; };
-  function preRender(t) {
+  function preRender(t, ctx = {}) {
     // s7 own balls at the feet
     PR.dballs.forEach((b, i) => { const on = t >= s("s7") - 0.05 && t < EXT(MS.length > i ? i : 0) && t < s("s8"); b.visible = on; if (!on) return;
       const p = path(W[MS[i]])(t), q = path(W[MS[i]])(t + 0.06), dx = q.x - p.x, dz = q.z - p.z, d = Math.hypot(dx, dz) || 1;
@@ -251,7 +254,7 @@ export default function plot(T) {
     const rOn = t >= BACK && t < LOOPJ;
     MS.forEach((n, i) => { const on = rOn && (n !== "M1" || t < CEL + 10); PR.robes[i].visible = on; const cOn = t >= CUPS && t < LOOPJ && (t < s("s9") || n === "M1"); PR.cups[i].visible = cOn;
       if (!on && !cOn) return; const p = path(W[n])(t);
-      PR.robes[i].position.set(p.x, 0, p.z);
+      const ac = ctx.actors && ctx.actors[n]; if (ac && ac.m3 && PR.robes[i].parent !== ac.m3.root) { ac.m3.root.add(PR.robes[i]); PR.robes[i].position.set(0, 0, 0); } else if (!ac) PR.robes[i].position.set(p.x, 0, p.z);
       if (cOn) { const raised = t < s("s9") || t < MEAS + 0.2; if (raised) PR.cups[i].position.set(p.x, 2.06, p.z + 0.05); else PR.cups[i].position.set(p.x + 0.28, 0.85, p.z + 0.22); PR.cups[i].rotation.set(0, t * 0.5, 0); } });
     // pole + marks
     const pOn = t >= s("s9") - 0.05 && t < CEL; showIf(PR.pole, pOn); showIf(PR.markT, pOn && t >= MEAS); showIf(PR.markM, pOn && t >= MEAS);
